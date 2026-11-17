@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trash Bins, Come Back!</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1"></script>
+    <script src="https://cdn.jsdelivr.net/npm/animejs@4.3.6/dist/bundles/anime.umd.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Trash Bins, Come Back!</h1>
+    </header>
+    <main>
+        <section id="map-section">
+            <h2>Map of Trash Bins</h2>
+            <div id="map"></div>
+            <button id="back-button">Back to Taipei City</button>
+            <div id="district-buttons"></div>
+        </section>
+        <section id="chart-section">
+            <h2>Trash Bin Statistics</h2>
+            <canvas id="area-chart"></canvas>
+        </section>
+    </main>
+    <footer>
+        <p>Taipei City Government Open Data</p>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,19 @@
+.header{}
+.district-button{}
+
+#map svg {
+  width: 100%;
+  height: auto;
+  max-width: 600px;
+}
+
+#map path {
+  fill: #dde3ee;
+  stroke: #334;
+  stroke-width: 1;
+  cursor: pointer;
+}
+
+#map path:hover {
+  fill: #aab8d4;
+}
