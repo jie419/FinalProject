@@ -1,0 +1,3927 @@
+[
+ {
+  "id": 0,
+  "name": "原住民文化主題公園",
+  "name_en": "Indigenous Culture Theme Park",
+  "district": "士林區",
+  "district_en": "Shilin",
+  "type": "attraction",
+  "lat": 25.1018,
+  "lng": 121.5513,
+  "business_districts": [],
+  "official_bins": 3,
+  "located_bins": 7,
+  "bubbles": 0,
+  "walk_min": 2.1,
+  "list_walk_min": 2.8,
+  "nearest_bin": {
+   "lat": 25.100787,
+   "lng": 121.551098,
+   "address": "至善路2段274號對面",
+   "district": "士林區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "國立故宮博物院",
+    "monthly_visitors": 197263,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 1,
+  "name": "劍潭捷運站",
+  "name_en": "Jiantan Station",
+  "district": "士林區",
+  "district_en": "Shilin",
+  "type": "mrt",
+  "lat": 25.0847,
+  "lng": 121.5249,
+  "business_districts": [
+   "士林觀光夜市(商圈)",
+   "承德路中古汽車(商圈)"
+  ],
+  "official_bins": 7,
+  "located_bins": 16,
+  "bubbles": 0,
+  "walk_min": 0.2,
+  "list_walk_min": 1.8,
+  "nearest_bin": {
+   "lat": 25.084798,
+   "lng": 121.524834,
+   "address": "基河路台北表演藝術中心右4",
+   "district": "士林區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "士林觀光夜市",
+    "monthly_visitors": 598129,
+    "months_reported": 7,
+    "type": "area"
+   },
+   {
+    "site": "臺北表演藝術中心",
+    "monthly_visitors": 174285,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 2,
+  "name": "士林捷運站",
+  "name_en": "Shilin Station",
+  "district": "士林區",
+  "district_en": "Shilin",
+  "type": "mrt",
+  "lat": 25.0929,
+  "lng": 121.5265,
+  "business_districts": [
+   "士林捷運站周邊",
+   "士林觀光夜市(商圈)",
+   "承德路中古汽車(商圈)"
+  ],
+  "official_bins": 14,
+  "located_bins": 6,
+  "bubbles": 8,
+  "walk_min": 2.2,
+  "list_walk_min": 1.3,
+  "nearest_bin": {
+   "lat": 25.092467,
+   "lng": 121.527637,
+   "address": "中山北路5段463號",
+   "district": "士林區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "士林觀光夜市",
+    "monthly_visitors": 598129,
+    "months_reported": 7,
+    "type": "area"
+   },
+   {
+    "site": "士林官邸公園",
+    "monthly_visitors": 185541,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 3,
+  "name": "大葉高島屋",
+  "name_en": "Dayeh Takashimaya",
+  "district": "士林區",
+  "district_en": "Shilin",
+  "type": "mall",
+  "lat": 25.1118,
+  "lng": 121.5315,
+  "business_districts": [
+   "天母(商圈)"
+  ],
+  "official_bins": 10,
+  "located_bins": 9,
+  "bubbles": 1,
+  "walk_min": 1.9,
+  "list_walk_min": 1.5,
+  "nearest_bin": {
+   "lat": 25.1126108,
+   "lng": 121.5320202,
+   "address": "士東路180號對面(大葉高島屋停車場出口正對面)",
+   "district": "士林區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 4,
+  "name": "天母新光三越",
+  "name_en": "Shin Kong Mitsukoshi Tianmu",
+  "district": "士林區",
+  "district_en": "Shilin",
+  "type": "mall",
+  "lat": 25.1179,
+  "lng": 121.5345,
+  "business_districts": [
+   "天母(商圈)"
+  ],
+  "official_bins": 8,
+  "located_bins": 3,
+  "bubbles": 5,
+  "walk_min": 3.0,
+  "list_walk_min": 1.7,
+  "nearest_bin": {
+   "lat": 25.116406,
+   "lng": 121.534327,
+   "address": "忠誠路2段207巷口(二)",
+   "district": "士林區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 5,
+  "name": "芝山捷運站",
+  "name_en": "Zhishan Station",
+  "district": "士林區",
+  "district_en": "Shilin",
+  "type": "mrt",
+  "lat": 25.1026,
+  "lng": 121.5226,
+  "business_districts": [
+   "天母(商圈)",
+   "蘭雅(商圈)"
+  ],
+  "official_bins": 12,
+  "located_bins": 0,
+  "bubbles": 12,
+  "walk_min": 16.2,
+  "list_walk_min": 1.4,
+  "nearest_bin": {
+   "lat": 25.0956,
+   "lng": 121.51813,
+   "address": "基河路363號前(天文館前-3)",
+   "district": "士林區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 6,
+  "name": "天母SOGO",
+  "name_en": "Tianmu SOGO",
+  "district": "士林區",
+  "district_en": "Shilin",
+  "type": "mall",
+  "lat": 25.1037,
+  "lng": 121.5241,
+  "business_districts": [
+   "天母(商圈)"
+  ],
+  "official_bins": 16,
+  "located_bins": 0,
+  "bubbles": 16,
+  "walk_min": 19.0,
+  "list_walk_min": 1.2,
+  "nearest_bin": {
+   "lat": 25.11291038,
+   "lng": 121.5264996,
+   "address": "中山北路6段天壽2號公園(中山北路6段面對405巷口左側)",
+   "district": "士林區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 7,
+  "name": "大稻埕公園",
+  "name_en": "Dadaocheng Park",
+  "district": "大同區",
+  "district_en": "Datong",
+  "type": "attraction",
+  "lat": 25.0583,
+  "lng": 121.5098,
+  "business_districts": [
+   "迪化街(商圈)"
+  ],
+  "official_bins": 1,
+  "located_bins": 0,
+  "bubbles": 1,
+  "walk_min": 8.6,
+  "list_walk_min": 4.8,
+  "nearest_bin": {
+   "lat": 25.060896,
+   "lng": 121.513546,
+   "address": "重慶北路2段涼州街口（公車專用道）（2）",
+   "district": "大同區"
+  },
+  "needs_more_bins": true,
+  "visitors": [
+   {
+    "site": "大稻埕迪化街商圈",
+    "monthly_visitors": 1863241,
+    "months_reported": 7,
+    "type": "area"
+   },
+   {
+    "site": "新芳春茶行",
+    "monthly_visitors": 5330,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 8,
+  "name": "北門捷運站",
+  "name_en": "Beimen Station",
+  "district": "大同區",
+  "district_en": "Datong",
+  "type": "mrt",
+  "lat": 25.0494,
+  "lng": 121.5108,
+  "business_districts": [
+   "中華路影音(商圈)",
+   "北門相機(商圈)",
+   "圓環太平永樂(商圈)",
+   "迪化街(商圈)"
+  ],
+  "official_bins": 10,
+  "located_bins": 3,
+  "bubbles": 7,
+  "walk_min": 4.6,
+  "list_walk_min": 1.5,
+  "nearest_bin": {
+   "lat": 25.049787,
+   "lng": 121.513294,
+   "address": "重慶北路1段與鄭州路口（2）",
+   "district": "大同區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "大稻埕迪化街商圈",
+    "monthly_visitors": 1863241,
+    "months_reported": 7,
+    "type": "area"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 9,
+  "name": "機場捷運(台北站)",
+  "name_en": "Airport MRT (Taipei Main Station)",
+  "district": "大同區",
+  "district_en": "Datong",
+  "type": "mrt",
+  "lat": 25.0478,
+  "lng": 121.5131,
+  "business_districts": [],
+  "official_bins": 3,
+  "located_bins": 3,
+  "bubbles": 0,
+  "walk_min": 4.0,
+  "list_walk_min": 2.8,
+  "nearest_bin": {
+   "lat": 25.049787,
+   "lng": 121.513294,
+   "address": "重慶北路1段與鄭州路口（2）",
+   "district": "大同區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 10,
+  "name": "台北地下街(Y3、5、7、9、11、13、15、17、19)購物中心",
+  "name_en": "Taipei City Mall (Exits Y3–Y19)",
+  "district": "大同區",
+  "district_en": "Datong",
+  "type": "mall",
+  "lat": 25.05,
+  "lng": 121.5145,
+  "business_districts": [
+   "後站(商圈)"
+  ],
+  "official_bins": 7,
+  "located_bins": 3,
+  "bubbles": 4,
+  "walk_min": 2.1,
+  "list_walk_min": 1.8,
+  "nearest_bin": {
+   "lat": 25.05016,
+   "lng": 121.513382,
+   "address": "重慶北路1段18號",
+   "district": "大同區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 11,
+  "name": "大龍峒保安宮",
+  "name_en": "Dalongdong Baoan Temple",
+  "district": "大同區",
+  "district_en": "Datong",
+  "type": "attraction",
+  "lat": 25.0731,
+  "lng": 121.5156,
+  "business_districts": [
+   "大龍峒(商圈)"
+  ],
+  "official_bins": 5,
+  "located_bins": 0,
+  "bubbles": 5,
+  "walk_min": 8.6,
+  "list_walk_min": 2.1,
+  "nearest_bin": {
+   "lat": 25.069189,
+   "lng": 121.513702,
+   "address": "重慶北路三段188號對面公車專用道",
+   "district": "大同區"
+  },
+  "needs_more_bins": true,
+  "visitors": [
+   {
+    "site": "大龍峒保安宮",
+    "monthly_visitors": 122675,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 12,
+  "name": "臺北孔廟",
+  "name_en": "Taipei Confucius Temple",
+  "district": "大同區",
+  "district_en": "Datong",
+  "type": "attraction",
+  "lat": 25.0729,
+  "lng": 121.5166,
+  "business_districts": [
+   "大龍峒(商圈)"
+  ],
+  "official_bins": 1,
+  "located_bins": 0,
+  "bubbles": 1,
+  "walk_min": 8.5,
+  "list_walk_min": 4.8,
+  "nearest_bin": {
+   "lat": 25.0749421,
+   "lng": 121.5207025,
+   "address": "敦煌路11號",
+   "district": "大同區"
+  },
+  "needs_more_bins": true,
+  "visitors": [
+   {
+    "site": "臺北孔廟",
+    "monthly_visitors": 35306,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 13,
+  "name": "大橋頭捷運站",
+  "name_en": "Daqiaotou Station",
+  "district": "大同區",
+  "district_en": "Datong",
+  "type": "mrt",
+  "lat": 25.0631,
+  "lng": 121.5129,
+  "business_districts": [
+   "臺北大橋頭延三(商圈)",
+   "迪化街(商圈)"
+  ],
+  "official_bins": 2,
+  "located_bins": 4,
+  "bubbles": 0,
+  "walk_min": 3.7,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 25.0628347,
+   "lng": 121.51489,
+   "address": "民權西路186之2號",
+   "district": "大同區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "大稻埕迪化街商圈",
+    "monthly_visitors": 1863241,
+    "months_reported": 7,
+    "type": "area"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 14,
+  "name": "花博公園",
+  "name_en": "Taipei Expo Park",
+  "district": "大同區",
+  "district_en": "Datong",
+  "type": "attraction",
+  "lat": 25.0714,
+  "lng": 121.5218,
+  "business_districts": [
+   "中山(商圈)"
+  ],
+  "official_bins": 2,
+  "located_bins": 8,
+  "bubbles": 0,
+  "walk_min": 3.1,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 25.071245,
+   "lng": 121.523482,
+   "address": "中山北路3段，北往南，花博公園圓山園區人行道",
+   "district": "中山區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "花博園區",
+    "monthly_visitors": 470940,
+    "months_reported": 7,
+    "type": "nearby"
+   },
+   {
+    "site": "臺北市立美術館",
+    "monthly_visitors": 81797,
+    "months_reported": 13,
+    "type": "nearby"
+   },
+   {
+    "site": "圓山別莊",
+    "monthly_visitors": 2602,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 15,
+  "name": "心中山地下街",
+  "name_en": "Zhongshan Linear Park Underground Mall",
+  "district": "大同區",
+  "district_en": "Datong",
+  "type": "mall",
+  "lat": 25.0555,
+  "lng": 121.5204,
+  "business_districts": [
+   "赤峰街(商圈)",
+   "中山捷運站周邊"
+  ],
+  "official_bins": 6,
+  "located_bins": 0,
+  "bubbles": 6,
+  "walk_min": 7.8,
+  "list_walk_min": 2.0,
+  "nearest_bin": {
+   "lat": 25.057092,
+   "lng": 121.516507,
+   "address": "民生西路198之10號（雙連市場）",
+   "district": "大同區"
+  },
+  "needs_more_bins": true,
+  "visitors": [
+   {
+    "site": "心中山線形公園及赤峰街商圈",
+    "monthly_visitors": 2513849,
+    "months_reported": 7,
+    "type": "area"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 16,
+  "name": "中山地下街(中山站至京站)",
+  "name_en": "Zhongshan Metro Mall (Zhongshan Station to Q Square)",
+  "district": "大同區",
+  "district_en": "Datong",
+  "type": "mall",
+  "lat": 25.051,
+  "lng": 121.5188,
+  "business_districts": [
+   "赤峰街(商圈)",
+   "中山捷運站周邊"
+  ],
+  "official_bins": 5,
+  "located_bins": 0,
+  "bubbles": 5,
+  "walk_min": 10.0,
+  "list_walk_min": 2.1,
+  "nearest_bin": {
+   "lat": 25.05016,
+   "lng": 121.513382,
+   "address": "重慶北路1段18號",
+   "district": "大同區"
+  },
+  "needs_more_bins": true,
+  "visitors": [
+   {
+    "site": "心中山線形公園及赤峰街商圈",
+    "monthly_visitors": 2513849,
+    "months_reported": 7,
+    "type": "area"
+   },
+   {
+    "site": "台北當代藝術館",
+    "monthly_visitors": 18515,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 17,
+  "name": "京站時尚廣場",
+  "name_en": "Q Square",
+  "district": "大同區",
+  "district_en": "Datong",
+  "type": "mall",
+  "lat": 25.0493,
+  "lng": 121.5171,
+  "business_districts": [],
+  "official_bins": 7,
+  "located_bins": 0,
+  "bubbles": 7,
+  "walk_min": 7.0,
+  "list_walk_min": 1.8,
+  "nearest_bin": {
+   "lat": 25.049907,
+   "lng": 121.513325,
+   "address": "重慶北路1段10號前",
+   "district": "大同區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 18,
+  "name": "民權西路捷運站",
+  "name_en": "Minquan W. Rd. Station",
+  "district": "大同區",
+  "district_en": "Datong",
+  "type": "mrt",
+  "lat": 25.063,
+  "lng": 121.5197,
+  "business_districts": [
+   "晴光(商圈)"
+  ],
+  "official_bins": 14,
+  "located_bins": 4,
+  "bubbles": 10,
+  "walk_min": 1.6,
+  "list_walk_min": 1.3,
+  "nearest_bin": {
+   "lat": 25.063045,
+   "lng": 121.518817,
+   "address": "民權西路93號",
+   "district": "大同區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 19,
+  "name": "台北車站捷運站",
+  "name_en": "Taipei Main Station",
+  "district": "大同區",
+  "district_en": "Datong",
+  "type": "mrt",
+  "lat": 25.0463,
+  "lng": 121.517,
+  "business_districts": [
+   "後站(商圈)",
+   "華陰街(商圈)"
+  ],
+  "official_bins": 14,
+  "located_bins": 1,
+  "bubbles": 13,
+  "walk_min": 5.2,
+  "list_walk_min": 1.3,
+  "nearest_bin": {
+   "lat": 25.0452959,
+   "lng": 121.5196597,
+   "address": "中山南路1段(監察院邊)",
+   "district": "中正區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 20,
+  "name": "台北轉運站",
+  "name_en": "Taipei Bus Station",
+  "district": "大同區",
+  "district_en": "Datong",
+  "type": "other",
+  "lat": 25.0489,
+  "lng": 121.5188,
+  "business_districts": [],
+  "official_bins": 2,
+  "located_bins": 0,
+  "bubbles": 2,
+  "walk_min": 7.4,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 25.0452959,
+   "lng": 121.5196597,
+   "address": "中山南路1段(監察院邊)",
+   "district": "中正區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 21,
+  "name": "忠孝復興捷運站",
+  "name_en": "Zhongxiao Fuxing Station",
+  "district": "大安區",
+  "district_en": "Daan",
+  "type": "mrt",
+  "lat": 25.0417,
+  "lng": 121.5439,
+  "business_districts": [
+   "東區(商圈)"
+  ],
+  "official_bins": 6,
+  "located_bins": 3,
+  "bubbles": 3,
+  "walk_min": 3.3,
+  "list_walk_min": 2.0,
+  "nearest_bin": {
+   "lat": 25.041676,
+   "lng": 121.545723,
+   "address": "忠孝東路4段59號",
+   "district": "大安區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 22,
+  "name": "忠孝敦化捷運站",
+  "name_en": "Zhongxiao Dunhua Station",
+  "district": "大安區",
+  "district_en": "Daan",
+  "type": "mrt",
+  "lat": 25.0417,
+  "lng": 121.5506,
+  "business_districts": [
+   "東區(商圈)"
+  ],
+  "official_bins": 9,
+  "located_bins": 4,
+  "bubbles": 5,
+  "walk_min": 0.9,
+  "list_walk_min": 1.6,
+  "nearest_bin": {
+   "lat": 25.041345,
+   "lng": 121.550338,
+   "address": "忠孝東路4段4號",
+   "district": "大安區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 23,
+  "name": "國父紀念館捷運站",
+  "name_en": "Sun Yat-Sen Memorial Hall Station",
+  "district": "大安區",
+  "district_en": "Daan",
+  "type": "mrt",
+  "lat": 25.0456,
+  "lng": 121.5597,
+  "business_districts": [
+   "東區(商圈)"
+  ],
+  "official_bins": 8,
+  "located_bins": 0,
+  "bubbles": 8,
+  "walk_min": 8.9,
+  "list_walk_min": 1.7,
+  "nearest_bin": {
+   "lat": 25.0411741,
+   "lng": 121.5598202,
+   "address": "忠孝東路4段國館第2停車場",
+   "district": "信義區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 24,
+  "name": "遠東SOGO台北忠孝館",
+  "name_en": "Far Eastern SOGO Zhongxiao",
+  "district": "大安區",
+  "district_en": "Daan",
+  "type": "mall",
+  "lat": 25.0417,
+  "lng": 121.5445,
+  "business_districts": [
+   "東區(商圈)"
+  ],
+  "official_bins": 14,
+  "located_bins": 4,
+  "bubbles": 10,
+  "walk_min": 2.2,
+  "list_walk_min": 1.3,
+  "nearest_bin": {
+   "lat": 25.041676,
+   "lng": 121.545723,
+   "address": "忠孝東路4段59號",
+   "district": "大安區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 25,
+  "name": "遠東SOGO台北復興館",
+  "name_en": "Far Eastern SOGO Fuxing",
+  "district": "大安區",
+  "district_en": "Daan",
+  "type": "mall",
+  "lat": 25.0417,
+  "lng": 121.5439,
+  "business_districts": [
+   "東區(商圈)"
+  ],
+  "official_bins": 31,
+  "located_bins": 3,
+  "bubbles": 28,
+  "walk_min": 3.3,
+  "list_walk_min": 0.9,
+  "nearest_bin": {
+   "lat": 25.041676,
+   "lng": 121.545723,
+   "address": "忠孝東路4段59號",
+   "district": "大安區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 26,
+  "name": "新光三越鑽石塔",
+  "name_en": "Shin Kong Mitsukoshi Diamond Tower",
+  "district": "大安區",
+  "district_en": "Daan",
+  "type": "mall",
+  "lat": 25.0417,
+  "lng": 121.5422,
+  "business_districts": [
+   "東區(商圈)"
+  ],
+  "official_bins": 3,
+  "located_bins": 0,
+  "bubbles": 3,
+  "walk_min": 6.4,
+  "list_walk_min": 2.8,
+  "nearest_bin": {
+   "lat": 25.041676,
+   "lng": 121.545723,
+   "address": "忠孝東路4段59號",
+   "district": "大安區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 27,
+  "name": "明曜百貨",
+  "name_en": "Ming Yao Department Store",
+  "district": "大安區",
+  "district_en": "Daan",
+  "type": "mall",
+  "lat": 25.0413,
+  "lng": 121.5522,
+  "business_districts": [
+   "東區(商圈)"
+  ],
+  "official_bins": 11,
+  "located_bins": 1,
+  "bubbles": 10,
+  "walk_min": 3.4,
+  "list_walk_min": 1.4,
+  "nearest_bin": {
+   "lat": 25.041345,
+   "lng": 121.550338,
+   "address": "忠孝東路4段4號",
+   "district": "大安區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 28,
+  "name": "永康公園",
+  "name_en": "Yongkang Park",
+  "district": "大安區",
+  "district_en": "Daan",
+  "type": "attraction",
+  "lat": 25.0315,
+  "lng": 121.5296,
+  "business_districts": [
+   "永康(商圈)"
+  ],
+  "official_bins": 4,
+  "located_bins": 0,
+  "bubbles": 4,
+  "walk_min": 6.3,
+  "list_walk_min": 2.4,
+  "nearest_bin": {
+   "lat": 25.03193,
+   "lng": 121.52616,
+   "address": "愛國東路35之1號(公車站牌)2",
+   "district": "大安區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 29,
+  "name": "大安森林公園",
+  "name_en": "Daan Forest Park",
+  "district": "大安區",
+  "district_en": "Daan",
+  "type": "attraction",
+  "lat": 25.031,
+  "lng": 121.5354,
+  "business_districts": [],
+  "official_bins": 46,
+  "located_bins": 2,
+  "bubbles": 44,
+  "walk_min": 3.5,
+  "list_walk_min": 0.7,
+  "nearest_bin": {
+   "lat": 25.030674,
+   "lng": 121.533532,
+   "address": "新生南路2段32號(公車專用道)2",
+   "district": "大安區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 30,
+  "name": "大安森林公園捷運站",
+  "name_en": "Daan Park Station",
+  "district": "大安區",
+  "district_en": "Daan",
+  "type": "mrt",
+  "lat": 25.0329,
+  "lng": 121.5332,
+  "business_districts": [],
+  "official_bins": 7,
+  "located_bins": 2,
+  "bubbles": 5,
+  "walk_min": 4.4,
+  "list_walk_min": 1.8,
+  "nearest_bin": {
+   "lat": 25.030745,
+   "lng": 121.533516,
+   "address": "新生南路2段32號(公車專用道)1",
+   "district": "大安區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 31,
+  "name": "信義安和捷運站",
+  "name_en": "Xinyi Anhe Station",
+  "district": "大安區",
+  "district_en": "Daan",
+  "type": "mrt",
+  "lat": 25.0329,
+  "lng": 121.5524,
+  "business_districts": [
+   "文昌家具(商圈)"
+  ],
+  "official_bins": 4,
+  "located_bins": 0,
+  "bubbles": 4,
+  "walk_min": 9.6,
+  "list_walk_min": 2.4,
+  "nearest_bin": {
+   "lat": 25.0376587,
+   "lng": 121.552719,
+   "address": "仁愛路4段266巷口公車站牌",
+   "district": "大安區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 32,
+  "name": "忠孝新生捷運站",
+  "name_en": "Zhongxiao Xinsheng Station",
+  "district": "大安區",
+  "district_en": "Daan",
+  "type": "mrt",
+  "lat": 25.0417,
+  "lng": 121.5331,
+  "business_districts": [
+   "大光華(商圈)"
+  ],
+  "official_bins": 10,
+  "located_bins": 0,
+  "bubbles": 10,
+  "walk_min": 12.5,
+  "list_walk_min": 1.5,
+  "nearest_bin": {
+   "lat": 25.047347,
+   "lng": 121.530233,
+   "address": "新生北路1段76巷口 ",
+   "district": "中山區"
+  },
+  "needs_more_bins": true,
+  "visitors": [
+   {
+    "site": "光華商場",
+    "monthly_visitors": 627785,
+    "months_reported": 7,
+    "type": "nearby"
+   },
+   {
+    "site": "華山1914文化創意產業園區",
+    "monthly_visitors": 303782,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 33,
+  "name": "大安捷運站",
+  "name_en": "Daan Station",
+  "district": "大安區",
+  "district_en": "Daan",
+  "type": "mrt",
+  "lat": 25.0331,
+  "lng": 121.5435,
+  "business_districts": [
+   "建國南路藝品古玩"
+  ],
+  "official_bins": 12,
+  "located_bins": 0,
+  "bubbles": 12,
+  "walk_min": 15.0,
+  "list_walk_min": 1.4,
+  "nearest_bin": {
+   "lat": 25.038963,
+   "lng": 121.54863,
+   "address": "敦化南路1段270號(站)",
+   "district": "大安區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 34,
+  "name": "台電大樓捷運站",
+  "name_en": "Taipower Building Station",
+  "district": "大安區",
+  "district_en": "Daan",
+  "type": "mrt",
+  "lat": 25.0205,
+  "lng": 121.5283,
+  "business_districts": [
+   "龍泉(商圈)"
+  ],
+  "official_bins": 4,
+  "located_bins": 0,
+  "bubbles": 4,
+  "walk_min": 8.2,
+  "list_walk_min": 2.4,
+  "nearest_bin": {
+   "lat": 25.017525,
+   "lng": 121.531405,
+   "address": "羅斯福路3段242號(公車候車亭)-1",
+   "district": "中正區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 35,
+  "name": "公館捷運站",
+  "name_en": "Gongguan Station",
+  "district": "大安區",
+  "district_en": "Daan",
+  "type": "mrt",
+  "lat": 25.0148,
+  "lng": 121.5344,
+  "business_districts": [
+   "臺大公館(商圈)"
+  ],
+  "official_bins": 4,
+  "located_bins": 6,
+  "bubbles": 0,
+  "walk_min": 0.5,
+  "list_walk_min": 2.4,
+  "nearest_bin": {
+   "lat": 25.014546,
+   "lng": 121.534322,
+   "address": "羅斯福路4段68號",
+   "district": "中正區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "公館商圈",
+    "monthly_visitors": 806994,
+    "months_reported": 7,
+    "type": "area"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 36,
+  "name": "科技大樓捷運站",
+  "name_en": "Technology Building Station",
+  "district": "大安區",
+  "district_en": "Daan",
+  "type": "mrt",
+  "lat": 25.0261,
+  "lng": 121.5435,
+  "business_districts": [],
+  "official_bins": 8,
+  "located_bins": 4,
+  "bubbles": 4,
+  "walk_min": 3.0,
+  "list_walk_min": 1.7,
+  "nearest_bin": {
+   "lat": 25.024938,
+   "lng": 121.542447,
+   "address": "和平東路2段110號",
+   "district": "大安區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 37,
+  "name": "六張犁捷運站",
+  "name_en": "Liuzhangli Station",
+  "district": "大安區",
+  "district_en": "Daan",
+  "type": "mrt",
+  "lat": 25.0238,
+  "lng": 121.553,
+  "business_districts": [],
+  "official_bins": 7,
+  "located_bins": 2,
+  "bubbles": 5,
+  "walk_min": 3.1,
+  "list_walk_min": 1.8,
+  "nearest_bin": {
+   "lat": 25.0234724,
+   "lng": 121.5513409,
+   "address": "基隆路2段224號",
+   "district": "大安區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 38,
+  "name": "麟光捷運站",
+  "name_en": "Linguang Station",
+  "district": "大安區",
+  "district_en": "Daan",
+  "type": "mrt",
+  "lat": 25.0185,
+  "lng": 121.5588,
+  "business_districts": [],
+  "official_bins": 8,
+  "located_bins": 0,
+  "bubbles": 8,
+  "walk_min": 16.8,
+  "list_walk_min": 1.7,
+  "nearest_bin": {
+   "lat": 25.0234724,
+   "lng": 121.5513409,
+   "address": "基隆路2段224號",
+   "district": "大安區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 39,
+  "name": "松江南京捷運站",
+  "name_en": "Songjiang Nanjing Station",
+  "district": "中山區",
+  "district_en": "Zhongshan",
+  "type": "mrt",
+  "lat": 25.0519,
+  "lng": 121.533,
+  "business_districts": [
+   "四平陽光(商圈)"
+  ],
+  "official_bins": 4,
+  "located_bins": 5,
+  "bubbles": 0,
+  "walk_min": 0.4,
+  "list_walk_min": 2.4,
+  "nearest_bin": {
+   "lat": 25.05174,
+   "lng": 121.53309,
+   "address": "松江路115號(對面公車專用道)",
+   "district": "中山區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 40,
+  "name": "劍南路捷運站",
+  "name_en": "Jiannan Rd. Station",
+  "district": "中山區",
+  "district_en": "Zhongshan",
+  "type": "mrt",
+  "lat": 25.0847,
+  "lng": 121.5538,
+  "business_districts": [
+   "大直(商圈)"
+  ],
+  "official_bins": 4,
+  "located_bins": 0,
+  "bubbles": 4,
+  "walk_min": 17.9,
+  "list_walk_min": 2.4,
+  "nearest_bin": {
+   "lat": 25.084776,
+   "lng": 121.563642,
+   "address": "內湖路1段203巷28號對面",
+   "district": "內湖區"
+  },
+  "needs_more_bins": true,
+  "visitors": [
+   {
+    "site": "大直商圈",
+    "monthly_visitors": 998804,
+    "months_reported": 7,
+    "type": "area"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 41,
+  "name": "NOKE忠泰樂生活",
+  "name_en": "NOKE",
+  "district": "中山區",
+  "district_en": "Zhongshan",
+  "type": "mall",
+  "lat": 25.0825,
+  "lng": 121.5559,
+  "business_districts": [
+   "大直(商圈)"
+  ],
+  "official_bins": 6,
+  "located_bins": 0,
+  "bubbles": 6,
+  "walk_min": 14.8,
+  "list_walk_min": 2.0,
+  "nearest_bin": {
+   "lat": 25.084776,
+   "lng": 121.563642,
+   "address": "內湖路1段203巷28號對面",
+   "district": "內湖區"
+  },
+  "needs_more_bins": true,
+  "visitors": [
+   {
+    "site": "大直商圈",
+    "monthly_visitors": 998804,
+    "months_reported": 7,
+    "type": "area"
+   },
+   {
+    "site": "美麗華摩天輪",
+    "monthly_visitors": 10157,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 42,
+  "name": "大直捷運站",
+  "name_en": "Dazhi Station",
+  "district": "中山區",
+  "district_en": "Zhongshan",
+  "type": "mrt",
+  "lat": 25.0797,
+  "lng": 121.5469,
+  "business_districts": [
+   "大直(商圈)"
+  ],
+  "official_bins": 3,
+  "located_bins": 0,
+  "bubbles": 3,
+  "walk_min": 32.1,
+  "list_walk_min": 2.8,
+  "nearest_bin": {
+   "lat": 25.084776,
+   "lng": 121.563642,
+   "address": "內湖路1段203巷28號對面",
+   "district": "內湖區"
+  },
+  "needs_more_bins": true,
+  "visitors": [
+   {
+    "site": "大直商圈",
+    "monthly_visitors": 998804,
+    "months_reported": 7,
+    "type": "area"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 43,
+  "name": "圓山捷運站",
+  "name_en": "Yuanshan Station",
+  "district": "中山區",
+  "district_en": "Zhongshan",
+  "type": "mrt",
+  "lat": 25.0713,
+  "lng": 121.52,
+  "business_districts": [
+   "中山(商圈)",
+   "圓山(商圈)",
+   "大龍峒(商圈)",
+   "至聖花博(商圈)"
+  ],
+  "official_bins": 13,
+  "located_bins": 0,
+  "bubbles": 13,
+  "walk_min": 6.3,
+  "list_walk_min": 1.3,
+  "nearest_bin": {
+   "lat": 25.071245,
+   "lng": 121.523482,
+   "address": "中山北路3段，北往南，花博公園圓山園區人行道",
+   "district": "中山區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 44,
+  "name": "雙連捷運站",
+  "name_en": "Shuanglian Station",
+  "district": "中山區",
+  "district_en": "Zhongshan",
+  "type": "mrt",
+  "lat": 25.0583,
+  "lng": 121.5204,
+  "business_districts": [
+   "中山北路婚紗(商圈)",
+   "寧夏夜市(商圈)",
+   "條通(商圈)",
+   "赤峰街(商圈)",
+   "中山捷運站周邊"
+  ],
+  "official_bins": 4,
+  "located_bins": 0,
+  "bubbles": 4,
+  "walk_min": 7.5,
+  "list_walk_min": 2.4,
+  "nearest_bin": {
+   "lat": 25.057092,
+   "lng": 121.516507,
+   "address": "民生西路198之10號（雙連市場）",
+   "district": "大同區"
+  },
+  "needs_more_bins": true,
+  "visitors": [
+   {
+    "site": "心中山線形公園及赤峰街商圈",
+    "monthly_visitors": 2513849,
+    "months_reported": 7,
+    "type": "area"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 45,
+  "name": "林森公園",
+  "name_en": "Linsen Park",
+  "district": "中山區",
+  "district_en": "Zhongshan",
+  "type": "attraction",
+  "lat": 25.053,
+  "lng": 121.525,
+  "business_districts": [
+   "中山(商圈)"
+  ],
+  "official_bins": 3,
+  "located_bins": 3,
+  "bubbles": 0,
+  "walk_min": 2.4,
+  "list_walk_min": 2.8,
+  "nearest_bin": {
+   "lat": 25.054088,
+   "lng": 121.525561,
+   "address": "林森北路247號",
+   "district": "中山區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 46,
+  "name": "康樂公園",
+  "name_en": "Kangle Park",
+  "district": "中山區",
+  "district_en": "Zhongshan",
+  "type": "attraction",
+  "lat": 25.053,
+  "lng": 121.523,
+  "business_districts": [
+   "中山(商圈)"
+  ],
+  "official_bins": 1,
+  "located_bins": 1,
+  "bubbles": 0,
+  "walk_min": 5.1,
+  "list_walk_min": 4.8,
+  "nearest_bin": {
+   "lat": 25.054088,
+   "lng": 121.525561,
+   "address": "林森北路247號",
+   "district": "中山區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 47,
+  "name": "欣欣百貨",
+  "name_en": "Shin Shin Department Store",
+  "district": "中山區",
+  "district_en": "Zhongshan",
+  "type": "mall",
+  "lat": 25.0533,
+  "lng": 121.5252,
+  "business_districts": [
+   "中山(商圈)"
+  ],
+  "official_bins": 9,
+  "located_bins": 3,
+  "bubbles": 6,
+  "walk_min": 1.7,
+  "list_walk_min": 1.6,
+  "nearest_bin": {
+   "lat": 25.054088,
+   "lng": 121.525561,
+   "address": "林森北路247號",
+   "district": "中山區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 48,
+  "name": "榮星公園",
+  "name_en": "Rongxing Park",
+  "district": "中山區",
+  "district_en": "Zhongshan",
+  "type": "attraction",
+  "lat": 25.0624,
+  "lng": 121.5406,
+  "business_districts": [],
+  "official_bins": 2,
+  "located_bins": 4,
+  "bubbles": 0,
+  "walk_min": 0.7,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 25.062502,
+   "lng": 121.540244,
+   "address": "民權東路3段(榮星花園二)",
+   "district": "中山區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 49,
+  "name": "行天宮捷運站",
+  "name_en": "Xingtian Temple Station",
+  "district": "中山區",
+  "district_en": "Zhongshan",
+  "type": "mrt",
+  "lat": 25.0594,
+  "lng": 121.5331,
+  "business_districts": [
+   "吉林路美食"
+  ],
+  "official_bins": 3,
+  "located_bins": 0,
+  "bubbles": 3,
+  "walk_min": 6.3,
+  "list_walk_min": 2.8,
+  "nearest_bin": {
+   "lat": 25.062533,
+   "lng": 121.533408,
+   "address": "民權東路2段與松江路口(東向西公車道)(二)",
+   "district": "中山區"
+  },
+  "needs_more_bins": true,
+  "visitors": [
+   {
+    "site": "行天宮",
+    "monthly_visitors": 49152,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 50,
+  "name": "中山國中捷運站",
+  "name_en": "Zhongshan Junior High School Station",
+  "district": "中山區",
+  "district_en": "Zhongshan",
+  "type": "mrt",
+  "lat": 25.0608,
+  "lng": 121.5441,
+  "business_districts": [
+   "中山國中捷運站周邊"
+  ],
+  "official_bins": 1,
+  "located_bins": 3,
+  "bubbles": 0,
+  "walk_min": 0.9,
+  "list_walk_min": 4.8,
+  "nearest_bin": {
+   "lat": 25.061262,
+   "lng": 121.54407,
+   "address": "復興北路386號",
+   "district": "中山區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 51,
+  "name": "南京復興捷運站",
+  "name_en": "Nanjing Fuxing Station",
+  "district": "中山區",
+  "district_en": "Zhongshan",
+  "type": "mrt",
+  "lat": 25.0522,
+  "lng": 121.5439,
+  "business_districts": [
+   "南京復興捷運站周邊"
+  ],
+  "official_bins": 2,
+  "located_bins": 1,
+  "bubbles": 1,
+  "walk_min": 4.7,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 25.05204,
+   "lng": 121.541322,
+   "address": "南京東路3段133號",
+   "district": "中山區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 52,
+  "name": "中山捷運站",
+  "name_en": "Zhongshan Station",
+  "district": "中山區",
+  "district_en": "Zhongshan",
+  "type": "mrt",
+  "lat": 25.0527,
+  "lng": 121.5204,
+  "business_districts": [
+   "中山北路婚紗(商圈)",
+   "中山捷運站周邊",
+   "朝陽服飾材料(商圈)",
+   "條通(商圈)",
+   "赤峰街(商圈)"
+  ],
+  "official_bins": 10,
+  "located_bins": 0,
+  "bubbles": 10,
+  "walk_min": 9.8,
+  "list_walk_min": 1.5,
+  "nearest_bin": {
+   "lat": 25.054088,
+   "lng": 121.525561,
+   "address": "林森北路247號",
+   "district": "中山區"
+  },
+  "needs_more_bins": true,
+  "visitors": [
+   {
+    "site": "心中山線形公園及赤峰街商圈",
+    "monthly_visitors": 2513849,
+    "months_reported": 7,
+    "type": "area"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 53,
+  "name": "民權西路捷運站",
+  "name_en": "Minquan W. Rd. Station",
+  "district": "中山區",
+  "district_en": "Zhongshan",
+  "type": "mrt",
+  "lat": 25.063,
+  "lng": 121.5197,
+  "business_districts": [
+   "晴光(商圈)"
+  ],
+  "official_bins": 14,
+  "located_bins": 4,
+  "bubbles": 10,
+  "walk_min": 1.6,
+  "list_walk_min": 1.3,
+  "nearest_bin": {
+   "lat": 25.063045,
+   "lng": 121.518817,
+   "address": "民權西路93號",
+   "district": "大同區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 54,
+  "name": "中山國小捷運站",
+  "name_en": "Zhongshan Elementary School Station",
+  "district": "中山區",
+  "district_en": "Zhongshan",
+  "type": "mrt",
+  "lat": 25.0628,
+  "lng": 121.5264,
+  "business_districts": [
+   "中山(商圈)"
+  ],
+  "official_bins": 4,
+  "located_bins": 0,
+  "bubbles": 4,
+  "walk_min": 10.0,
+  "list_walk_min": 2.4,
+  "nearest_bin": {
+   "lat": 25.058049,
+   "lng": 121.52478,
+   "address": "民生東路1段48號",
+   "district": "中山區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 55,
+  "name": "小南門捷運站",
+  "name_en": "Xiaonanmen Station",
+  "district": "中正區",
+  "district_en": "Zhongzheng",
+  "type": "mrt",
+  "lat": 25.035,
+  "lng": 121.51,
+  "business_districts": [],
+  "official_bins": 2,
+  "located_bins": 4,
+  "bubbles": 0,
+  "walk_min": 2.8,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 25.03522,
+   "lng": 121.511541,
+   "address": "愛國西路小南門4號出口",
+   "district": "中正區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "台北植物園",
+    "monthly_visitors": 135389,
+    "months_reported": 13,
+    "type": "nearby"
+   },
+   {
+    "site": "國立歷史博物館",
+    "monthly_visitors": 72992,
+    "months_reported": 13,
+    "type": "nearby"
+   },
+   {
+    "site": "國立臺灣藝術教育館",
+    "monthly_visitors": 44409,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 56,
+  "name": "中正紀念堂捷運站",
+  "name_en": "Chiang Kai-Shek Memorial Hall Station",
+  "district": "中正區",
+  "district_en": "Zhongzheng",
+  "type": "mrt",
+  "lat": 25.033,
+  "lng": 121.518,
+  "business_districts": [
+   "南昌家具(商圈)",
+   "愛國東路婚紗(商圈)"
+  ],
+  "official_bins": 6,
+  "located_bins": 9,
+  "bubbles": 0,
+  "walk_min": 1.3,
+  "list_walk_min": 2.0,
+  "nearest_bin": {
+   "lat": 25.032569,
+   "lng": 121.518497,
+   "address": "羅斯福路1段27號",
+   "district": "中正區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "國立中正紀念堂",
+    "monthly_visitors": 406072,
+    "months_reported": 13,
+    "type": "nearby"
+   },
+   {
+    "site": "國家兩廳院",
+    "monthly_visitors": 47705,
+    "months_reported": 7,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 57,
+  "name": "禮客outlet公館店",
+  "name_en": "LEECO Outlet Gongguan",
+  "district": "中正區",
+  "district_en": "Zhongzheng",
+  "type": "mall",
+  "lat": 25.014,
+  "lng": 121.534,
+  "business_districts": [
+   "臺大公館(商圈)"
+  ],
+  "official_bins": 2,
+  "located_bins": 6,
+  "bubbles": 0,
+  "walk_min": 1.2,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 25.01453,
+   "lng": 121.53427,
+   "address": "羅斯福路4段72號之1號",
+   "district": "中正區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "公館商圈",
+    "monthly_visitors": 806994,
+    "months_reported": 7,
+    "type": "area"
+   },
+   {
+    "site": "臺北自來水園區",
+    "monthly_visitors": 50834,
+    "months_reported": 13,
+    "type": "nearby"
+   },
+   {
+    "site": "寶藏巖",
+    "monthly_visitors": 43445,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 58,
+  "name": "華山公園",
+  "name_en": "Huashan Park",
+  "district": "中正區",
+  "district_en": "Zhongzheng",
+  "type": "attraction",
+  "lat": 25.047,
+  "lng": 121.523,
+  "business_districts": [],
+  "official_bins": 2,
+  "located_bins": 3,
+  "bubbles": 0,
+  "walk_min": 2.1,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 25.046474,
+   "lng": 121.52201,
+   "address": "天津街保六大門旁",
+   "district": "中正區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 59,
+  "name": "二二八和平公園",
+  "name_en": "228 Peace Memorial Park",
+  "district": "中正區",
+  "district_en": "Zhongzheng",
+  "type": "attraction",
+  "lat": 25.042,
+  "lng": 121.515,
+  "business_districts": [],
+  "official_bins": 8,
+  "located_bins": 4,
+  "bubbles": 4,
+  "walk_min": 2.2,
+  "list_walk_min": 1.7,
+  "nearest_bin": {
+   "lat": 25.0415,
+   "lng": 121.5160573,
+   "address": "公園路台大醫院公車站旁",
+   "district": "中正區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "國立臺灣博物館",
+    "monthly_visitors": 83365,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 60,
+  "name": "臺大醫院捷運站",
+  "name_en": "NTU Hospital Station",
+  "district": "中正區",
+  "district_en": "Zhongzheng",
+  "type": "mrt",
+  "lat": 25.043,
+  "lng": 121.516,
+  "business_districts": [
+   "榮町(商圈)",
+   "重慶南路書店(商圈)"
+  ],
+  "official_bins": 2,
+  "located_bins": 4,
+  "bubbles": 0,
+  "walk_min": 1.1,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 25.042533,
+   "lng": 121.51636,
+   "address": "公園路捷運台大站4號出入口)",
+   "district": "中正區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 61,
+  "name": "公館捷運站",
+  "name_en": "Gongguan Station",
+  "district": "中正區",
+  "district_en": "Zhongzheng",
+  "type": "mrt",
+  "lat": 25.0148,
+  "lng": 121.5344,
+  "business_districts": [
+   "臺大公館(商圈)"
+  ],
+  "official_bins": 4,
+  "located_bins": 6,
+  "bubbles": 0,
+  "walk_min": 0.5,
+  "list_walk_min": 2.4,
+  "nearest_bin": {
+   "lat": 25.014546,
+   "lng": 121.534322,
+   "address": "羅斯福路4段68號",
+   "district": "中正區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "公館商圈",
+    "monthly_visitors": 806994,
+    "months_reported": 7,
+    "type": "area"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 62,
+  "name": "西門捷運站",
+  "name_en": "Ximen Station",
+  "district": "中正區",
+  "district_en": "Zhongzheng",
+  "type": "mrt",
+  "lat": 25.042,
+  "lng": 121.509,
+  "business_districts": [
+   "中華路影音(商圈)",
+   "北門相機(商圈)",
+   "沅陵街(商圈)",
+   "西門町(商圈)"
+  ],
+  "official_bins": 2,
+  "located_bins": 39,
+  "bubbles": 0,
+  "walk_min": 2.1,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 25.041762,
+   "lng": 121.507902,
+   "address": "中華路1段160號",
+   "district": "萬華區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "西門町商圈",
+    "monthly_visitors": 2051057,
+    "months_reported": 13,
+    "type": "area"
+   },
+   {
+    "site": "西門紅樓",
+    "monthly_visitors": 459921,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 63,
+  "name": "台北站前地下街",
+  "name_en": "Zhanqian Metro Mall",
+  "district": "中正區",
+  "district_en": "Zhongzheng",
+  "type": "mall",
+  "lat": 25.046,
+  "lng": 121.514,
+  "business_districts": [
+   "重慶南路書店(商圈)"
+  ],
+  "official_bins": 12,
+  "located_bins": 0,
+  "bubbles": 12,
+  "walk_min": 7.7,
+  "list_walk_min": 1.4,
+  "nearest_bin": {
+   "lat": 25.049787,
+   "lng": 121.513294,
+   "address": "重慶北路1段與鄭州路口（2）",
+   "district": "大同區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 64,
+  "name": "新光三越台北站前店",
+  "name_en": "Shin Kong Mitsukoshi Taipei Station",
+  "district": "中正區",
+  "district_en": "Zhongzheng",
+  "type": "mall",
+  "lat": 25.046,
+  "lng": 121.515,
+  "business_districts": [
+   "重慶南路書店(商圈)"
+  ],
+  "official_bins": 13,
+  "located_bins": 0,
+  "bubbles": 13,
+  "walk_min": 7.4,
+  "list_walk_min": 1.3,
+  "nearest_bin": {
+   "lat": 25.042533,
+   "lng": 121.51636,
+   "address": "公園路捷運台大站4號出入口)",
+   "district": "中正區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 65,
+  "name": "善導寺捷運站",
+  "name_en": "Shandao Temple Station",
+  "district": "中正區",
+  "district_en": "Zhongzheng",
+  "type": "mrt",
+  "lat": 25.044,
+  "lng": 121.522,
+  "business_districts": [],
+  "official_bins": 5,
+  "located_bins": 11,
+  "bubbles": 0,
+  "walk_min": 1.9,
+  "list_walk_min": 2.1,
+  "nearest_bin": {
+   "lat": 25.044132,
+   "lng": 121.52094,
+   "address": "青島東路立法院第三會館左側",
+   "district": "中正區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 66,
+  "name": "忠孝新生捷運站",
+  "name_en": "Zhongxiao Xinsheng Station",
+  "district": "中正區",
+  "district_en": "Zhongzheng",
+  "type": "mrt",
+  "lat": 25.0417,
+  "lng": 121.5331,
+  "business_districts": [
+   "大光華(商圈)"
+  ],
+  "official_bins": 10,
+  "located_bins": 0,
+  "bubbles": 10,
+  "walk_min": 12.5,
+  "list_walk_min": 1.5,
+  "nearest_bin": {
+   "lat": 25.047347,
+   "lng": 121.530233,
+   "address": "新生北路1段76巷口 ",
+   "district": "中山區"
+  },
+  "needs_more_bins": true,
+  "visitors": [
+   {
+    "site": "光華商場",
+    "monthly_visitors": 627785,
+    "months_reported": 7,
+    "type": "nearby"
+   },
+   {
+    "site": "華山1914文化創意產業園區",
+    "monthly_visitors": 303782,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 67,
+  "name": "台大醫院捷運站",
+  "name_en": "NTU Hospital Station",
+  "district": "中正區",
+  "district_en": "Zhongzheng",
+  "type": "mrt",
+  "lat": 25.043,
+  "lng": 121.516,
+  "business_districts": [
+   "榮町(商圈)",
+   "重慶南路書店(商圈)"
+  ],
+  "official_bins": 2,
+  "located_bins": 4,
+  "bubbles": 0,
+  "walk_min": 1.1,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 25.042533,
+   "lng": 121.51636,
+   "address": "公園路捷運台大站4號出入口)",
+   "district": "中正區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 68,
+  "name": "東門捷運站",
+  "name_en": "Dongmen Station",
+  "district": "中正區",
+  "district_en": "Zhongzheng",
+  "type": "mrt",
+  "lat": 25.0338,
+  "lng": 121.528,
+  "business_districts": [
+   "永康(商圈)"
+  ],
+  "official_bins": 7,
+  "located_bins": 2,
+  "bubbles": 5,
+  "walk_min": 5.0,
+  "list_walk_min": 1.8,
+  "nearest_bin": {
+   "lat": 25.03193,
+   "lng": 121.52616,
+   "address": "愛國東路35之1號(公車站牌)2",
+   "district": "大安區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 69,
+  "name": "古亭捷運站",
+  "name_en": "Guting Station",
+  "district": "中正區",
+  "district_en": "Zhongzheng",
+  "type": "mrt",
+  "lat": 25.0263,
+  "lng": 121.5229,
+  "business_districts": [
+   "南昌家具(商圈)"
+  ],
+  "official_bins": 6,
+  "located_bins": 2,
+  "bubbles": 4,
+  "walk_min": 2.2,
+  "list_walk_min": 2.0,
+  "nearest_bin": {
+   "lat": 25.02721,
+   "lng": 121.52224,
+   "address": "羅斯福路2段74號前(捷運古亭站對面公車道)",
+   "district": "中正區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 70,
+  "name": "台電大樓站",
+  "name_en": "Taipower Building Station",
+  "district": "中正區",
+  "district_en": "Zhongzheng",
+  "type": "mrt",
+  "lat": 25.0205,
+  "lng": 121.5283,
+  "business_districts": [
+   "龍泉(商圈)"
+  ],
+  "official_bins": 4,
+  "located_bins": 0,
+  "bubbles": 4,
+  "walk_min": 8.2,
+  "list_walk_min": 2.4,
+  "nearest_bin": {
+   "lat": 25.017525,
+   "lng": 121.531405,
+   "address": "羅斯福路3段242號(公車候車亭)-1",
+   "district": "中正區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 71,
+  "name": "港墘捷運站",
+  "name_en": "Gangqian Station",
+  "district": "內湖區",
+  "district_en": "Neihu",
+  "type": "mrt",
+  "lat": 25.0801,
+  "lng": 121.5752,
+  "business_districts": [
+   "內湖737(商圈)",
+   "內湖量販店區"
+  ],
+  "official_bins": 1,
+  "located_bins": 3,
+  "bubbles": 0,
+  "walk_min": 3.8,
+  "list_walk_min": 4.8,
+  "nearest_bin": {
+   "lat": 25.079257,
+   "lng": 121.577044,
+   "address": "內湖路1段550號前50公尺處圓環",
+   "district": "內湖區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 72,
+  "name": "西湖捷運站",
+  "name_en": "Xihu Station",
+  "district": "內湖區",
+  "district_en": "Neihu",
+  "type": "mrt",
+  "lat": 25.082,
+  "lng": 121.567,
+  "business_districts": [
+   "西湖(商圈)"
+  ],
+  "official_bins": 1,
+  "located_bins": 0,
+  "bubbles": 1,
+  "walk_min": 8.3,
+  "list_walk_min": 4.8,
+  "nearest_bin": {
+   "lat": 25.084776,
+   "lng": 121.563642,
+   "address": "內湖路1段203巷28號對面",
+   "district": "內湖區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 73,
+  "name": "東湖捷運站",
+  "name_en": "Donghu Station",
+  "district": "內湖區",
+  "district_en": "Neihu",
+  "type": "mrt",
+  "lat": 25.0672,
+  "lng": 121.6114,
+  "business_districts": [
+   "東湖哈拉影城周邊"
+  ],
+  "official_bins": 2,
+  "located_bins": 2,
+  "bubbles": 0,
+  "walk_min": 0.3,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 25.067153,
+   "lng": 121.611256,
+   "address": "康寧路3段東湖捷運站2號出口",
+   "district": "內湖區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 74,
+  "name": "葫洲捷運站",
+  "name_en": "Huzhou Station",
+  "district": "內湖區",
+  "district_en": "Neihu",
+  "type": "mrt",
+  "lat": 25.0732,
+  "lng": 121.6074,
+  "business_districts": [],
+  "official_bins": 2,
+  "located_bins": 4,
+  "bubbles": 0,
+  "walk_min": 1.4,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 25.0726127,
+   "lng": 121.6069892,
+   "address": "康寧路3段16號葫洲捷運站2號出口",
+   "district": "內湖區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 75,
+  "name": "文德捷運站",
+  "name_en": "Wende Station",
+  "district": "內湖區",
+  "district_en": "Neihu",
+  "type": "mrt",
+  "lat": 25.078,
+  "lng": 121.585,
+  "business_districts": [],
+  "official_bins": 2,
+  "located_bins": 2,
+  "bubbles": 0,
+  "walk_min": 3.9,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 25.078615,
+   "lng": 121.582943,
+   "address": "文德路91號右側10公尺",
+   "district": "內湖區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 76,
+  "name": "內湖捷運站",
+  "name_en": "Neihu Station",
+  "district": "內湖區",
+  "district_en": "Neihu",
+  "type": "mrt",
+  "lat": 25.083,
+  "lng": 121.593,
+  "business_districts": [],
+  "official_bins": 5,
+  "located_bins": 3,
+  "bubbles": 2,
+  "walk_min": 1.0,
+  "list_walk_min": 2.1,
+  "nearest_bin": {
+   "lat": 25.082647,
+   "lng": 121.592608,
+   "address": "成功路4段64號",
+   "district": "內湖區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 77,
+  "name": "大湖公園捷運站",
+  "name_en": "Dahu Park Station",
+  "district": "內湖區",
+  "district_en": "Neihu",
+  "type": "mrt",
+  "lat": 25.083,
+  "lng": 121.602,
+  "business_districts": [],
+  "official_bins": 4,
+  "located_bins": 4,
+  "bubbles": 0,
+  "walk_min": 1.4,
+  "list_walk_min": 2.4,
+  "nearest_bin": {
+   "lat": 25.083526,
+   "lng": 121.602535,
+   "address": "成功路5段大湖公園捷運站2號出口",
+   "district": "內湖區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 78,
+  "name": "景美捷運站",
+  "name_en": "Jingmei Station",
+  "district": "文山區",
+  "district_en": "Wenshan",
+  "type": "mrt",
+  "lat": 24.993,
+  "lng": 121.543,
+  "business_districts": [
+   "景美夜市周邊"
+  ],
+  "official_bins": 4,
+  "located_bins": 4,
+  "bubbles": 0,
+  "walk_min": 1.6,
+  "list_walk_min": 2.4,
+  "nearest_bin": {
+   "lat": 24.992302,
+   "lng": 121.542557,
+   "address": "景中街30巷(愛買前)",
+   "district": "文山區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 79,
+  "name": "瀚星百貨",
+  "name_en": "Hanxing Department Store",
+  "district": "文山區",
+  "district_en": "Wenshan",
+  "type": "mall",
+  "lat": 24.991,
+  "lng": 121.544,
+  "business_districts": [
+   "景美夜市周邊"
+  ],
+  "official_bins": 7,
+  "located_bins": 3,
+  "bubbles": 4,
+  "walk_min": 2.0,
+  "list_walk_min": 1.8,
+  "nearest_bin": {
+   "lat": 24.990424,
+   "lng": 121.543072,
+   "address": "景興路244號前",
+   "district": "文山區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 80,
+  "name": "貓空纜車站",
+  "name_en": "Maokong Gondola Station",
+  "district": "文山區",
+  "district_en": "Wenshan",
+  "type": "mrt",
+  "lat": 24.968,
+  "lng": 121.588,
+  "business_districts": [
+   "貓空(商圈)"
+  ],
+  "official_bins": 5,
+  "located_bins": 8,
+  "bubbles": 0,
+  "walk_min": 0.6,
+  "list_walk_min": 2.1,
+  "nearest_bin": {
+   "lat": 24.968292,
+   "lng": 121.587896,
+   "address": "指南路3段38巷18-2號旁(貓空纜車站公車站牌對面)",
+   "district": "文山區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 81,
+  "name": "萬芳社區捷運站",
+  "name_en": "Wanfang Community Station",
+  "district": "文山區",
+  "district_en": "Wenshan",
+  "type": "mrt",
+  "lat": 24.998,
+  "lng": 121.568,
+  "business_districts": [],
+  "official_bins": 7,
+  "located_bins": 0,
+  "bubbles": 7,
+  "walk_min": 12.4,
+  "list_walk_min": 1.8,
+  "nearest_bin": {
+   "lat": 24.995304,
+   "lng": 121.57411,
+   "address": "新光路2段26號動物園汙水處理廠(河川側)-2",
+   "district": "文山區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 82,
+  "name": "動物園捷運站",
+  "name_en": "Taipei Zoo Station",
+  "district": "文山區",
+  "district_en": "Wenshan",
+  "type": "mrt",
+  "lat": 24.998,
+  "lng": 121.579,
+  "business_districts": [],
+  "official_bins": 12,
+  "located_bins": 5,
+  "bubbles": 7,
+  "walk_min": 3.0,
+  "list_walk_min": 1.4,
+  "nearest_bin": {
+   "lat": 24.998938,
+   "lng": 121.580268,
+   "address": "新光路2段32號捷運動物園站B1候車亭-1",
+   "district": "文山區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "臺北市立動物園",
+    "monthly_visitors": 201541,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 83,
+  "name": "萬芳醫院捷運站",
+  "name_en": "Wanfang Hospital Station",
+  "district": "文山區",
+  "district_en": "Wenshan",
+  "type": "mrt",
+  "lat": 24.999,
+  "lng": 121.558,
+  "business_districts": [
+   "萬芳(商圈)"
+  ],
+  "official_bins": 5,
+  "located_bins": 0,
+  "bubbles": 5,
+  "walk_min": 30.2,
+  "list_walk_min": 2.1,
+  "nearest_bin": {
+   "lat": 24.995304,
+   "lng": 121.57411,
+   "address": "新光路2段26號動物園汙水處理廠(河川側)-2",
+   "district": "文山區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 84,
+  "name": "木柵捷運站",
+  "name_en": "Muzha Station",
+  "district": "文山區",
+  "district_en": "Wenshan",
+  "type": "mrt",
+  "lat": 24.998,
+  "lng": 121.573,
+  "business_districts": [],
+  "official_bins": 2,
+  "located_bins": 0,
+  "bubbles": 2,
+  "walk_min": 5.6,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 24.995496,
+   "lng": 121.574408,
+   "address": "新光路2段26號動物園汙水處理廠(河川側)-1",
+   "district": "文山區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 85,
+  "name": "辛亥捷運站",
+  "name_en": "Xinhai Station",
+  "district": "文山區",
+  "district_en": "Wenshan",
+  "type": "mrt",
+  "lat": 25.005,
+  "lng": 121.557,
+  "business_districts": [],
+  "official_bins": 7,
+  "located_bins": 0,
+  "bubbles": 7,
+  "walk_min": 34.5,
+  "list_walk_min": 1.8,
+  "nearest_bin": {
+   "lat": 25.00783,
+   "lng": 121.53832,
+   "address": "羅斯福路5段27號公車專用道(1)",
+   "district": "文山區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 86,
+  "name": "萬隆捷運站",
+  "name_en": "Wanlong Station",
+  "district": "文山區",
+  "district_en": "Wenshan",
+  "type": "mrt",
+  "lat": 25.002,
+  "lng": 121.539,
+  "business_districts": [],
+  "official_bins": 4,
+  "located_bins": 0,
+  "bubbles": 4,
+  "walk_min": 8.8,
+  "list_walk_min": 2.4,
+  "nearest_bin": {
+   "lat": 24.99811,
+   "lng": 121.53675,
+   "address": "羅斯福路6段142巷與景福街交叉口",
+   "district": "文山區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 87,
+  "name": "新北投捷運站",
+  "name_en": "Xinbeitou Station",
+  "district": "北投區",
+  "district_en": "Beitou",
+  "type": "mrt",
+  "lat": 25.136,
+  "lng": 121.502,
+  "business_districts": [
+   "新北投溫泉(商圈)"
+  ],
+  "official_bins": 2,
+  "located_bins": 0,
+  "bubbles": 2,
+  "walk_min": 56.4,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 25.124294,
+   "lng": 121.530194,
+   "address": "中山北路7段141巷43號 (下方公園旁一)",
+   "district": "士林區"
+  },
+  "needs_more_bins": true,
+  "visitors": [
+   {
+    "site": "臺北市立圖書館北投分館",
+    "monthly_visitors": 35745,
+    "months_reported": 7,
+    "type": "nearby"
+   },
+   {
+    "site": "新北投車站",
+    "monthly_visitors": 35410,
+    "months_reported": 13,
+    "type": "nearby"
+   },
+   {
+    "site": "凱達格蘭文化館",
+    "monthly_visitors": 13670,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 88,
+  "name": "石牌捷運站",
+  "name_en": "Shipai Station",
+  "district": "北投區",
+  "district_en": "Beitou",
+  "type": "mrt",
+  "lat": 25.114,
+  "lng": 121.515,
+  "business_districts": [
+   "石牌捷運(商圈)",
+   "行義路溫泉美食(商圈)"
+  ],
+  "official_bins": 4,
+  "located_bins": 0,
+  "bubbles": 4,
+  "walk_min": 21.0,
+  "list_walk_min": 2.4,
+  "nearest_bin": {
+   "lat": 25.11291038,
+   "lng": 121.5264996,
+   "address": "中山北路6段天壽2號公園(中山北路6段面對405巷口左側)",
+   "district": "士林區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 89,
+  "name": "關渡自然公園",
+  "name_en": "Guandu Nature Park",
+  "district": "北投區",
+  "district_en": "Beitou",
+  "type": "attraction",
+  "lat": 25.118,
+  "lng": 121.464,
+  "business_districts": [],
+  "official_bins": 10,
+  "located_bins": 0,
+  "bubbles": 10,
+  "walk_min": 101.7,
+  "list_walk_min": 1.5,
+  "nearest_bin": {
+   "lat": 25.096283,
+   "lng": 121.514536,
+   "address": "承德路5段55號兒童新樂園公車站",
+   "district": "士林區"
+  },
+  "needs_more_bins": true,
+  "visitors": [
+   {
+    "site": "關渡自然公園",
+    "monthly_visitors": 7460,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": "coords_imprecise"
+ },
+ {
+  "id": 90,
+  "name": "關渡捷運站",
+  "name_en": "Guandu Station",
+  "district": "北投區",
+  "district_en": "Beitou",
+  "type": "mrt",
+  "lat": 25.125,
+  "lng": 121.467,
+  "business_districts": [],
+  "official_bins": 4,
+  "located_bins": 0,
+  "bubbles": 4,
+  "walk_min": 103.9,
+  "list_walk_min": 2.4,
+  "nearest_bin": {
+   "lat": 25.096283,
+   "lng": 121.514536,
+   "address": "承德路5段55號兒童新樂園公車站",
+   "district": "士林區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 91,
+  "name": "前山花鐘",
+  "name_en": "Yangmingshan Flower Clock",
+  "district": "北投區",
+  "district_en": "Beitou",
+  "type": "attraction",
+  "lat": 25.155,
+  "lng": 121.537,
+  "business_districts": [],
+  "official_bins": 10,
+  "located_bins": 0,
+  "bubbles": 10,
+  "walk_min": 37.1,
+  "list_walk_min": 1.5,
+  "nearest_bin": {
+   "lat": 25.138675,
+   "lng": 121.546582,
+   "address": "和平路10號旁(一)文化大學公車站",
+   "district": "士林區"
+  },
+  "needs_more_bins": true,
+  "visitors": [
+   {
+    "site": "陽明公園(陽明山)",
+    "monthly_visitors": 620289,
+    "months_reported": 13,
+    "type": "nearby"
+   },
+   {
+    "site": "草山行館",
+    "monthly_visitors": 1940,
+    "months_reported": 5,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 92,
+  "name": "北投捷運站",
+  "name_en": "Beitou Station",
+  "district": "北投區",
+  "district_en": "Beitou",
+  "type": "mrt",
+  "lat": 25.132,
+  "lng": 121.498,
+  "business_districts": [],
+  "official_bins": 10,
+  "located_bins": 0,
+  "bubbles": 10,
+  "walk_min": 60.5,
+  "list_walk_min": 1.5,
+  "nearest_bin": {
+   "lat": 25.124294,
+   "lng": 121.530194,
+   "address": "中山北路7段141巷43號 (下方公園旁一)",
+   "district": "士林區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 93,
+  "name": "奇岩捷運站",
+  "name_en": "Qiyan Station",
+  "district": "北投區",
+  "district_en": "Beitou",
+  "type": "mrt",
+  "lat": 25.125,
+  "lng": 121.501,
+  "business_districts": [],
+  "official_bins": 2,
+  "located_bins": 0,
+  "bubbles": 2,
+  "walk_min": 52.3,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 25.11291038,
+   "lng": 121.5264996,
+   "address": "中山北路6段天壽2號公園(中山北路6段面對405巷口左側)",
+   "district": "士林區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 94,
+  "name": "唭哩岸捷運站",
+  "name_en": "Qilian Station",
+  "district": "北投區",
+  "district_en": "Beitou",
+  "type": "mrt",
+  "lat": 25.12,
+  "lng": 121.506,
+  "business_districts": [],
+  "official_bins": 3,
+  "located_bins": 0,
+  "bubbles": 3,
+  "walk_min": 39.9,
+  "list_walk_min": 2.8,
+  "nearest_bin": {
+   "lat": 25.11291038,
+   "lng": 121.5264996,
+   "address": "中山北路6段天壽2號公園(中山北路6段面對405巷口左側)",
+   "district": "士林區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 95,
+  "name": "明德捷運站",
+  "name_en": "Mingde Station",
+  "district": "北投區",
+  "district_en": "Beitou",
+  "type": "mrt",
+  "lat": 25.109,
+  "lng": 121.518,
+  "business_districts": [],
+  "official_bins": 2,
+  "located_bins": 0,
+  "bubbles": 2,
+  "walk_min": 17.3,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 25.11291038,
+   "lng": 121.5264996,
+   "address": "中山北路6段天壽2號公園(中山北路6段面對405巷口左側)",
+   "district": "士林區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 96,
+  "name": "忠義捷運站",
+  "name_en": "Zhongyi Station",
+  "district": "北投區",
+  "district_en": "Beitou",
+  "type": "mrt",
+  "lat": 25.13,
+  "lng": 121.473,
+  "business_districts": [],
+  "official_bins": 2,
+  "located_bins": 0,
+  "bubbles": 2,
+  "walk_min": 101.4,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 25.096283,
+   "lng": 121.514536,
+   "address": "承德路5段55號兒童新樂園公車站",
+   "district": "士林區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 97,
+  "name": "南京復興捷運站",
+  "name_en": "Nanjing Fuxing Station",
+  "district": "松山區",
+  "district_en": "Songshan",
+  "type": "mrt",
+  "lat": 25.0522,
+  "lng": 121.5439,
+  "business_districts": [
+   "南京復興捷運站周邊"
+  ],
+  "official_bins": 4,
+  "located_bins": 1,
+  "bubbles": 3,
+  "walk_min": 4.7,
+  "list_walk_min": 2.4,
+  "nearest_bin": {
+   "lat": 25.05204,
+   "lng": 121.541322,
+   "address": "南京東路3段133號",
+   "district": "中山區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 98,
+  "name": "台北小巨蛋捷運站",
+  "name_en": "Taipei Arena Station",
+  "district": "松山區",
+  "district_en": "Songshan",
+  "type": "mrt",
+  "lat": 25.0521,
+  "lng": 121.5502,
+  "business_districts": [],
+  "official_bins": 4,
+  "located_bins": 11,
+  "bubbles": 0,
+  "walk_min": 0.9,
+  "list_walk_min": 2.4,
+  "nearest_bin": {
+   "lat": 25.0516476,
+   "lng": 121.5501235,
+   "address": "南京東路4段(捷運台北小巨蛋1號出口附近)",
+   "district": "松山區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 99,
+  "name": "微風廣場",
+  "name_en": "Breeze Center",
+  "district": "松山區",
+  "district_en": "Songshan",
+  "type": "mall",
+  "lat": 25.0461,
+  "lng": 121.5442,
+  "business_districts": [
+   "南京復興捷運站周邊"
+  ],
+  "official_bins": 22,
+  "located_bins": 0,
+  "bubbles": 22,
+  "walk_min": 9.3,
+  "list_walk_min": 1.0,
+  "nearest_bin": {
+   "lat": 25.041676,
+   "lng": 121.545723,
+   "address": "忠孝東路4段59號",
+   "district": "大安區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 100,
+  "name": "微風廣場南京店",
+  "name_en": "Breeze Nanjing",
+  "district": "松山區",
+  "district_en": "Songshan",
+  "type": "mall",
+  "lat": 25.0522,
+  "lng": 121.5473,
+  "business_districts": [
+   "南京復興捷運站周邊"
+  ],
+  "official_bins": 6,
+  "located_bins": 7,
+  "bubbles": 0,
+  "walk_min": 3.7,
+  "list_walk_min": 2.0,
+  "nearest_bin": {
+   "lat": 25.051795,
+   "lng": 121.549258,
+   "address": "南京東路4段1號對面(公車南京敦化路口小巨蛋站1)",
+   "district": "松山區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 101,
+  "name": "松山捷運站",
+  "name_en": "Songshan Station",
+  "district": "松山區",
+  "district_en": "Songshan",
+  "type": "mrt",
+  "lat": 25.0498,
+  "lng": 121.5778,
+  "business_districts": [
+   "五分埔(商圈)",
+   "饒河街觀光夜市*"
+  ],
+  "official_bins": 3,
+  "located_bins": 2,
+  "bubbles": 1,
+  "walk_min": 1.5,
+  "list_walk_min": 2.8,
+  "nearest_bin": {
+   "lat": 25.05054,
+   "lng": 121.577748,
+   "address": "八德路4段746號(松山國小)(捷運松山站5號出口)",
+   "district": "松山區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "饒河街觀光夜市",
+    "monthly_visitors": 1050105,
+    "months_reported": 7,
+    "type": "area"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 102,
+  "name": "南京三民捷運站",
+  "name_en": "Nanjing Sanmin Station",
+  "district": "松山區",
+  "district_en": "Songshan",
+  "type": "mrt",
+  "lat": 25.0516,
+  "lng": 121.5638,
+  "business_districts": [],
+  "official_bins": 2,
+  "located_bins": 4,
+  "bubbles": 0,
+  "walk_min": 0.6,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 25.051343,
+   "lng": 121.563599,
+   "address": "南京東路5段182號(捷運站)",
+   "district": "松山區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 103,
+  "name": "松山機場捷運站",
+  "name_en": "Songshan Airport Station",
+  "district": "松山區",
+  "district_en": "Songshan",
+  "type": "mrt",
+  "lat": 25.063,
+  "lng": 121.551,
+  "business_districts": [
+   "民族濱江汽車",
+   "民權水族聚集區",
+   "民生社區周邊"
+  ],
+  "official_bins": 7,
+  "located_bins": 1,
+  "bubbles": 6,
+  "walk_min": 2.8,
+  "list_walk_min": 1.8,
+  "nearest_bin": {
+   "lat": 25.0616679,
+   "lng": 121.5504746,
+   "address": "民生東路3段109號(公車站民生復興路口-西華飯店站/聯邦銀行)",
+   "district": "松山區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 104,
+  "name": "國父紀念館",
+  "name_en": "Sun Yat-Sen Memorial Hall",
+  "district": "信義區",
+  "district_en": "Xinyi",
+  "type": "attraction",
+  "lat": 25.039,
+  "lng": 121.56,
+  "business_districts": [],
+  "official_bins": 19,
+  "located_bins": 22,
+  "bubbles": 0,
+  "walk_min": 2.7,
+  "list_walk_min": 1.1,
+  "nearest_bin": {
+   "lat": 25.03908,
+   "lng": 121.561459,
+   "address": "逸仙路松高路口",
+   "district": "信義區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "國立國父紀念館",
+    "monthly_visitors": 227175,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 105,
+  "name": "國父紀念館捷運站",
+  "name_en": "Sun Yat-Sen Memorial Hall Station",
+  "district": "信義區",
+  "district_en": "Xinyi",
+  "type": "mrt",
+  "lat": 25.041,
+  "lng": 121.557,
+  "business_districts": [
+   "東區(商圈)"
+  ],
+  "official_bins": 7,
+  "located_bins": 8,
+  "bubbles": 0,
+  "walk_min": 1.8,
+  "list_walk_min": 1.8,
+  "nearest_bin": {
+   "lat": 25.0403813,
+   "lng": 121.5577379,
+   "address": "光復南路光復國小-1",
+   "district": "信義區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 106,
+  "name": "101站/世貿捷運站",
+  "name_en": "Taipei 101/World Trade Center Station",
+  "district": "信義區",
+  "district_en": "Xinyi",
+  "type": "mrt",
+  "lat": 25.032,
+  "lng": 121.563,
+  "business_districts": [
+   "吳興街(商圈)"
+  ],
+  "official_bins": 8,
+  "located_bins": 6,
+  "bubbles": 2,
+  "walk_min": 1.9,
+  "list_walk_min": 1.7,
+  "nearest_bin": {
+   "lat": 25.0327552,
+   "lng": 121.5623752,
+   "address": "信義路5段捷運101站2號出口前",
+   "district": "信義區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "信義公民會館",
+    "monthly_visitors": 47632,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 107,
+  "name": "松山文創園區",
+  "name_en": "Songshan Cultural and Creative Park",
+  "district": "信義區",
+  "district_en": "Xinyi",
+  "type": "attraction",
+  "lat": 25.044,
+  "lng": 121.56,
+  "business_districts": [],
+  "official_bins": 10,
+  "located_bins": 0,
+  "bubbles": 10,
+  "walk_min": 5.7,
+  "list_walk_min": 1.5,
+  "nearest_bin": {
+   "lat": 25.0411741,
+   "lng": 121.5598202,
+   "address": "忠孝東路4段國館第2停車場",
+   "district": "信義區"
+  },
+  "needs_more_bins": true,
+  "visitors": [
+   {
+    "site": "松山文創園區",
+    "monthly_visitors": 964742,
+    "months_reported": 13,
+    "type": "nearby"
+   },
+   {
+    "site": "臺北文化體育園區",
+    "monthly_visitors": 415389,
+    "months_reported": 7,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 108,
+  "name": "鐵道博物館",
+  "name_en": "National Railway Museum",
+  "district": "信義區",
+  "district_en": "Xinyi",
+  "type": "attraction",
+  "lat": 25.047,
+  "lng": 121.562,
+  "business_districts": [],
+  "official_bins": 15,
+  "located_bins": 0,
+  "bubbles": 15,
+  "walk_min": 8.4,
+  "list_walk_min": 1.2,
+  "nearest_bin": {
+   "lat": 25.049896,
+   "lng": 121.565344,
+   "address": "東興路12號",
+   "district": "松山區"
+  },
+  "needs_more_bins": true,
+  "visitors": [
+   {
+    "site": "國家鐵道博物館",
+    "monthly_visitors": 49965,
+    "months_reported": 7,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 109,
+  "name": "Bellavita百貨",
+  "name_en": "BELLAVITA",
+  "district": "信義區",
+  "district_en": "Xinyi",
+  "type": "mall",
+  "lat": 25.039,
+  "lng": 121.567,
+  "business_districts": [
+   "信義計畫區百貨"
+  ],
+  "official_bins": 12,
+  "located_bins": 7,
+  "bubbles": 5,
+  "walk_min": 0.9,
+  "list_walk_min": 1.4,
+  "nearest_bin": {
+   "lat": 25.039011,
+   "lng": 121.567474,
+   "address": "松高路寒舍艾美酒店前2",
+   "district": "信義區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "信義商圈",
+    "monthly_visitors": 2548596,
+    "months_reported": 7,
+    "type": "area"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 110,
+  "name": "新光三越-A4",
+  "name_en": "Shin Kong Mitsukoshi A4",
+  "district": "信義區",
+  "district_en": "Xinyi",
+  "type": "mall",
+  "lat": 25.0396,
+  "lng": 121.567,
+  "business_districts": [
+   "信義計畫區百貨"
+  ],
+  "official_bins": 10,
+  "located_bins": 7,
+  "bubbles": 3,
+  "walk_min": 1.5,
+  "list_walk_min": 1.5,
+  "nearest_bin": {
+   "lat": 25.039011,
+   "lng": 121.567474,
+   "address": "松高路寒舍艾美酒店前2",
+   "district": "信義區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "信義商圈",
+    "monthly_visitors": 2548596,
+    "months_reported": 7,
+    "type": "area"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 111,
+  "name": "新光三越-A8",
+  "name_en": "Shin Kong Mitsukoshi A8",
+  "district": "信義區",
+  "district_en": "Xinyi",
+  "type": "mall",
+  "lat": 25.0378,
+  "lng": 121.5668,
+  "business_districts": [
+   "信義計畫區百貨"
+  ],
+  "official_bins": 9,
+  "located_bins": 11,
+  "bubbles": 0,
+  "walk_min": 2.2,
+  "list_walk_min": 1.6,
+  "nearest_bin": {
+   "lat": 25.037783,
+   "lng": 121.565588,
+   "address": "松智路松壽廣場前1",
+   "district": "信義區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "信義商圈",
+    "monthly_visitors": 2548596,
+    "months_reported": 7,
+    "type": "area"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 112,
+  "name": "新光三越-A9",
+  "name_en": "Shin Kong Mitsukoshi A9",
+  "district": "信義區",
+  "district_en": "Xinyi",
+  "type": "mall",
+  "lat": 25.0366,
+  "lng": 121.5668,
+  "business_districts": [
+   "信義計畫區百貨"
+  ],
+  "official_bins": 4,
+  "located_bins": 12,
+  "bubbles": 0,
+  "walk_min": 1.3,
+  "list_walk_min": 2.4,
+  "nearest_bin": {
+   "lat": 25.035938,
+   "lng": 121.566869,
+   "address": "松壽路新光三越A9館前1",
+   "district": "信義區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "信義商圈",
+    "monthly_visitors": 2548596,
+    "months_reported": 7,
+    "type": "area"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 113,
+  "name": "新光三越-A11",
+  "name_en": "Shin Kong Mitsukoshi A11",
+  "district": "信義區",
+  "district_en": "Xinyi",
+  "type": "mall",
+  "lat": 25.0361,
+  "lng": 121.5674,
+  "business_districts": [
+   "信義計畫區百貨"
+  ],
+  "official_bins": 13,
+  "located_bins": 10,
+  "bubbles": 3,
+  "walk_min": 0.7,
+  "list_walk_min": 1.3,
+  "nearest_bin": {
+   "lat": 25.03575,
+   "lng": 121.56733,
+   "address": "松壽路華納威秀手機門市前公車站",
+   "district": "信義區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "信義商圈",
+    "monthly_visitors": 2548596,
+    "months_reported": 7,
+    "type": "area"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 114,
+  "name": "新光三越-A19",
+  "name_en": "Shin Kong Mitsukoshi A19",
+  "district": "信義區",
+  "district_en": "Xinyi",
+  "type": "mall",
+  "lat": 25.036,
+  "lng": 121.566,
+  "business_districts": [
+   "信義計畫區百貨"
+  ],
+  "official_bins": 2,
+  "located_bins": 13,
+  "bubbles": 0,
+  "walk_min": 1.0,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 25.035934,
+   "lng": 121.566571,
+   "address": "松壽路新光三越A9館前2",
+   "district": "信義區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "信義商圈",
+    "monthly_visitors": 2548596,
+    "months_reported": 7,
+    "type": "area"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 115,
+  "name": "臺北101",
+  "name_en": "Taipei 101",
+  "district": "信義區",
+  "district_en": "Xinyi",
+  "type": "attraction",
+  "lat": 25.033,
+  "lng": 121.564,
+  "business_districts": [
+   "信義計畫區百貨"
+  ],
+  "official_bins": 60,
+  "located_bins": 9,
+  "bubbles": 51,
+  "walk_min": 0.5,
+  "list_walk_min": 0.6,
+  "nearest_bin": {
+   "lat": 25.0327734,
+   "lng": 121.5641049,
+   "address": "信義路5段18號旁",
+   "district": "信義區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "信義商圈",
+    "monthly_visitors": 2548596,
+    "months_reported": 7,
+    "type": "area"
+   },
+   {
+    "site": "台北101",
+    "monthly_visitors": 1153284,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 116,
+  "name": "信義微風",
+  "name_en": "Breeze Xinyi",
+  "district": "信義區",
+  "district_en": "Xinyi",
+  "type": "mall",
+  "lat": 25.039,
+  "lng": 121.567,
+  "business_districts": [
+   "信義計畫區百貨"
+  ],
+  "official_bins": 8,
+  "located_bins": 7,
+  "bubbles": 1,
+  "walk_min": 0.9,
+  "list_walk_min": 1.7,
+  "nearest_bin": {
+   "lat": 25.039011,
+   "lng": 121.567474,
+   "address": "松高路寒舍艾美酒店前2",
+   "district": "信義區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "信義商圈",
+    "monthly_visitors": 2548596,
+    "months_reported": 7,
+    "type": "area"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 117,
+  "name": "市府轉運站",
+  "name_en": "Taipei City Hall Bus Station",
+  "district": "信義區",
+  "district_en": "Xinyi",
+  "type": "other",
+  "lat": 25.04,
+  "lng": 121.564,
+  "business_districts": [
+   "信義計畫區百貨"
+  ],
+  "official_bins": 5,
+  "located_bins": 10,
+  "bubbles": 0,
+  "walk_min": 2.1,
+  "list_walk_min": 2.1,
+  "nearest_bin": {
+   "lat": 25.039158,
+   "lng": 121.564644,
+   "address": "松高路市府北門地下道出口前",
+   "district": "信義區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "信義商圈",
+    "monthly_visitors": 2548596,
+    "months_reported": 7,
+    "type": "area"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 118,
+  "name": "永春捷運站",
+  "name_en": "Yongchun Station",
+  "district": "信義區",
+  "district_en": "Xinyi",
+  "type": "mrt",
+  "lat": 25.04,
+  "lng": 121.576,
+  "business_districts": [
+   "永春捷運站周邊"
+  ],
+  "official_bins": 5,
+  "located_bins": 0,
+  "bubbles": 5,
+  "walk_min": 10.3,
+  "list_walk_min": 2.1,
+  "nearest_bin": {
+   "lat": 25.041543,
+   "lng": 121.57062,
+   "address": "忠孝東路5段257號後方",
+   "district": "信義區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 119,
+  "name": "後山埤捷運站",
+  "name_en": "Houshanpi Station",
+  "district": "信義區",
+  "district_en": "Xinyi",
+  "type": "mrt",
+  "lat": 25.045,
+  "lng": 121.582,
+  "business_districts": [],
+  "official_bins": 12,
+  "located_bins": 0,
+  "bubbles": 12,
+  "walk_min": 13.5,
+  "list_walk_min": 1.4,
+  "nearest_bin": {
+   "lat": 25.05054,
+   "lng": 121.577748,
+   "address": "八德路4段746號(松山國小)(捷運松山站5號出口)",
+   "district": "松山區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 120,
+  "name": "象山捷運站",
+  "name_en": "Xiangshan Station",
+  "district": "信義區",
+  "district_en": "Xinyi",
+  "type": "mrt",
+  "lat": 25.032,
+  "lng": 121.57,
+  "business_districts": [],
+  "official_bins": 3,
+  "located_bins": 2,
+  "bubbles": 1,
+  "walk_min": 2.1,
+  "list_walk_min": 2.8,
+  "nearest_bin": {
+   "lat": 25.0326291,
+   "lng": 121.5690814,
+   "address": "信義路5段126號",
+   "district": "信義區"
+  },
+  "needs_more_bins": false,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 121,
+  "name": "麟光捷運站",
+  "name_en": "Linguang Station",
+  "district": "信義區",
+  "district_en": "Xinyi",
+  "type": "mrt",
+  "lat": 25.0185,
+  "lng": 121.5588,
+  "business_districts": [],
+  "official_bins": 14,
+  "located_bins": 0,
+  "bubbles": 14,
+  "walk_min": 16.8,
+  "list_walk_min": 1.3,
+  "nearest_bin": {
+   "lat": 25.0234724,
+   "lng": 121.5513409,
+   "address": "基隆路2段224號",
+   "district": "大安區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 122,
+  "name": "昆陽捷運站",
+  "name_en": "Kunyang Station",
+  "district": "南港區",
+  "district_en": "Nangang",
+  "type": "mrt",
+  "lat": 25.05,
+  "lng": 121.592,
+  "business_districts": [],
+  "official_bins": 1,
+  "located_bins": 0,
+  "bubbles": 1,
+  "walk_min": 13.9,
+  "list_walk_min": 4.8,
+  "nearest_bin": {
+   "lat": 25.05112,
+   "lng": 121.599515,
+   "address": "忠孝東路7段東往西方向斑馬線旁1",
+   "district": "南港區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 123,
+  "name": "南港捷運站",
+  "name_en": "Nangang Station",
+  "district": "南港區",
+  "district_en": "Nangang",
+  "type": "mrt",
+  "lat": 25.052,
+  "lng": 121.606,
+  "business_districts": [
+   "南港車站CITYLINK周邊"
+  ],
+  "official_bins": 2,
+  "located_bins": 1,
+  "bubbles": 1,
+  "walk_min": 5.1,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 25.05163,
+   "lng": 121.603229,
+   "address": "忠孝東路7段265巷斜對面",
+   "district": "南港區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 124,
+  "name": "南港軟體園區捷運站",
+  "name_en": "Nangang Software Park Station",
+  "district": "南港區",
+  "district_en": "Nangang",
+  "type": "mrt",
+  "lat": 25.059,
+  "lng": 121.616,
+  "business_districts": [
+   "中國信託金融園區"
+  ],
+  "official_bins": 1,
+  "located_bins": 0,
+  "bubbles": 1,
+  "walk_min": 5.6,
+  "list_walk_min": 4.8,
+  "nearest_bin": {
+   "lat": 25.060341,
+   "lng": 121.618684,
+   "address": "經貿一路(lalaport天橋旁)",
+   "district": "南港區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 125,
+  "name": "南港LALAPORT",
+  "name_en": "LaLaport Nangang",
+  "district": "南港區",
+  "district_en": "Nangang",
+  "type": "mall",
+  "lat": 25.05,
+  "lng": 121.6,
+  "business_districts": [],
+  "official_bins": 18,
+  "located_bins": 2,
+  "bubbles": 16,
+  "walk_min": 2.4,
+  "list_walk_min": 1.1,
+  "nearest_bin": {
+   "lat": 25.05116,
+   "lng": 121.599796,
+   "address": "忠孝東路7段東往西方向斑馬線旁2",
+   "district": "南港區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "臺北流行音樂中心",
+    "monthly_visitors": 50371,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": "coords_imprecise"
+ },
+ {
+  "id": 126,
+  "name": "南港展覽館捷運站",
+  "name_en": "Taipei Nangang Exhibition Center Station",
+  "district": "南港區",
+  "district_en": "Nangang",
+  "type": "mrt",
+  "lat": 25.055,
+  "lng": 121.617,
+  "business_districts": [],
+  "official_bins": 6,
+  "located_bins": 0,
+  "bubbles": 6,
+  "walk_min": 11.2,
+  "list_walk_min": 2.0,
+  "nearest_bin": {
+   "lat": 25.060341,
+   "lng": 121.618684,
+   "address": "經貿一路(lalaport天橋旁)",
+   "district": "南港區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ },
+ {
+  "id": 127,
+  "name": "西門捷運站",
+  "name_en": "Ximen Station",
+  "district": "萬華區",
+  "district_en": "Wanhua",
+  "type": "mrt",
+  "lat": 25.042,
+  "lng": 121.509,
+  "business_districts": [
+   "中華路影音(商圈)",
+   "北門相機(商圈)",
+   "沅陵街(商圈)",
+   "西門町(商圈)"
+  ],
+  "official_bins": 2,
+  "located_bins": 39,
+  "bubbles": 0,
+  "walk_min": 2.1,
+  "list_walk_min": 3.4,
+  "nearest_bin": {
+   "lat": 25.041762,
+   "lng": 121.507902,
+   "address": "中華路1段160號",
+   "district": "萬華區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "西門町商圈",
+    "monthly_visitors": 2051057,
+    "months_reported": 13,
+    "type": "area"
+   },
+   {
+    "site": "西門紅樓",
+    "monthly_visitors": 459921,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 128,
+  "name": "龍山寺捷運站",
+  "name_en": "Longshan Temple Station",
+  "district": "萬華區",
+  "district_en": "Wanhua",
+  "type": "mrt",
+  "lat": 25.035,
+  "lng": 121.499,
+  "business_districts": [
+   "加蚋(商圈)",
+   "和平西路鳥鋪聚集區",
+   "艋舺(商圈)",
+   "艋舺夜市(商圈)",
+   "萬華街區(商圈)"
+  ],
+  "official_bins": 1,
+  "located_bins": 3,
+  "bubbles": 0,
+  "walk_min": 1.0,
+  "list_walk_min": 4.8,
+  "nearest_bin": {
+   "lat": 25.03449,
+   "lng": 121.498925,
+   "address": "西園路1段與大理街交叉口",
+   "district": "萬華區"
+  },
+  "needs_more_bins": false,
+  "visitors": [
+   {
+    "site": "龍山寺",
+    "monthly_visitors": 88481,
+    "months_reported": 13,
+    "type": "nearby"
+   },
+   {
+    "site": "臺北製糖所文化園區",
+    "monthly_visitors": 2184,
+    "months_reported": 13,
+    "type": "nearby"
+   }
+  ],
+  "location_note": null
+ },
+ {
+  "id": 129,
+  "name": "青年公園",
+  "name_en": "Youth Park",
+  "district": "萬華區",
+  "district_en": "Wanhua",
+  "type": "attraction",
+  "lat": 25.021,
+  "lng": 121.506,
+  "business_districts": [],
+  "official_bins": 11,
+  "located_bins": 0,
+  "bubbles": 11,
+  "walk_min": 22.4,
+  "list_walk_min": 1.4,
+  "nearest_bin": {
+   "lat": 25.031086,
+   "lng": 121.511203,
+   "address": "南海路49號",
+   "district": "中正區"
+  },
+  "needs_more_bins": true,
+  "visitors": [],
+  "location_note": null
+ }
+]

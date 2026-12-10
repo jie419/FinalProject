@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About the data · Trash Bins, Come Back!</title>
+  <meta name="description" content="Where the numbers on Trash Bins, Come Back! come from, how we calculated them, and what they can't tell you.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&family=Noto+Serif+TC:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#about">Skip to the content</a>
+
+  <header class="site-header">
+    <a class="site-title" href="index.html">Trash Bins, Come Back!</a>
+  </header>
+
+  <main id="about" class="about">
+    <section aria-labelledby="about-title">
+      <p class="about-back"><a href="index.html">← Back to the map</a></p>
+      <h1 id="about-title">About the data</h1>
+      <p class="about-lead">Where our numbers come from, how we worked them out, and what they can't tell you.</p>
+
+      <!-- On this page -->
+      <nav aria-label="On this page" class="about-nav">
+        <ul>
+          <li><a href="#bins">The bins</a></li>
+          <li><a href="#walking">Walking time</a></li>
+          <li><a href="#bubbles">Bubble bins</a></li>
+          <li><a href="#fix">How many bins would fix it?</a></li>
+          <li><a href="#game-method">The game</a></li>
+          <li><a href="#limits">What this can't tell you</a></li>
+          <li><a href="#sources">Sources</a></li>
+        </ul>
+      </nav>
+
+      <h2 id="bins">The bins</h2>
+      <p>We use the city's list of pedestrian trash bin locations: <strong>661 street bins</strong> in 2026. An archived copy of the same list from 2020 has <strong>1,811</strong>. 28 of those rows have no usable location, so the 2020 map shows 1,783 dots.</p>
+      <p>The city counts bins in <em>sets</em> (one general-waste box and one recycling box). It reports about 2,000 sets in 2022 and 806 sets in August 2026. Sets and list rows don't match exactly, so we never mix the two.</p>
+      <p>Our data only has <strong>street</strong> bins. Bins inside MRT stations, and bins that night markets put up themselves, are not included.</p>
+
+      <h2 id="walking">Walking time</h2>
+      <p>For 130 places the city lists (MRT stations, malls and sights), we measured the walk to the nearest street bin:</p>
+      <p class="about-formula">straight-line distance × 1.3 ÷ 72 m per minute</p>
+      <p>A business district is an area, not one spot. So for each business district we check spots every 50 m within 300 m of its places, and ask: how far do <strong>9 in 10 of those spots</strong> have to walk? That way one bin by the MRT exit doesn't make the whole area look fine, and people at the edge still count.</p>
+      <ul>
+        <li><strong>× 1.3</strong> allows for detours, because you can't walk through buildings. Studies of city streets put this between 1.14 and 1.49.</li>
+        <li><strong>72 m per minute</strong> (1.2 m/s) is the average walking speed measured at Taiwanese crosswalks.</li>
+      </ul>
+      <p><strong>5 minutes</strong> is our line for "needs more bins". It's our choice, not an official standard. For comparison, Halifax, Canada puts a bin at each end of a block, about 1.4 minutes apart, so 5 minutes is generous.</p>
+
+      <h2 id="bubbles">Bubble bins</h2>
+      <p>The city also lists how many bins are near each of the 130 places, but without locations. When that number is higher than the bins we can find within 300 m, we draw the difference as <em>bubble bins</em>: on the list, but we don't know where.</p>
+
+      <h2 id="fix">How many bins would fix it?</h2>
+      <p>Bins have to be <strong>close enough</strong> and <strong>big enough</strong>. For each busy area we take whichever of these needs more:</p>
+      <ul>
+        <li><strong>Close enough:</strong> in every business district, 9 in 10 spots are within a 5-minute walk of a bin.</li>
+        <li><strong>Big enough:</strong> imagine every visitor finishes one bubble tea (a 700 ml cup). One set has a 120 L general-waste box, emptied up to 10 times a day downtown.</li>
+      </ul>
+      <p>Our result is <strong>about 193 more sets</strong>, or about 546 if bins are emptied only 4 times a day. Even then, Taipei would have 854 street bins: under half of the 2020 total (47%).</p>
+      <p>The green dots on the map spread each area's new sets evenly to show how dense they would be, not exact spots. After adding them, sets would be about 116–193 m apart in the busiest areas. Ximending already has about one set every 85 m today.</p>
+
+      <h2 id="game-method">The game</h2>
+      <ul>
+        <li>You start at a random spot within 300 m of the business district you pick.</li>
+        <li>The route follows real streets: walking routes from OpenStreetMap (FOSSGIS OSRM). Time = route length ÷ speed. If no route is found, we use a straight line × 1.3.</li>
+        <li>On screen, 1 second = 1 minute. After 15 seconds the clock fast-forwards so the rest takes about 5 seconds; the timer still shows the real minutes.</li>
+        <li>The raccoon walks 72 m a minute. "Run at marathon pace" switches to 311 m a minute, the women-only marathon world-record pace (2:15:41).</li>
+        <li>"If our suggested bins were added" uses the same choices as your run: you walk for as long as you walked, then run if you switched.</li>
+      </ul>
+
+      <h2 id="limits">What this can't tell you</h2>
+      <ul>
+        <li>One bubble tea per visitor is a scenario, not a measurement.</li>
+        <li>Visitor numbers are monthly averages for a whole area, not people on one street.</li>
+        <li>A bin that's on the list but missing from the location data may still exist.</li>
+        <li>Two places have rough coordinates (Guandu Nature Park and LaLaport Nangang).</li>
+        <li>We only looked at busy areas, not homes, parks or bus stops.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul class="source-list">
+        <li>Taipei City Department of Environmental Protection — <a href="https://data.gov.tw/dataset/121355">Pedestrian trash bin locations and the 130-place list (data.gov.tw, 2026)</a></li>
+        <li>National Center for High-performance Computing, SciDM — <cite>Pedestrian trash bin locations, archived copy</cite> (Nov 2020)</li>
+        <li>Taipei City Department of Environmental Protection, via CNA and United Daily News (2026) — <cite>Official set counts, 2022–2026; bins emptied about 4 times a day outside downtown, up to 10 times downtown</cite></li>
+        <li>Taipei City Department of Environmental Protection, Facebook (10 Apr 2015) — <cite>One set = two 120 L boxes</cite>; same design seen in 2026</li>
+        <li>Taipei City Government — <cite>List of 65 business districts</cite> (2025)</li>
+        <li>Department of Information and Tourism, Taipei — <cite>Monthly visitor survey</cite>, Jul 2025 – Jul 2026</li>
+        <li>Chang, Woo &amp; Wang (2011) — <cite>Walking speeds at crosswalks in Taiwan</cite></li>
+        <li>Boeing (2017) — <cite>Street network circuity in US cities</cite></li>
+        <li>World Athletics (2026) — <cite>Women-only marathon world record, 2:15:41</cite> (used in the game)</li>
+        <li>OpenStreetMap contributors; walking routes by <a href="https://routing.openstreetmap.de/">FOSSGIS OSRM</a> (used in the game)</li>
+        <li>Esri — <em>World Street Map</em> tiles (used in the game)</li>
+      </ul>
+
+      <p class="about-back"><a href="index.html">← Back to the map</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-credit">Built by You-Jie Fan</p>
+  </footer>
+</body>
+</html>

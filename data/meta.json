@@ -1,0 +1,13 @@
+{
+ "walk_m_per_min": 72,
+ "run_m_per_min": 311.0,
+ "circuity": 1.3,
+ "count_radius_m": 300,
+ "threshold_min": 5,
+ "run_record": "Women-only marathon world record, 2:15:41, Tigst Assefa, London Marathon 2026-04-26 (World Athletics, ratified 2026-07-23)",
+ "walk_source": "Taiwan crosswalk field study, solo adults ≈ 1.2 m/s (張建彥 et al., 2009; Chang, Woo & Wang, 2011)",
+ "sets_context": {
+  "before": 1986,
+  "after_2026": 806
+ }
+}

@@ -1,0 +1,2082 @@
+[
+ {
+  "name": "中國信託金融園區",
+  "official_list": true,
+  "district": "南港區",
+  "tag": "玩在商圈",
+  "kind": "餐廳會館、休閒",
+  "point_ids": [
+   124
+  ],
+  "max_walk_min": 5.6,
+  "min_walk_min": 5.6,
+  "worst_point": "南港軟體園區捷運站",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "CTBC Financial Park",
+  "add": 1,
+  "walk_now": 8.8,
+  "walk_after": 4.5,
+  "marker_xy": [
+   608.9,
+   639.8
+  ],
+  "add_close": 1,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "中山(商圈)",
+  "official_list": true,
+  "district": "中山區",
+  "tag": "玩在商圈",
+  "kind": "百貨、精品街、飯店",
+  "point_ids": [
+   14,
+   43,
+   45,
+   46,
+   47,
+   54
+  ],
+  "max_walk_min": 10.0,
+  "min_walk_min": 1.7,
+  "worst_point": "中山國小捷運站",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Zhongshan",
+  "add": 3,
+  "walk_now": 10.2,
+  "walk_after": 4.5,
+  "marker_xy": [
+   254.5,
+   632.2
+  ],
+  "add_close": 3,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "中山北路婚紗(商圈)",
+  "official_list": true,
+  "district": "中山區",
+  "tag": "玩在商圈",
+  "kind": "以國際時尚精品、婚紗店為主",
+  "point_ids": [
+   44,
+   52
+  ],
+  "max_walk_min": 9.8,
+  "min_walk_min": 7.5,
+  "worst_point": "中山捷運站",
+  "needs_more_bins": true,
+  "area_visitors": {
+   "site": "心中山線形公園及赤峰街商圈",
+   "monthly_visitors": 2513849,
+   "months_reported": 7,
+   "type": "area"
+  },
+  "name_en": "Zhongshan N. Rd. Bridal Street",
+  "add": 5,
+  "walk_now": 9.9,
+  "walk_after": 1.4,
+  "marker_xy": [
+   242.4,
+   654.6
+  ],
+  "add_close": 2,
+  "add_big": 3,
+  "area_en": "Zhongshan Linear Park & Chifeng Street",
+  "cups_now_pct": 0,
+  "cups_after_pct": 100,
+  "visitors_per_day": 83795
+ },
+ {
+  "name": "中山國中捷運站周邊",
+  "official_list": true,
+  "district": "中山區",
+  "tag": "吃在商圈",
+  "kind": "各國美食料理",
+  "point_ids": [
+   50
+  ],
+  "max_walk_min": 0.9,
+  "min_walk_min": 0.9,
+  "worst_point": "中山國中捷運站",
+  "needs_more_bins": false,
+  "area_visitors": null,
+  "name_en": "Around Zhongshan Junior High School Station",
+  "add": 0,
+  "walk_now": 4.9,
+  "walk_after": 4.9,
+  "marker_xy": [
+   333.3,
+   632.2
+  ],
+  "add_close": 0,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "中山捷運站周邊",
+  "official_list": true,
+  "district": "中山區",
+  "tag": "買在商圈",
+  "kind": "設計服飾精品、美髮Salon、餐飲美食",
+  "point_ids": [
+   15,
+   16,
+   44,
+   52
+  ],
+  "max_walk_min": 10.0,
+  "min_walk_min": 7.5,
+  "worst_point": "中山地下街(中山站至京站)",
+  "needs_more_bins": true,
+  "area_visitors": {
+   "site": "心中山線形公園及赤峰街商圈",
+   "monthly_visitors": 2513849,
+   "months_reported": 7,
+   "type": "area"
+  },
+  "name_en": "Around Zhongshan Station",
+  "add": 17,
+  "walk_now": 9.5,
+  "walk_after": 1.4,
+  "marker_xy": [
+   240.9,
+   659.4
+  ],
+  "add_close": 1,
+  "add_big": 16,
+  "area_en": "Zhongshan Linear Park & Chifeng Street",
+  "cups_now_pct": 0,
+  "cups_after_pct": 100,
+  "visitors_per_day": 83795
+ },
+ {
+  "name": "中華路影音(商圈)",
+  "official_list": true,
+  "district": "中正區",
+  "tag": "買在商圈",
+  "kind": "以影音電器為主",
+  "point_ids": [
+   8,
+   62,
+   127
+  ],
+  "max_walk_min": 4.6,
+  "min_walk_min": 2.1,
+  "worst_point": "北門捷運站",
+  "needs_more_bins": false,
+  "area_visitors": {
+   "site": "大稻埕迪化街商圈",
+   "monthly_visitors": 1863241,
+   "months_reported": 7,
+   "type": "area"
+  },
+  "name_en": "Zhonghua Rd. Electronics",
+  "add": 4,
+  "walk_now": 6.8,
+  "walk_after": 2.6,
+  "marker_xy": [
+   201.0,
+   701.3
+  ],
+  "add_close": 2,
+  "add_big": 2,
+  "area_en": "Dadaocheng & Dihua Street",
+  "cups_now_pct": 19,
+  "cups_after_pct": 100,
+  "visitors_per_day": 62108
+ },
+ {
+  "name": "五分埔(商圈)",
+  "official_list": true,
+  "district": "信義區",
+  "tag": "買在商圈",
+  "kind": "以服飾批發為主",
+  "point_ids": [
+   101
+  ],
+  "max_walk_min": 1.5,
+  "min_walk_min": 1.5,
+  "worst_point": "松山捷運站",
+  "needs_more_bins": false,
+  "area_visitors": {
+   "site": "饒河街觀光夜市",
+   "monthly_visitors": 1050105,
+   "months_reported": 7,
+   "type": "area"
+  },
+  "name_en": "Wufenpu Clothing Market",
+  "add": 10,
+  "walk_now": 5.7,
+  "walk_after": 1.4,
+  "marker_xy": [
+   462.4,
+   678.8
+  ],
+  "add_close": 1,
+  "add_big": 9,
+  "area_en": "Raohe Street Night Market",
+  "cups_now_pct": 10,
+  "cups_after_pct": 100,
+  "visitors_per_day": 35004
+ },
+ {
+  "name": "信義計畫區百貨",
+  "official_list": true,
+  "district": "信義區",
+  "tag": "買在商圈",
+  "kind": "大型百貨、影城",
+  "point_ids": [
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117
+  ],
+  "max_walk_min": 2.2,
+  "min_walk_min": 0.5,
+  "worst_point": "新光三越-A8",
+  "needs_more_bins": false,
+  "area_visitors": {
+   "site": "信義商圈",
+   "monthly_visitors": 2548596,
+   "months_reported": 7,
+   "type": "area"
+  },
+  "name_en": "Xinyi Department Stores",
+  "add": 19,
+  "walk_now": 3.2,
+  "walk_after": 1.8,
+  "marker_xy": [
+   418.0,
+   731.0
+  ],
+  "add_close": 0,
+  "add_big": 19,
+  "area_en": "Xinyi shopping district",
+  "cups_now_pct": 62,
+  "cups_after_pct": 100,
+  "visitors_per_day": 84953
+ },
+ {
+  "name": "內湖737(商圈)",
+  "official_list": true,
+  "district": "內湖區",
+  "tag": "吃在商圈",
+  "kind": "以餐飲小吃為主",
+  "point_ids": [
+   71
+  ],
+  "max_walk_min": 3.8,
+  "min_walk_min": 3.8,
+  "worst_point": "港墘捷運站",
+  "needs_more_bins": false,
+  "area_visitors": null,
+  "name_en": "Neihu Lane 737",
+  "add": 1,
+  "walk_now": 7.9,
+  "walk_after": 4.5,
+  "marker_xy": [
+   452.5,
+   550.5
+  ],
+  "add_close": 1,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "內湖量販店區",
+  "official_list": true,
+  "district": "內湖區",
+  "tag": "玩在商圈",
+  "kind": "量販店、家具賣場、汽車百貨",
+  "point_ids": [
+   71
+  ],
+  "max_walk_min": 3.8,
+  "min_walk_min": 3.8,
+  "worst_point": "港墘捷運站",
+  "needs_more_bins": false,
+  "area_visitors": null,
+  "name_en": "Neihu Big-Box Stores",
+  "add": 0,
+  "walk_now": 7.9,
+  "walk_after": 4.5,
+  "marker_xy": [
+   452.5,
+   550.5
+  ],
+  "add_close": 0,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "加蚋(商圈)",
+  "official_list": true,
+  "district": "萬華區",
+  "tag": "吃在商圈",
+  "kind": "餐飲小吃",
+  "point_ids": [
+   128
+  ],
+  "max_walk_min": 1.0,
+  "min_walk_min": 1.0,
+  "worst_point": "龍山寺捷運站",
+  "needs_more_bins": false,
+  "area_visitors": null,
+  "name_en": "Jiana",
+  "add": 0,
+  "walk_now": 4.4,
+  "walk_after": 4.4,
+  "marker_xy": [
+   160.4,
+   741.4
+  ],
+  "add_close": 0,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "北門相機(商圈)",
+  "official_list": true,
+  "district": "中正區",
+  "tag": "玩在商圈",
+  "kind": "影音電器、攝影設備、餐飲",
+  "point_ids": [
+   8,
+   62,
+   127
+  ],
+  "max_walk_min": 4.6,
+  "min_walk_min": 2.1,
+  "worst_point": "北門捷運站",
+  "needs_more_bins": false,
+  "area_visitors": {
+   "site": "大稻埕迪化街商圈",
+   "monthly_visitors": 1863241,
+   "months_reported": 7,
+   "type": "area"
+  },
+  "name_en": "Beimen Camera Street",
+  "add": 3,
+  "walk_now": 6.8,
+  "walk_after": 2.6,
+  "marker_xy": [
+   201.0,
+   701.3
+  ],
+  "add_close": 0,
+  "add_big": 3,
+  "area_en": "Dadaocheng & Dihua Street",
+  "cups_now_pct": 19,
+  "cups_after_pct": 100,
+  "visitors_per_day": 62108
+ },
+ {
+  "name": "南京復興捷運站周邊",
+  "official_list": true,
+  "district": "松山區",
+  "tag": "吃在商圈",
+  "kind": "餐飲小吃、商務飯店、百貨量販",
+  "point_ids": [
+   51,
+   97,
+   99,
+   100
+  ],
+  "max_walk_min": 9.3,
+  "min_walk_min": 3.7,
+  "worst_point": "微風廣場",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Around Nanjing Fuxing Station",
+  "add": 3,
+  "walk_now": 9.4,
+  "walk_after": 4.6,
+  "marker_xy": [
+   336.0,
+   675.0
+  ],
+  "add_close": 3,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "南昌家具(商圈)",
+  "official_list": true,
+  "district": "中正區",
+  "tag": "玩在商圈",
+  "kind": "家具家飾業",
+  "point_ids": [
+   56,
+   69
+  ],
+  "max_walk_min": 2.2,
+  "min_walk_min": 1.3,
+  "worst_point": "古亭捷運站",
+  "needs_more_bins": false,
+  "area_visitors": null,
+  "name_en": "Nanchang Rd. Furniture",
+  "add": 1,
+  "walk_now": 5.8,
+  "walk_after": 4.3,
+  "marker_xy": [
+   242.6,
+   764.0
+  ],
+  "add_close": 1,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "南港車站CITYLINK周邊",
+  "official_list": true,
+  "district": "南港區",
+  "tag": "玩在商圈",
+  "kind": "餐飲、百貨量販、休閒",
+  "point_ids": [
+   123
+  ],
+  "max_walk_min": 5.1,
+  "min_walk_min": 5.1,
+  "worst_point": "南港捷運站",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Around Nangang Station (CITYLINK)",
+  "add": 1,
+  "walk_now": 9.1,
+  "walk_after": 4.6,
+  "marker_xy": [
+   570.5,
+   669.4
+  ],
+  "add_close": 1,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "吉林路美食",
+  "official_list": true,
+  "district": "中山區",
+  "tag": "吃在商圈",
+  "kind": "養生推拿、命理諮詢、餐飲小吃",
+  "point_ids": [
+   49
+  ],
+  "max_walk_min": 6.3,
+  "min_walk_min": 6.3,
+  "worst_point": "行天宮捷運站",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Jilin Rd. Food",
+  "add": 1,
+  "walk_now": 8.6,
+  "walk_after": 4.5,
+  "marker_xy": [
+   291.1,
+   638.1
+  ],
+  "add_close": 1,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "吳興街(商圈)",
+  "official_list": true,
+  "district": "信義區",
+  "tag": "吃在商圈",
+  "kind": "傳統市場、餐飲店、醫療相關用品、飲品",
+  "point_ids": [
+   106
+  ],
+  "max_walk_min": 1.9,
+  "min_walk_min": 1.9,
+  "worst_point": "101站/世貿捷運站",
+  "needs_more_bins": false,
+  "area_visitors": null,
+  "name_en": "Wuxing Street",
+  "add": 1,
+  "walk_now": 5.3,
+  "walk_after": 2.3,
+  "marker_xy": [
+   405.7,
+   754.1
+  ],
+  "add_close": 1,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "和平西路鳥鋪聚集區",
+  "official_list": true,
+  "district": "萬華區",
+  "tag": "買在商圈",
+  "kind": "鳥禽、寵物用品批發零售",
+  "point_ids": [
+   128
+  ],
+  "max_walk_min": 1.0,
+  "min_walk_min": 1.0,
+  "worst_point": "龍山寺捷運站",
+  "needs_more_bins": false,
+  "area_visitors": null,
+  "name_en": "Heping W. Rd. Bird Shops",
+  "add": 0,
+  "walk_now": 4.4,
+  "walk_after": 4.4,
+  "marker_xy": [
+   160.4,
+   741.4
+  ],
+  "add_close": 0,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "四平陽光(商圈)",
+  "official_list": true,
+  "district": "中山區",
+  "tag": "買在商圈",
+  "kind": "生活用品、精品服飾、餐飲小吃",
+  "point_ids": [
+   39
+  ],
+  "max_walk_min": 0.4,
+  "min_walk_min": 0.4,
+  "worst_point": "松江南京捷運站",
+  "needs_more_bins": false,
+  "area_visitors": null,
+  "name_en": "Siping Street",
+  "add": 0,
+  "walk_now": 4.1,
+  "walk_after": 4.1,
+  "marker_xy": [
+   290.7,
+   669.9
+  ],
+  "add_close": 0,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "圓山(商圈)",
+  "official_list": true,
+  "district": "大同區",
+  "tag": "吃在商圈",
+  "kind": "餐飲小吃",
+  "point_ids": [
+   43
+  ],
+  "max_walk_min": 6.3,
+  "min_walk_min": 6.3,
+  "worst_point": "圓山捷運站",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Yuanshan",
+  "add": 0,
+  "walk_now": 8.1,
+  "walk_after": 4.4,
+  "marker_xy": [
+   240.9,
+   587.8
+  ],
+  "add_close": 0,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "圓環太平永樂(商圈)",
+  "official_list": true,
+  "district": "大同區",
+  "tag": "吃在商圈",
+  "kind": "以餐飲、南北貨、文創業為主",
+  "point_ids": [
+   8
+  ],
+  "max_walk_min": 4.6,
+  "min_walk_min": 4.6,
+  "worst_point": "北門捷運站",
+  "needs_more_bins": false,
+  "area_visitors": {
+   "site": "大稻埕迪化街商圈",
+   "monthly_visitors": 1863241,
+   "months_reported": 7,
+   "type": "area"
+  },
+  "name_en": "Yuanhuan, Taiping & Yongle",
+  "add": 2,
+  "walk_now": 7.7,
+  "walk_after": 1.9,
+  "marker_xy": [
+   205.6,
+   680.4
+  ],
+  "add_close": 0,
+  "add_big": 2,
+  "area_en": "Dadaocheng & Dihua Street",
+  "cups_now_pct": 19,
+  "cups_after_pct": 100,
+  "visitors_per_day": 62108
+ },
+ {
+  "name": "士林捷運站周邊",
+  "official_list": true,
+  "district": "士林區",
+  "tag": "吃在商圈",
+  "kind": "餐飲、服飾、日用品、家飾、喜餅",
+  "point_ids": [
+   2
+  ],
+  "max_walk_min": 2.2,
+  "min_walk_min": 2.2,
+  "worst_point": "士林捷運站",
+  "needs_more_bins": false,
+  "area_visitors": {
+   "site": "士林觀光夜市",
+   "monthly_visitors": 598129,
+   "months_reported": 7,
+   "type": "area"
+  },
+  "name_en": "Around Shilin Station",
+  "add": 1,
+  "walk_now": 5.7,
+  "walk_after": 3.6,
+  "marker_xy": [
+   265.8,
+   496.3
+  ],
+  "add_close": 1,
+  "add_big": 0,
+  "area_en": "Shilin Night Market",
+  "cups_now_pct": 100,
+  "cups_after_pct": 100,
+  "visitors_per_day": 19938
+ },
+ {
+  "name": "士林觀光夜市(商圈)",
+  "official_list": true,
+  "district": "士林區",
+  "tag": "吃在商圈",
+  "kind": "以餐飲小吃、服飾為主",
+  "point_ids": [
+   1,
+   2
+  ],
+  "max_walk_min": 2.2,
+  "min_walk_min": 0.2,
+  "worst_point": "士林捷運站",
+  "needs_more_bins": false,
+  "area_visitors": {
+   "site": "士林觀光夜市",
+   "monthly_visitors": 598129,
+   "months_reported": 7,
+   "type": "area"
+  },
+  "name_en": "Shilin Night Market",
+  "add": 0,
+  "walk_now": 5.1,
+  "walk_after": 4.0,
+  "marker_xy": [
+   262.8,
+   513.6
+  ],
+  "add_close": 0,
+  "add_big": 0,
+  "area_en": "Shilin Night Market",
+  "cups_now_pct": 100,
+  "cups_after_pct": 100,
+  "visitors_per_day": 19938
+ },
+ {
+  "name": "大光華(商圈)",
+  "official_list": true,
+  "district": "中正區",
+  "tag": "買在商圈",
+  "kind": "以電腦、電腦周邊、數位相機及3C科技產品為主",
+  "point_ids": [
+   32,
+   66
+  ],
+  "max_walk_min": 12.5,
+  "min_walk_min": 12.5,
+  "worst_point": "忠孝新生捷運站",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Guanghua Digital",
+  "add": 2,
+  "walk_now": 16.4,
+  "walk_after": 4.9,
+  "marker_xy": [
+   291.1,
+   713.0
+  ],
+  "add_close": 2,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "大直(商圈)",
+  "official_list": true,
+  "district": "中山區",
+  "tag": "玩在商圈",
+  "kind": "購物中心、百貨量販、精品旅館、棒球及高爾夫球練習場、餐飲小吃、日常生活相關",
+  "point_ids": [
+   40,
+   41,
+   42
+  ],
+  "max_walk_min": 32.1,
+  "min_walk_min": 14.8,
+  "worst_point": "大直捷運站",
+  "needs_more_bins": true,
+  "area_visitors": {
+   "site": "大直商圈",
+   "monthly_visitors": 998804,
+   "months_reported": 7,
+   "type": "area"
+  },
+  "name_en": "Dazhi",
+  "add": 20,
+  "walk_now": 32.2,
+  "walk_after": 2.6,
+  "marker_xy": [
+   364.3,
+   541.2
+  ],
+  "add_close": 5,
+  "add_big": 15,
+  "area_en": "Dazhi",
+  "cups_now_pct": 0,
+  "cups_after_pct": 100,
+  "visitors_per_day": 33293
+ },
+ {
+  "name": "大龍峒(商圈)",
+  "official_list": true,
+  "district": "大同區",
+  "tag": "玩在商圈",
+  "kind": "以中醫、茶莊及香鋪為主",
+  "point_ids": [
+   11,
+   12,
+   43
+  ],
+  "max_walk_min": 8.6,
+  "min_walk_min": 6.3,
+  "worst_point": "大龍峒保安宮",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Dalongdong",
+  "add": 1,
+  "walk_now": 9.3,
+  "walk_after": 4.6,
+  "marker_xy": [
+   230.9,
+   583.0
+  ],
+  "add_close": 1,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "天母(商圈)",
+  "official_list": true,
+  "district": "士林區",
+  "tag": "買在商圈",
+  "kind": "餐飲、手工創意商品、百貨",
+  "point_ids": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "max_walk_min": 19.0,
+  "min_walk_min": 1.9,
+  "worst_point": "天母SOGO",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Tianmu",
+  "add": 3,
+  "walk_now": 17.7,
+  "walk_after": 4.9,
+  "marker_xy": [
+   272.2,
+   428.2
+  ],
+  "add_close": 3,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "寧夏夜市(商圈)",
+  "official_list": true,
+  "district": "大同區",
+  "tag": "吃在商圈",
+  "kind": "以夜市、餐飲小吃為主",
+  "point_ids": [
+   44
+  ],
+  "max_walk_min": 7.5,
+  "min_walk_min": 7.5,
+  "worst_point": "雙連捷運站",
+  "needs_more_bins": true,
+  "area_visitors": {
+   "site": "心中山線形公園及赤峰街商圈",
+   "monthly_visitors": 2513849,
+   "months_reported": 7,
+   "type": "area"
+  },
+  "name_en": "Ningxia Night Market",
+  "add": 3,
+  "walk_now": 7.4,
+  "walk_after": 1.5,
+  "marker_xy": [
+   242.4,
+   642.8
+  ],
+  "add_close": 0,
+  "add_big": 3,
+  "area_en": "Zhongshan Linear Park & Chifeng Street",
+  "cups_now_pct": 0,
+  "cups_after_pct": 100,
+  "visitors_per_day": 83795
+ },
+ {
+  "name": "建國南路藝品古玩",
+  "official_list": true,
+  "district": "大安區",
+  "tag": "買在商圈",
+  "kind": "藝品古玩",
+  "point_ids": [
+   33
+  ],
+  "max_walk_min": 15.0,
+  "min_walk_min": 15.0,
+  "worst_point": "大安捷運站",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Jianguo S. Rd. Antiques",
+  "add": 2,
+  "walk_now": 15.5,
+  "walk_after": 4.9,
+  "marker_xy": [
+   331.0,
+   749.4
+  ],
+  "add_close": 2,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "後站(商圈)",
+  "official_list": true,
+  "district": "大同區",
+  "tag": "買在商圈",
+  "kind": "以精品服飾、配件飾品批發零售為主",
+  "point_ids": [
+   10,
+   19
+  ],
+  "max_walk_min": 5.2,
+  "min_walk_min": 2.1,
+  "worst_point": "台北車站捷運站",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Taipei Back Station Shopping District",
+  "add": 1,
+  "walk_now": 6.9,
+  "walk_after": 3.4,
+  "marker_xy": [
+   224.6,
+   685.8
+  ],
+  "add_close": 1,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "愛國東路婚紗(商圈)",
+  "official_list": true,
+  "district": "中正區",
+  "tag": "買在商圈",
+  "kind": "婚紗攝影",
+  "point_ids": [
+   56
+  ],
+  "max_walk_min": 1.3,
+  "min_walk_min": 1.3,
+  "worst_point": "中正紀念堂捷運站",
+  "needs_more_bins": false,
+  "area_visitors": null,
+  "name_en": "Aiguo E. Rd. Bridal Street",
+  "add": 0,
+  "walk_now": 3.9,
+  "walk_after": 3.9,
+  "marker_xy": [
+   233.2,
+   749.9
+  ],
+  "add_close": 0,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "承德路中古汽車(商圈)",
+  "official_list": true,
+  "district": "士林區",
+  "tag": "買在商圈",
+  "kind": "以二手汽車買賣為主",
+  "point_ids": [
+   1,
+   2
+  ],
+  "max_walk_min": 2.2,
+  "min_walk_min": 0.2,
+  "worst_point": "士林捷運站",
+  "needs_more_bins": false,
+  "area_visitors": {
+   "site": "士林觀光夜市",
+   "monthly_visitors": 598129,
+   "months_reported": 7,
+   "type": "area"
+  },
+  "name_en": "Chengde Rd. Used Cars",
+  "add": 0,
+  "walk_now": 5.1,
+  "walk_after": 4.0,
+  "marker_xy": [
+   262.8,
+   513.6
+  ],
+  "add_close": 0,
+  "add_big": 0,
+  "area_en": "Shilin Night Market",
+  "cups_now_pct": 100,
+  "cups_after_pct": 100,
+  "visitors_per_day": 19938
+ },
+ {
+  "name": "文昌家具(商圈)",
+  "official_list": true,
+  "district": "大安區",
+  "tag": "玩在商圈",
+  "kind": "以家具為主",
+  "point_ids": [
+   31
+  ],
+  "max_walk_min": 9.6,
+  "min_walk_min": 9.6,
+  "worst_point": "信義安和捷運站",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Wenchang Furniture Street",
+  "add": 2,
+  "walk_now": 12.7,
+  "walk_after": 4.9,
+  "marker_xy": [
+   365.1,
+   750.3
+  ],
+  "add_close": 2,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "新北投溫泉(商圈)",
+  "official_list": true,
+  "district": "北投區",
+  "tag": "玩在商圈",
+  "kind": "以溫泉業、餐飲業為主",
+  "point_ids": [
+   87
+  ],
+  "max_walk_min": 56.4,
+  "min_walk_min": 56.4,
+  "worst_point": "新北投捷運站",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Xinbeitou Hot Springs",
+  "add": 2,
+  "walk_now": 60.1,
+  "walk_after": 4.9,
+  "marker_xy": [
+   171.9,
+   313.9
+  ],
+  "add_close": 2,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "景美夜市周邊",
+  "official_list": true,
+  "district": "文山區",
+  "tag": "吃在商圈",
+  "kind": "早市以傳統市場、晚市以餐飲小吃、服飾為主",
+  "point_ids": [
+   78,
+   79
+  ],
+  "max_walk_min": 2.0,
+  "min_walk_min": 1.6,
+  "worst_point": "瀚星百貨",
+  "needs_more_bins": false,
+  "area_visitors": null,
+  "name_en": "Around Jingmei Night Market",
+  "add": 1,
+  "walk_now": 6.0,
+  "walk_after": 5.0,
+  "marker_xy": [
+   330.9,
+   923.4
+  ],
+  "add_close": 1,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "晴光(商圈)",
+  "official_list": true,
+  "district": "中山區",
+  "tag": "吃在商圈",
+  "kind": "以餐飲小吃為主",
+  "point_ids": [
+   18,
+   53
+  ],
+  "max_walk_min": 1.6,
+  "min_walk_min": 1.6,
+  "worst_point": "民權西路捷運站",
+  "needs_more_bins": false,
+  "area_visitors": null,
+  "name_en": "Qingguang",
+  "add": 1,
+  "walk_now": 6.2,
+  "walk_after": 3.6,
+  "marker_xy": [
+   239.7,
+   622.9
+  ],
+  "add_close": 1,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "朝陽服飾材料(商圈)",
+  "official_list": true,
+  "district": "大同區",
+  "tag": "買在商圈",
+  "kind": "以服飾配件、材料批發為主",
+  "point_ids": [
+   52
+  ],
+  "max_walk_min": 9.8,
+  "min_walk_min": 9.8,
+  "worst_point": "中山捷運站",
+  "needs_more_bins": true,
+  "area_visitors": {
+   "site": "心中山線形公園及赤峰街商圈",
+   "monthly_visitors": 2513849,
+   "months_reported": 7,
+   "type": "area"
+  },
+  "name_en": "Chaoyang Fabric & Notions",
+  "add": 2,
+  "walk_now": 10.4,
+  "walk_after": 1.4,
+  "marker_xy": [
+   242.4,
+   666.5
+  ],
+  "add_close": 0,
+  "add_big": 2,
+  "area_en": "Zhongshan Linear Park & Chifeng Street",
+  "cups_now_pct": 0,
+  "cups_after_pct": 100,
+  "visitors_per_day": 83795
+ },
+ {
+  "name": "東區(商圈)",
+  "official_list": true,
+  "district": "大安區",
+  "tag": "玩在商圈",
+  "kind": "以服飾、百貨、特色餐廳及連鎖餐飲店為主",
+  "point_ids": [
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   105
+  ],
+  "max_walk_min": 8.9,
+  "min_walk_min": 0.9,
+  "worst_point": "國父紀念館捷運站",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "East District",
+  "add": 3,
+  "walk_now": 9.2,
+  "walk_after": 4.6,
+  "marker_xy": [
+   353.0,
+   711.5
+  ],
+  "add_close": 3,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "東湖哈拉影城周邊",
+  "official_list": true,
+  "district": "內湖區",
+  "tag": "玩在商圈",
+  "kind": "餐飲、小吃、生活百貨",
+  "point_ids": [
+   73
+  ],
+  "max_walk_min": 0.3,
+  "min_walk_min": 0.3,
+  "worst_point": "東湖捷運站",
+  "needs_more_bins": false,
+  "area_visitors": null,
+  "name_en": "Around Donghu Hala Cinema",
+  "add": 0,
+  "walk_now": 4.9,
+  "walk_after": 4.9,
+  "marker_xy": [
+   591.2,
+   605.1
+  ],
+  "add_close": 0,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "條通(商圈)",
+  "official_list": true,
+  "district": "中山區",
+  "tag": "吃在商圈",
+  "kind": "會員制酒店、燒烤、居酒屋",
+  "point_ids": [
+   44,
+   52
+  ],
+  "max_walk_min": 9.8,
+  "min_walk_min": 7.5,
+  "worst_point": "中山捷運站",
+  "needs_more_bins": true,
+  "area_visitors": {
+   "site": "心中山線形公園及赤峰街商圈",
+   "monthly_visitors": 2513849,
+   "months_reported": 7,
+   "type": "area"
+  },
+  "name_en": "Tiaotong",
+  "add": 5,
+  "walk_now": 9.9,
+  "walk_after": 1.4,
+  "marker_xy": [
+   242.4,
+   654.6
+  ],
+  "add_close": 0,
+  "add_big": 5,
+  "area_en": "Zhongshan Linear Park & Chifeng Street",
+  "cups_now_pct": 0,
+  "cups_after_pct": 100,
+  "visitors_per_day": 83795
+ },
+ {
+  "name": "榮町(商圈)",
+  "official_list": true,
+  "district": "中正區",
+  "tag": "玩在商圈",
+  "kind": "以咖啡廳、文創小店、特色餐廳、才藝班及補習班為主",
+  "point_ids": [
+   60,
+   67
+  ],
+  "max_walk_min": 1.1,
+  "min_walk_min": 1.1,
+  "worst_point": "臺大醫院捷運站",
+  "needs_more_bins": false,
+  "area_visitors": null,
+  "name_en": "Rongding (Sakaecho)",
+  "add": 0,
+  "walk_now": 5.6,
+  "walk_after": 4.3,
+  "marker_xy": [
+   225.5,
+   707.5
+  ],
+  "add_close": 0,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "民族濱江汽車",
+  "official_list": true,
+  "district": "中山區",
+  "tag": "買在商圈",
+  "kind": "汽車買賣、汽車保養、汽車維修",
+  "point_ids": [
+   103
+  ],
+  "max_walk_min": 2.8,
+  "min_walk_min": 2.8,
+  "worst_point": "松山機場捷運站",
+  "needs_more_bins": false,
+  "area_visitors": null,
+  "name_en": "Minzu & Binjiang Car Dealers",
+  "add": 1,
+  "walk_now": 7.1,
+  "walk_after": 4.5,
+  "marker_xy": [
+   359.7,
+   622.9
+  ],
+  "add_close": 1,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "民權水族聚集區",
+  "official_list": true,
+  "district": "松山區",
+  "tag": "買在商圈",
+  "kind": "水族寵物用品",
+  "point_ids": [
+   103
+  ],
+  "max_walk_min": 2.8,
+  "min_walk_min": 2.8,
+  "worst_point": "松山機場捷運站",
+  "needs_more_bins": false,
+  "area_visitors": null,
+  "name_en": "Minquan Aquarium Shops",
+  "add": 0,
+  "walk_now": 7.1,
+  "walk_after": 4.5,
+  "marker_xy": [
+   359.7,
+   622.9
+  ],
+  "add_close": 0,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "民生社區周邊",
+  "official_list": true,
+  "district": "松山區",
+  "tag": "玩在商圈",
+  "kind": "",
+  "point_ids": [
+   103
+  ],
+  "max_walk_min": 2.8,
+  "min_walk_min": 2.8,
+  "worst_point": "松山機場捷運站",
+  "needs_more_bins": false,
+  "area_visitors": null,
+  "name_en": "Around Minsheng Community",
+  "add": 0,
+  "walk_now": 7.1,
+  "walk_after": 4.5,
+  "marker_xy": [
+   359.7,
+   622.9
+  ],
+  "add_close": 0,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "永康(商圈)",
+  "official_list": true,
+  "district": "大安區",
+  "tag": "吃在商圈",
+  "kind": "以特色餐飲、古董藝品及服飾為主",
+  "point_ids": [
+   28,
+   68
+  ],
+  "max_walk_min": 6.3,
+  "min_walk_min": 5.0,
+  "worst_point": "永康公園",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Yongkang Street",
+  "add": 2,
+  "walk_now": 8.3,
+  "walk_after": 4.6,
+  "marker_xy": [
+   274.6,
+   751.4
+  ],
+  "add_close": 2,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "永春捷運站周邊",
+  "official_list": true,
+  "district": "信義區",
+  "tag": "吃在商圈",
+  "kind": "餐飲、小吃、金融機構、傳統市集",
+  "point_ids": [
+   118
+  ],
+  "max_walk_min": 10.3,
+  "min_walk_min": 10.3,
+  "worst_point": "永春捷運站",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Around Yongchun Station",
+  "add": 2,
+  "walk_now": 13.8,
+  "walk_after": 4.9,
+  "marker_xy": [
+   455.5,
+   720.2
+  ],
+  "add_close": 2,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "沅陵街(商圈)",
+  "official_list": true,
+  "district": "中正區",
+  "tag": "買在商圈",
+  "kind": "以皮鞋、服飾為主",
+  "point_ids": [
+   62,
+   127
+  ],
+  "max_walk_min": 2.1,
+  "min_walk_min": 2.1,
+  "worst_point": "西門捷運站",
+  "needs_more_bins": false,
+  "area_visitors": {
+   "site": "西門町商圈",
+   "monthly_visitors": 2051057,
+   "months_reported": 13,
+   "type": "area"
+  },
+  "name_en": "Yuanling Street",
+  "add": 0,
+  "walk_now": 5.5,
+  "walk_after": 2.9,
+  "marker_xy": [
+   198.7,
+   711.8
+  ],
+  "add_close": 0,
+  "add_big": 0,
+  "area_en": "Ximending",
+  "cups_now_pct": 98,
+  "cups_after_pct": 100,
+  "visitors_per_day": 68369
+ },
+ {
+  "name": "石牌捷運(商圈)",
+  "official_list": true,
+  "district": "北投區",
+  "tag": "吃在商圈",
+  "kind": "餐飲、日常生活用品",
+  "point_ids": [
+   88
+  ],
+  "max_walk_min": 21.0,
+  "min_walk_min": 21.0,
+  "worst_point": "石牌捷運站",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Shipai Station Area",
+  "add": 1,
+  "walk_now": 24.7,
+  "walk_after": 4.9,
+  "marker_xy": [
+   221.7,
+   407.0
+  ],
+  "add_close": 1,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "至聖花博(商圈)",
+  "official_list": true,
+  "district": "大同區",
+  "tag": "玩在商圈",
+  "kind": "藝文、親子遊憩",
+  "point_ids": [
+   43
+  ],
+  "max_walk_min": 6.3,
+  "min_walk_min": 6.3,
+  "worst_point": "圓山捷運站",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Zhisheng & Expo Park",
+  "add": 0,
+  "walk_now": 8.1,
+  "walk_after": 4.4,
+  "marker_xy": [
+   240.9,
+   587.8
+  ],
+  "add_close": 0,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "臺北大橋頭延三(商圈)",
+  "official_list": true,
+  "district": "大同區",
+  "tag": "吃在商圈",
+  "kind": "夜市、餐飲小吃、機車業",
+  "point_ids": [
+   13
+  ],
+  "max_walk_min": 3.7,
+  "min_walk_min": 3.7,
+  "worst_point": "大橋頭捷運站",
+  "needs_more_bins": false,
+  "area_visitors": {
+   "site": "大稻埕迪化街商圈",
+   "monthly_visitors": 1863241,
+   "months_reported": 7,
+   "type": "area"
+  },
+  "name_en": "Taipei Bridge & Yansan Night Market",
+  "add": 5,
+  "walk_now": 5.9,
+  "walk_after": 1.8,
+  "marker_xy": [
+   213.7,
+   622.5
+  ],
+  "add_close": 1,
+  "add_big": 4,
+  "area_en": "Dadaocheng & Dihua Street",
+  "cups_now_pct": 19,
+  "cups_after_pct": 100,
+  "visitors_per_day": 62108
+ },
+ {
+  "name": "臺大公館(商圈)",
+  "official_list": true,
+  "district": "中正區",
+  "tag": "玩在商圈",
+  "kind": "以異國小吃、餐館、運動用品店、手機電訊及咖啡小店為主",
+  "point_ids": [
+   35,
+   57,
+   61
+  ],
+  "max_walk_min": 1.2,
+  "min_walk_min": 0.5,
+  "worst_point": "禮客outlet公館店",
+  "needs_more_bins": false,
+  "area_visitors": {
+   "site": "公館商圈",
+   "monthly_visitors": 806994,
+   "months_reported": 7,
+   "type": "area"
+  },
+  "name_en": "NTU Gongguan",
+  "add": 10,
+  "walk_now": 4.9,
+  "walk_after": 1.9,
+  "marker_xy": [
+   295.6,
+   828.0
+  ],
+  "add_close": 0,
+  "add_big": 10,
+  "area_en": "Gongguan",
+  "cups_now_pct": 38,
+  "cups_after_pct": 100,
+  "visitors_per_day": 26900
+ },
+ {
+  "name": "艋舺(商圈)",
+  "official_list": true,
+  "district": "萬華區",
+  "tag": "玩在商圈",
+  "kind": "餐飲小吃、服飾、青草店、佛具店",
+  "point_ids": [
+   128
+  ],
+  "max_walk_min": 1.0,
+  "min_walk_min": 1.0,
+  "worst_point": "龍山寺捷運站",
+  "needs_more_bins": false,
+  "area_visitors": null,
+  "name_en": "Monga",
+  "add": 0,
+  "walk_now": 4.4,
+  "walk_after": 4.4,
+  "marker_xy": [
+   160.4,
+   741.4
+  ],
+  "add_close": 0,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "艋舺夜市(商圈)",
+  "official_list": true,
+  "district": "萬華區",
+  "tag": "吃在商圈",
+  "kind": "以夜市小吃為主",
+  "point_ids": [
+   128
+  ],
+  "max_walk_min": 1.0,
+  "min_walk_min": 1.0,
+  "worst_point": "龍山寺捷運站",
+  "needs_more_bins": false,
+  "area_visitors": null,
+  "name_en": "Monga Night Market",
+  "add": 0,
+  "walk_now": 4.4,
+  "walk_after": 4.4,
+  "marker_xy": [
+   160.4,
+   741.4
+  ],
+  "add_close": 0,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "華陰街(商圈)",
+  "official_list": true,
+  "district": "大同區",
+  "tag": "買在商圈",
+  "kind": "精品服飾、配件飾品批發零售",
+  "point_ids": [
+   19
+  ],
+  "max_walk_min": 5.2,
+  "min_walk_min": 5.2,
+  "worst_point": "台北車站捷運站",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Huayin Street",
+  "add": 0,
+  "walk_now": 7.2,
+  "walk_after": 3.7,
+  "marker_xy": [
+   229.4,
+   693.6
+  ],
+  "add_close": 0,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "萬芳(商圈)",
+  "official_list": true,
+  "district": "文山區",
+  "tag": "吃在商圈",
+  "kind": "醫療用品、連鎖餐飲、日常生活用品、傳統小吃坊",
+  "point_ids": [
+   83
+  ],
+  "max_walk_min": 30.2,
+  "min_walk_min": 30.2,
+  "worst_point": "萬芳醫院捷運站",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Wanfang",
+  "add": 2,
+  "walk_now": 30.8,
+  "walk_after": 4.9,
+  "marker_xy": [
+   386.5,
+   893.8
+  ],
+  "add_close": 2,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "萬華街區(商圈)",
+  "official_list": true,
+  "district": "萬華區",
+  "tag": "吃在商圈",
+  "kind": "以百年老店、小吃美食為大宗",
+  "point_ids": [
+   128
+  ],
+  "max_walk_min": 1.0,
+  "min_walk_min": 1.0,
+  "worst_point": "龍山寺捷運站",
+  "needs_more_bins": false,
+  "area_visitors": null,
+  "name_en": "Wanhua Old Streets",
+  "add": 0,
+  "walk_now": 4.4,
+  "walk_after": 4.4,
+  "marker_xy": [
+   160.4,
+   741.4
+  ],
+  "add_close": 0,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "蘭雅(商圈)",
+  "official_list": true,
+  "district": "士林區",
+  "tag": "吃在商圈",
+  "kind": "餐飲小吃、文青咖啡、生活百貨",
+  "point_ids": [
+   5
+  ],
+  "max_walk_min": 16.2,
+  "min_walk_min": 16.2,
+  "worst_point": "芝山捷運站",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Lanya",
+  "add": 1,
+  "walk_now": 18.5,
+  "walk_after": 4.5,
+  "marker_xy": [
+   250.8,
+   455.3
+  ],
+  "add_close": 1,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "行義路溫泉美食(商圈)",
+  "official_list": true,
+  "district": "北投區",
+  "tag": "吃在商圈",
+  "kind": "溫泉、餐飲",
+  "point_ids": [
+   88
+  ],
+  "max_walk_min": 21.0,
+  "min_walk_min": 21.0,
+  "worst_point": "石牌捷運站",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Xingyi Rd. Hot Springs & Food",
+  "add": 1,
+  "walk_now": 24.7,
+  "walk_after": 4.9,
+  "marker_xy": [
+   221.7,
+   407.0
+  ],
+  "add_close": 1,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "西湖(商圈)",
+  "official_list": true,
+  "district": "內湖區",
+  "tag": "吃在商圈",
+  "kind": "以餐飲店、小吃及咖啡店為主",
+  "point_ids": [
+   72
+  ],
+  "max_walk_min": 8.3,
+  "min_walk_min": 8.3,
+  "worst_point": "西湖捷運站",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Xihu",
+  "add": 2,
+  "walk_now": 12.2,
+  "walk_after": 4.6,
+  "marker_xy": [
+   421.0,
+   542.5
+  ],
+  "add_close": 2,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "西門町(商圈)",
+  "official_list": true,
+  "district": "萬華區",
+  "tag": "買在商圈",
+  "kind": "以青少年服飾、異國服飾、美容美髮、餐飲小吃、視聽影音為主",
+  "point_ids": [
+   62,
+   127
+  ],
+  "max_walk_min": 2.1,
+  "min_walk_min": 2.1,
+  "worst_point": "西門捷運站",
+  "needs_more_bins": false,
+  "area_visitors": {
+   "site": "西門町商圈",
+   "monthly_visitors": 2051057,
+   "months_reported": 13,
+   "type": "area"
+  },
+  "name_en": "Ximending",
+  "add": 0,
+  "walk_now": 5.5,
+  "walk_after": 2.9,
+  "marker_xy": [
+   198.7,
+   711.8
+  ],
+  "add_close": 0,
+  "add_big": 0,
+  "area_en": "Ximending",
+  "cups_now_pct": 98,
+  "cups_after_pct": 100,
+  "visitors_per_day": 68369
+ },
+ {
+  "name": "貓空(商圈)",
+  "official_list": true,
+  "district": "文山區",
+  "tag": "玩在商圈",
+  "kind": "觀光茶園、簡餐、山產、茶坊",
+  "point_ids": [
+   80
+  ],
+  "max_walk_min": 0.6,
+  "min_walk_min": 0.6,
+  "worst_point": "貓空纜車站",
+  "needs_more_bins": false,
+  "area_visitors": null,
+  "name_en": "Maokong",
+  "add": 0,
+  "walk_now": 4.5,
+  "walk_after": 4.5,
+  "marker_xy": [
+   501.5,
+   1025.0
+  ],
+  "add_close": 0,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "赤峰街(商圈)",
+  "official_list": true,
+  "district": "大同區",
+  "tag": "玩在商圈",
+  "kind": "咖啡店、服飾店、文創藝術特色小店及五金與汽車零件",
+  "point_ids": [
+   15,
+   16,
+   44,
+   52
+  ],
+  "max_walk_min": 10.0,
+  "min_walk_min": 7.5,
+  "worst_point": "中山地下街(中山站至京站)",
+  "needs_more_bins": true,
+  "area_visitors": {
+   "site": "心中山線形公園及赤峰街商圈",
+   "monthly_visitors": 2513849,
+   "months_reported": 7,
+   "type": "area"
+  },
+  "name_en": "Chifeng Street",
+  "add": 17,
+  "walk_now": 9.5,
+  "walk_after": 1.4,
+  "marker_xy": [
+   240.9,
+   659.4
+  ],
+  "add_close": 1,
+  "add_big": 16,
+  "area_en": "Zhongshan Linear Park & Chifeng Street",
+  "cups_now_pct": 0,
+  "cups_after_pct": 100,
+  "visitors_per_day": 83795
+ },
+ {
+  "name": "迪化街(商圈)",
+  "official_list": true,
+  "district": "大同區",
+  "tag": "玩在商圈",
+  "kind": "南北貨、中藥、茶、布料產業",
+  "point_ids": [
+   7,
+   8,
+   13
+  ],
+  "max_walk_min": 8.6,
+  "min_walk_min": 3.7,
+  "worst_point": "大稻埕公園",
+  "needs_more_bins": true,
+  "area_visitors": {
+   "site": "大稻埕迪化街商圈",
+   "monthly_visitors": 1863241,
+   "months_reported": 7,
+   "type": "area"
+  },
+  "name_en": "Dihua Street",
+  "add": 17,
+  "walk_now": 9.6,
+  "walk_after": 1.9,
+  "marker_xy": [
+   207.0,
+   648.6
+  ],
+  "add_close": 1,
+  "add_big": 16,
+  "area_en": "Dadaocheng & Dihua Street",
+  "cups_now_pct": 19,
+  "cups_after_pct": 100,
+  "visitors_per_day": 62108
+ },
+ {
+  "name": "重慶南路書店(商圈)",
+  "official_list": true,
+  "district": "中正區",
+  "tag": "買在商圈",
+  "kind": "補習業、餐飲小吃、文具、網路咖啡",
+  "point_ids": [
+   60,
+   63,
+   64,
+   67
+  ],
+  "max_walk_min": 7.7,
+  "min_walk_min": 1.1,
+  "worst_point": "台北站前地下街",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Chongqing S. Rd. Bookstores",
+  "add": 1,
+  "walk_now": 7.0,
+  "walk_after": 3.8,
+  "marker_xy": [
+   222.7,
+   701.1
+  ],
+  "add_close": 1,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ },
+ {
+  "name": "饒河街觀光夜市*",
+  "official_list": false,
+  "district": "松山區",
+  "tag": null,
+  "kind": null,
+  "point_ids": [
+   101
+  ],
+  "max_walk_min": 1.5,
+  "min_walk_min": 1.5,
+  "worst_point": "松山捷運站",
+  "needs_more_bins": false,
+  "area_visitors": {
+   "site": "饒河街觀光夜市",
+   "monthly_visitors": 1050105,
+   "months_reported": 7,
+   "type": "area"
+  },
+  "name_en": "Raohe Street Night Market",
+  "add": 9,
+  "walk_now": 5.7,
+  "walk_after": 1.4,
+  "marker_xy": [
+   462.4,
+   678.8
+  ],
+  "add_close": 0,
+  "add_big": 9,
+  "area_en": "Raohe Street Night Market",
+  "cups_now_pct": 10,
+  "cups_after_pct": 100,
+  "visitors_per_day": 35004
+ },
+ {
+  "name": "龍泉(商圈)",
+  "official_list": true,
+  "district": "大安區",
+  "tag": "玩在商圈",
+  "kind": "以服飾配件、小吃攤販、特色咖啡店為主",
+  "point_ids": [
+   34,
+   70
+  ],
+  "max_walk_min": 8.2,
+  "min_walk_min": 8.2,
+  "worst_point": "台電大樓捷運站",
+  "needs_more_bins": true,
+  "area_visitors": null,
+  "name_en": "Longquan",
+  "add": 1,
+  "walk_now": 11.5,
+  "walk_after": 4.9,
+  "marker_xy": [
+   272.7,
+   802.8
+  ],
+  "add_close": 1,
+  "add_big": 0,
+  "area_en": null,
+  "cups_now_pct": null,
+  "cups_after_pct": null,
+  "visitors_per_day": null
+ }
+]

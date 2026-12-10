@@ -1,38 +1,353 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Trash Bins, Come Back!</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1"></script>
-    <script src="https://cdn.jsdelivr.net/npm/animejs@4.3.6/dist/bundles/anime.umd.min.js"></script>
-</head>
-<body>
-    <header>
-        <h1>Trash Bins, Come Back!</h1>
-    </header>
-    <main>
-        <section id="map-section">
-            <h2>Map of Trash Bins</h2>
-            <div id="map"></div>
-            <button id="back-button">Back to Taipei City</button>
-            <div id="district-buttons"></div>
-        </section>
-        <section id="chart-section">
-            <h2>Trash Bin Statistics</h2>
-            <canvas id="area-chart"></canvas>
-        </section>
-    </main>
-    <section>
-        <h2>Struggle Bus Note</h2>
-        <p>Currently, all I have done is try Anime.js in my code because I want the reader to click a certain district and see the data and related charts. I’d like the click animation to be smooth. Therefore, when readers click a district, they’ll see the selected district zoom in smoothly, and when they click “Go back,” it zooms out as well. So far, the zoom-in and zoom-out animations work fine. But I still don’t know how to make the suggestion part (how many more bins each area needs) not just text but also a data visualization. I definitely will need to use more animation to make the data and storytelling parts transition smoothly. Also, I actually wanted to make the district zoom in, but at a smaller size in the upper-left corner. Then, I would put the brief data and description in the main area. So far, I don’t know how to accomplish it.</p>
-    </section>
-    <footer>
-        <p>Taipei City Government Open Data</p>
-    </footer>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trash Bins, Come Back!</title>
+  <meta name="description" content="Taipei's street trash bins went from 1,811 to 661 locations. How far do you have to walk with your trash?">
 
-    <script type="module" src="script.js"></script>
-    
+  <!-- Google Fonts: Noto Sans TC (400, 700, 900) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&family=Noto+Serif+TC:wght@400;700;900&display=swap" rel="stylesheet">
+
+  <!-- Leaflet CSS (only used by the game) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+  <!-- Swiper (chart slides): swiperjs.com -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#explore">Skip to the map</a>
+
+  <header class="site-header">
+    <p class="site-title">Trash Bins, Come Back!</p>
+    <button type="button" class="lang-toggle" lang="zh-Hant">中文</button>
+  </header>
+
+  <main>
+    <!-- ========== Landing ========== -->
+    <section id="landing" class="landing">
+      <h1>Do you find it hard to find trash bins on the streets of Taipei?</h1>
+      <p class="landing-sub">It is probably not just a feeling.</p>
+
+      <figure class="landing-figure">
+        <div class="landing-label" aria-hidden="true">
+          <p id="landing-year" class="landing-year">2020</p>
+          <p class="landing-count"><span id="landing-count">1,811</span> street bins</p>
+        </div>
+        <button type="button" id="landing-pause" class="pause-button">❚❚ Pause</button>
+        <div id="landing-map" class="map landing-map">
+          <p class="map-status">Loading map…</p>
+        </div>
+        <figcaption class="landing-caption">
+          How Taipei's street trash bins changed, 2020–2026
+          <!-- The map and the animated label are hidden from screen readers, so they get the numbers here -->
+          <span class="sr-only">: 1,811 street bins in 2020, 661 in 2026.</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- Story: its own band, so the map and the story read as two steps -->
+    <section class="story-section" aria-label="Why the bins were removed">
+      <div class="landing-more">
+        <!-- Story lines: JS splits each line into letters and reveals them in reading order (js/story.js) -->
+        <div class="story">
+          <p class="story-line">The city says people dump household trash in them, causing a mess and extra costs.</p>
+          <p class="story-line">But without bins, residents and tourists are left holding their trash.</p>
+        </div>
+        <div class="buttons buttons-center">
+          <a href="#explore" class="button button-primary">Explore</a>
+          <a href="#game" class="button">Play the game</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Explore: Taipei layer + district layer share one map ========== -->
+    <section id="explore" class="explore" aria-labelledby="explore-title">
+      <div class="explore-layout">
+
+        <!-- Left / top: the map -->
+        <div class="map-column">
+          <button type="button" id="back-button" class="button back-button" hidden>← Taipei</button>
+          <div class="map-stage">
+            <p class="map-tap-tip" id="map-tap-tip" aria-hidden="true">Tap a district</p>
+            <div id="map" class="map" role="group" aria-label="Taipei map, 12 districts. Choose a district.">
+              <p class="map-status">Loading map…</p>
+            </div>
+            <!-- Background facts for the chosen district; JS moves it to the emptiest corner of the map -->
+            <div id="district-card" class="district-card" hidden>
+              <p class="district-card-title">Number of street bins</p>
+              <p class="district-card-change">
+                <span class="year-col"><span class="year">2020</span><span id="card-2020" class="count count-old"></span></span>
+                <span class="arrow" aria-hidden="true">→</span>
+                <span class="year-col"><span class="year">2026</span><span id="card-2026" class="count"></span></span>
+              </p>
+              <p id="card-bds" class="district-card-bds"></p>
+            </div>
+          </div>
+          <ul class="legend" aria-label="Map legend">
+            <li><span class="legend-dot legend-dot-bin"></span>Street bin today</li>
+            <li><span class="legend-dot legend-dot-suggested"></span>Suggested new bin (our estimate)</li>
+            <li id="legend-bd" hidden><span class="legend-dot legend-dot-bd"></span>Business district</li>
+          </ul>
+          <p class="map-hint">Tap a district to explore.</p>
+          <!-- Phones: small districts are hard to tap, so a menu does the same job (hidden on desktop) -->
+          <label class="district-select phone-only">
+            <span>Or choose a district</span>
+            <select id="district-select"><option value="">Choose…</option></select>
+          </label>
+          <!-- Screen readers hear when the view changes (spec I3, I4) -->
+          <p id="explore-status" class="sr-only" aria-live="polite"></p>
+        </div>
+
+        <!-- Right / bottom: Taipei overview OR district details -->
+        <div class="info-column">
+
+          <!-- Taipei overview -->
+          <div id="taipei-panel" class="panel">
+            <h2 id="explore-title">Taipei's street trash bins</h2>
+
+            <div class="big-number">
+              <p class="big-number-value"><span>1,811</span> → <span>661</span></p>
+              <p class="big-number-label">street bin locations in the city's data, 2020 → 2026</p>
+            </div>
+
+            <!-- 1) How things are now: four charts, swipe left/right (CSS scroll-snap) -->
+            <section class="chart-carousel" aria-labelledby="carousel-title">
+              <h3 id="carousel-title">How it looks today</h3>
+              <div class="swiper chart-swiper" aria-label="Charts. Swipe, drag or use the arrows.">
+                <div class="swiper-wrapper">
+                <figure class="swiper-slide slide">
+                  <figcaption>Taipei keeps removing bins</figcaption>
+                  <p class="slide-note">Sets of pedestrian bins citywide (official figures)</p>
+                  <div class="chart-box"><canvas id="chart-official" role="img" aria-label="Line chart: sets of pedestrian bins in Taipei, 2022 to 2026"></canvas></div>
+                  <p id="chart-official-text" class="sr-only"></p>
+                </figure>
+                <figure class="swiper-slide slide">
+                  <figcaption>Every district lost bins</figcaption>
+                  <p class="slide-note">Street bins in the location data, 2020 → 2026</p>
+                  <div class="chart-box"><canvas id="chart-change" role="img" aria-label="Line chart: street bins in each district, 2020 and 2026"></canvas></div>
+                  <p id="chart-change-text" class="sr-only"></p>
+                </figure>
+                <figure class="swiper-slide slide">
+                  <figcaption>So people walk far</figcaption>
+                  <p class="slide-note">Walk from the farthest place we checked to a street bin (minutes)</p>
+                  <div class="chart-box"><canvas id="chart-farthest" role="img" aria-label="Bar chart: longest walk to a street bin in each district"></canvas></div>
+                  <p id="chart-farthest-text" class="sr-only"></p>
+                  <ul class="chart-legend" aria-hidden="true"><li><span class="key key-red"></span>Over 5 min</li><li><span class="key key-green"></span>Within 5 min</li><li><span class="key key-dash"></span>5-minute line</li></ul>
+                </figure>
+                <figure class="swiper-slide slide">
+                  <figcaption>Even where the crowds go</figcaption>
+                  <p class="slide-note">Each dot is a place: visitors a month vs. walk to a street bin</p>
+                  <div class="chart-box"><canvas id="chart-visitors" role="img" aria-label="Scatter chart: monthly visitors and walking time to the nearest street bin"></canvas></div>
+                  <p id="chart-visitors-text" class="sr-only"></p>
+                  <ul class="chart-legend" aria-hidden="true"><li><span class="key key-red"></span>Over 5 min</li><li><span class="key key-green"></span>Within 5 min</li><li><span class="key key-dash"></span>5-minute line</li></ul>
+                </figure>
+                </div>
+                <!-- Swiper fills these: arrows on the sides of the chart, dots at the bottom -->
+                <div class="swiper-button-prev" aria-label="Previous chart"></div>
+                <div class="swiper-button-next" aria-label="Next chart"></div>
+                <div class="swiper-pagination"></div>
+              </div>
+            </section>
+
+            <!-- 2) Then: what would fix it. JS fills the numbers from data/bin_model.json -->
+            <div class="model" aria-labelledby="model-title">
+              <h3 id="model-title">How many bins would fix it?</h3>
+              <p class="model-number"><span id="model-add">…</span> more bin sets</p>
+              <p id="model-summary" class="model-summary"></p>
+              <p class="model-summary">Putting trash bins back strategically is just the first step. Change the trash bins to ones with smaller openings. Then set up a reporting mechanism for sanitation workers to report people dumping household trash in them, so that the supervising department can crack down on it.</p>
+              <p class="model-method">Our estimate: 9 in 10 spots in every business district within a 5-minute walk of a bin, and room for one bubble-tea cup per visitor. <a href="about_data.html#fix">How we estimated this →</a></p>
+            </div>
+          </div>
+
+          <!-- District details (hidden until a district is chosen) -->
+          <div id="district-panel" class="panel" hidden>
+            <h2 id="district-title" tabindex="-1">District</h2>
+
+            <!-- The main message: how many bins to add, and what that changes -->
+            <div class="district-key">
+              <p class="district-key-add">Add about <span id="district-add" class="key-number"></span> bin sets</p>
+              <p id="key-chips" class="key-chips"></p>
+              <ul class="walk-list">
+                <li>Worst walk today: <strong id="walk-now" class="now-text"></strong></li>
+                <li>With new bins: <strong id="walk-after" class="after-text"></strong></li>
+              </ul>
+              <p class="walk-note">Walk that 9 in 10 spots in a business district are within.</p>
+            </div>
+
+            <h3>Business districts</h3>
+            <p class="bar-key"><span class="key key-red"></span> today <span class="key key-green"></span> with new bins · <span class="dash" aria-hidden="true"></span> 5 min, or all cups</p>
+            <!-- JS fills one row per business district that needs bins -->
+            <ul id="bd-list" class="bd-list"></ul>
+            <p id="bd-ok" class="bd-ok"></p>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="buttons buttons-center">
+        <a href="#game" class="button">Play the game</a>
+      </div>
+    </section>
+
+    <!-- ========== Game (Should) ========== -->
+    <section id="game" class="game" aria-labelledby="game-title">
+      <h2 id="game-title">How fast can you throw away your trash?</h2>
+      <p class="game-lead">You just finished a bubble tea. Where are you, and who are you?</p>
+
+      <!-- Step 1: choose a place and a character -->
+      <form id="game-form" class="game-setup" data-screen="place">
+        <!-- Steps 1 and 2 side by side: the map, and the list of business districts -->
+        <div class="place-steps">
+          <fieldset class="setup-step" id="game-place-step" tabindex="-1">
+            <legend><span class="step-num">1</span> Where are you? Tap a district</legend>
+            <!-- Taipei map with a landmark in each district (game.js); districts work like buttons -->
+            <div id="game-pick-map" class="game-pick-map" role="group" aria-label="Taipei map, 12 districts. Choose one."></div>
+          </fieldset>
+
+          <fieldset class="setup-step area-step" id="game-area-step" tabindex="-1">
+            <legend><span class="step-num">2</span> Which business district<span id="game-picked-in" hidden> in <span id="game-picked"></span></span>?</legend>
+            <p class="area-empty" id="game-area-empty">Pick a district on the map first.</p>
+            <button type="button" class="step-back phone-only" data-go="place">Back to the map</button>
+            <div id="game-areas" class="area-list"></div>
+            <button type="button" class="button button-primary step-next" id="game-next" data-go="character" disabled>Next: who are you?</button>
+          </fieldset>
+        </div>
+
+        <!-- Step 3 replaces steps 1 and 2 in the same block -->
+        <div class="character-screen">
+        <fieldset class="setup-step" id="game-character-step" tabindex="-1">
+          <legend><span class="step-num">3</span> Who are you?</legend>
+          <p class="setup-summary"><span id="game-summary"></span> <button type="button" class="step-back" data-go="area">Change place</button></p>
+          <div class="character-cards">
+            <label class="character-card">
+              <input type="radio" name="speed" value="walk" checked>
+              <img src="images/raccoon.webp" alt="" width="120" height="148">
+              <span class="character-name">Raccoon with a bubble tea</span>
+              <span class="character-speed">Walks · 72 m a minute</span>
+            </label>
+            <label class="character-card">
+              <input type="radio" name="speed" value="run">
+              <img src="images/runner.webp" alt="" width="94" height="148">
+              <span class="character-name">Marathon runner</span>
+              <span class="character-speed">Runs at the women-only world-record pace · 311 m a minute</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <button type="submit" class="button button-primary button-start" id="game-start" disabled>Start</button>
+        </div>
+      </form>
+
+      <!-- Step 2: the run (hidden until Start) -->
+      <div id="game-play" class="game-play" hidden>
+        <div class="game-stage">
+          <div id="game-map" class="game-map" aria-label="Street map around the chosen business district"></div>
+          <p id="game-countdown" class="game-countdown" aria-hidden="true" hidden></p>
+          <div class="game-hud" aria-hidden="true">
+            <p class="hud-place" id="hud-place"></p>
+            <p class="game-timer"><span id="game-minutes">0.0</span> min</p>
+            <p id="game-fastforward" class="game-fastforward" hidden></p>
+          </div>
+          <!-- A walker can switch to marathon pace; the runner image replaces the raccoon -->
+          <button type="button" id="game-boost" class="game-boost" hidden>
+            <img src="images/runner.webp" alt="" width="22" height="42"> Too slow? Run at marathon pace
+          </button>
+          <p id="game-status" class="sr-only" aria-live="polite"></p>
+
+          <!-- Step 3: the result, laid over the map -->
+          <div id="game-result" class="game-result" hidden>
+            <div class="result-card" role="group" aria-labelledby="result-title" tabindex="-1">
+              <h3 id="result-title" class="result-title">–</h3>
+              <div class="result-bars">
+                <div class="result-row is-now">
+                  <p class="result-label">To the nearest street trash bin today</p>
+                  <p class="result-note" id="result-now-note"></p>
+                  <div class="result-bar-line">
+                    <span class="result-track"><span class="result-bar" id="result-now-bar"></span></span>
+                    <span class="result-value" id="result-now">–</span>
+                  </div>
+                </div>
+                <div class="result-row is-after">
+                  <p class="result-label">After adding trash bins</p>
+                  <div class="result-bar-line">
+                    <span class="result-track"><span class="result-bar" id="result-after-bar"></span></span>
+                    <span class="result-value" id="result-after">–</span>
+                  </div>
+                </div>
+              </div>
+              <div class="result-actions">
+                <button type="button" class="button report-button" id="result-report" hidden>Report to the city hotline</button>
+                <button type="button" class="button button-primary" id="play-again">Play again</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="method-note"><a href="about_data.html#game-method">How the game works →</a></p>
+    </section>
+
+    <!-- Report: tell the city (spec 1.3, I8) -->
+    <section id="report" class="report" aria-labelledby="report-title">
+      <h2 id="report-title">Feel totally inconvenienced? Let's report this to the city hotline.</h2>
+      <p class="report-lead">We'll copy a short message for you and open Taipei's 1999 website. Paste it into the form. The city replies to every case.</p>
+      <div class="buttons">
+        <button type="button" class="button button-primary report-button">Report to 1999</button>
+        <a class="button phone-only" href="tel:1999">Call 1999</a>
+        <button type="button" class="button copy-link-button">Share this page</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Report toast (shown by JS) -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden>
+    <p class="toast-title">Copied! Paste it into the 1999 form that just opened in a new tab.</p>
+    <p class="toast-text" id="toast-text"></p>
+    <div class="buttons">
+      <a class="button phone-only" href="tel:1999">Call 1999</a>
+      <a class="button" href="https://1999.gov.taipei/" target="_blank" rel="noopener">1999 site <span class="sr-only">(opens in a new tab)</span></a>
+      <button type="button" class="button toast-close">Close</button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <h2 class="footer-title">Data sources</h2>
+    <ul class="source-list">
+      <li>Taipei City Department of Environmental Protection — <a href="https://data.gov.tw/dataset/121355">Pedestrian trash bin locations (data.gov.tw, 2026)</a></li>
+      <li>National Center for High-performance Computing, SciDM — <cite>Archived copy of the same list</cite> (Nov 2020)</li>
+      <li>Department of Information and Tourism, Taipei — <cite>Monthly visitor survey</cite>, Jul 2025 – Jul 2026</li>
+      <li><a href="about_data.html">All sources, methods and limits →</a></li>
+    </ul>
+    <p class="footer-credit">Built by You-Jie Fan</p>
+  </footer>
+
+  <!-- Back to top: appears in the bottom-right corner once the reader scrolls down -->
+  <a href="#top" id="back-to-top" class="back-to-top" aria-label="Back to top" hidden>
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+      <path d="M5 4h14M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/>
+    </svg>
+  </a>
+
+  <!-- Libraries first, then our files -->
+  <script src="https://cdn.jsdelivr.net/npm/animejs@4.3.6/dist/bundles/anime.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/landing.js"></script>
+  <script src="js/story.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/model.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/report.js"></script>
+  <script src="js/ui.js"></script>
 </body>
 </html>

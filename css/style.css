@@ -1,0 +1,1108 @@
+/* =========================================================
+   Trash Bins, Come Back! — styles
+   Paper palette (spec §3, option C, 2026-12-04). Mobile first; desktop at 900px.
+   ========================================================= */
+
+:root {
+  /* Paper palette (option C), 2026-12-04. References: 尋夜指南 COLOR OF TAIWAN NIGHT MARKET (Behance) —
+     red and black printed on white paper boxes and book pages; basil green and navy from its snack color pages. */
+  --color-bg: #F4EDE1;        /* paper: page background */
+  --color-surface: #EAE0D0;   /* cards, map districts */
+  --color-line: #C9BBA6;      /* borders, district lines */
+  --color-text: #1A1210;      /* ink: body text (15.9:1 on bg) */
+  --color-muted: #5E544E;     /* secondary text (6.3:1) */
+  --color-red: #E60012;       /* sign-board red: primary button (white text 4.8:1), badges, big numbers */
+  --color-accent: #C4000F;    /* deep red: links, focus, 2020 dots, small red text (5.4:1) */
+  --color-alert: #C4000F;     /* needs more bins (5.4:1) */
+  --color-added: #1A1210;     /* 2026 bins: ink */
+  --color-ok: #2E7A1F;        /* basil green: within 5 min, kept bins, game target (4.6:1; white text 5.4:1) */
+  --color-2020: var(--color-text);    /* landing map: 2020 = ink */
+  --color-2026: var(--color-accent);  /* landing map: 2026 = red */
+  --color-band: #FFFCF7;              /* light paper: every other section */
+  --color-bubble: #1E4A80;    /* navy: bubble bins, location unknown (7.7:1) */
+
+  --font-main: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Noto Serif TC", "PingFang TC", "Songti TC", serif;   /* sign-board Ming style */
+
+  --space-s: 8px;
+  --space-m: 16px;
+  --space-l: 32px;
+  --radius: 12px;
+  --tap: 44px;                /* minimum tap target (spec E13) */
+  --max-width: 1200px;
+}
+
+/* ---------- Base ---------- */
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-main);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h1, h2, h3 { line-height: 1.25; margin: 0 0 var(--space-m); font-family: var(--font-display); }
+h1 { font-size: clamp(1.8rem, 5vw, 3rem); font-weight: 900; }
+h2 { font-size: clamp(1.4rem, 3.5vw, 2rem); font-weight: 900; }
+h3 { font-size: 1.1rem; font-weight: 700; }
+p { margin: 0 0 var(--space-m); }
+a { color: var(--color-accent); }
+img { max-width: 100%; height: auto; }
+
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+[hidden] { display: none !important; }
+
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--space-m);
+  top: -100px;
+  background: var(--color-accent);
+  color: var(--color-bg);
+  padding: var(--space-s) var(--space-m);
+  z-index: 10;
+}
+.skip-link:focus { top: var(--space-s); }
+
+/* Each section is a full-width band; the content inside stays at most 1200px wide.
+   The side padding grows on wide screens: max(20px, half of the extra space). */
+main > section {
+  padding: 64px max(20px, calc((100% - var(--max-width)) / 2));
+}
+
+/* Two colors take turns, so readers see when a new topic starts:
+   landing map = paper, story = light, explore = paper, game = light, footer = paper */
+main > section:nth-of-type(even) {
+  background: var(--color-band);
+}
+
+/* ---------- Buttons ---------- */
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s);
+}
+.buttons-center { justify-content: center; margin-top: var(--space-l); }
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--tap);
+  padding: 10px 20px;
+  border: 2px solid var(--color-accent);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--color-accent);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+.button:hover { background: rgba(196, 0, 15, 0.08); }
+.button-primary {
+  background: var(--color-red);
+  border-color: var(--color-red);
+  color: #FFFFFF;
+}
+.button-primary:hover { background: #C4000F; border-color: #C4000F; }
+
+/* ---------- Header ---------- */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-m);
+  padding: 12px 20px;
+  position: sticky;
+  top: 0;
+  background: var(--color-accent);   /* deep red bar; white text on it = 5.4:1 */
+  color: #FFFFFF;
+  z-index: 5;
+}
+.site-title { margin: 0; font-weight: 900; color: inherit; text-decoration: none; }
+.site-header :focus-visible { outline-color: #FFFFFF; }   /* red focus ring would vanish on red */
+.lang-toggle {
+  min-height: var(--tap);
+  padding: 6px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 999px;
+  background: transparent;
+  color: #FFFFFF;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* ---------- Characters ---------- */
+.character { filter: drop-shadow(0 6px 12px rgba(26, 18, 16, 0.18)); }
+.character-runner { filter: drop-shadow(0 6px 12px rgba(26, 18, 16, 0.18)); }
+
+/* ---------- Landing ---------- */
+.landing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.landing h1 { max-width: 900px; margin-bottom: var(--space-s); }
+.landing-sub {
+  font-size: clamp(1.1rem, 3vw, 1.5rem);
+  color: var(--color-alert);
+  font-weight: 700;
+  margin-bottom: 56px;                                 /* more air before the map block */
+}
+.landing-figure {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 0 var(--space-l);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.landing-map {                                        /* smaller map */
+  width: 100%;
+  max-width: 420px;
+  margin-top: var(--space-l);                         /* gap between the year label and the map */
+}
+.landing-map svg { max-height: 55vh; margin: 0 auto; }
+.landing-map svg { pointer-events: none; }           /* landing map is not interactive: no hover, no click */
+
+/* District names: drawn before the dots in the SVG, so dots always sit on top */
+.district-labels text {
+  font-family: var(--font-main);
+  /* font-size is set on each <text> in the SVG: small districts get smaller text */
+  font-weight: 700;
+  fill: var(--color-muted);
+  opacity: 0.75;
+  text-anchor: middle;
+  dominant-baseline: middle;
+  pointer-events: none;
+}
+/* Small districts: name outside the city, joined by a thin line */
+.district-labels .leader text { text-anchor: end; }
+.district-labels .leader polyline { fill: none; stroke: var(--color-muted); stroke-width: 1.2; opacity: 0.75; }
+.district-labels .leader circle { fill: var(--color-muted); opacity: 0.75; }
+
+.landing-label {                                       /* year + count, above the map (no overlap) */
+  align-self: flex-start;
+  text-align: left;
+  pointer-events: none;
+}
+.landing-year {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 10vw, 4.5rem);
+  font-weight: 900;
+  line-height: 1;
+  color: var(--color-2020);
+}
+.pause-button {                                    /* top-right corner of the map */
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 2;
+  min-height: var(--tap);
+  min-width: var(--tap);
+  padding: 6px 14px;
+  border: 1px solid var(--color-muted);
+  border-radius: 999px;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.pause-button:hover { border-color: var(--color-accent); }
+/* The number uses the same font and color as the year, so they read as one label */
+.landing-count { margin: 0; color: var(--color-muted); }
+.landing-count span {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 1.6em;
+  color: var(--color-2020);
+}
+.landing-label.is-2026 .landing-year,
+.landing-label.is-2026 .landing-count span { color: var(--color-2026); }
+
+/* 2020 = ink, 2026 = red */
+.dots-2020 circle { fill: var(--color-2020); }
+.dots-2026 circle { fill: var(--color-2026); }
+.landing-caption {                                     /* small title under the map, in a light pill */
+  align-self: center;
+  margin-top: var(--space-m);
+  padding: 6px 16px;
+  background: var(--color-band);
+  border: 1px solid var(--color-line);
+  border-radius: 999px;                               /* fully rounded ends */
+  font-family: var(--font-main);
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--color-text);
+  text-align: center;
+}
+.legend-dot-2020 { background: var(--color-2020); }
+.legend-dot-2026 { background: var(--color-2026); }
+
+.landing-more { width: 100%; text-align: left; }
+.story-section .buttons { margin-top: var(--space-l); }
+
+/* ---------- Story text (reading-order letter reveal, js/story.js) ---------- */
+.story {
+  font-family: "Noto Serif TC", Georgia, serif;
+  font-size: clamp(1.5rem, 4.2vw, 3rem);
+  line-height: 1.3;
+  margin: var(--space-l) 0;
+}
+.story { max-width: 900px; margin-left: auto; margin-right: auto; }
+.story-line { margin: 0 0 0.8em; }               /* one full sentence per block */
+.story-word { display: inline-block; white-space: nowrap; }   /* never break inside a word */
+.story-mask {                                                /* hides each letter until it slides in */
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  padding-bottom: 0.12em;                                    /* room for g, y, p */
+  margin-bottom: -0.12em;
+}
+.story-char { display: inline-block; }
+
+/* ---------- Explore layout ---------- */
+.explore-layout {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-l);
+}
+.map-column { position: relative; }
+.info-column { flex: 1; min-width: 0; }   /* lets the chart row scroll inside instead of stretching the column */
+
+/* ---------- Map ---------- */
+.map svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 75vh;
+}
+.map path {
+  fill: var(--color-surface);
+  stroke: var(--color-line);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;      /* lines stay the same width at any size */
+  cursor: pointer;
+  transition: fill 0.2s;
+}
+.map path:hover,
+.map path:focus,
+.map path.is-active {
+  fill: #DCCFBA;
+  stroke: var(--color-accent);
+  outline: none;
+}
+
+/* bin dots drawn by JS inside the SVG */
+.dot { fill: var(--color-accent); }
+.dot-added { fill: var(--color-added); }
+.dot-removed { fill: var(--color-accent); }
+.bubble {
+  fill: rgba(30, 74, 128, 0.12);
+  stroke: var(--color-bubble);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.map-status { color: var(--color-muted); padding: var(--space-l) 0; }
+
+.district-labels { pointer-events: none; }        /* names and lines never block a click on a district */
+
+/* Explore map dots */
+.explore-bins circle { fill: var(--color-accent); pointer-events: none; }
+.explore-suggested circle { fill: var(--color-ok); pointer-events: none; }
+
+/* ---------- District view (2026-12-07) ---------- */
+.is-dim { opacity: 0.15; }                           /* bins and suggestions outside the chosen district */
+
+/* Radar ring under each suggested bin of the chosen district: slow, small, then a long rest */
+.ping { fill: none; display: none; pointer-events: none; }
+.ping.is-on {
+  display: inline;
+  stroke: var(--color-ok);
+  stroke-width: 1.2;
+  vector-effect: non-scaling-stroke;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: radar 5s ease-out infinite;
+}
+@keyframes radar {
+  0%   { transform: scale(1); opacity: 0.8; }
+  60%  { transform: scale(3); opacity: 0; }   /* grows to 3× in 3 s ... */
+  100% { transform: scale(3); opacity: 0; }   /* ... then rests 2 s */
+}
+
+/* Numbered business-district markers (same numbers as the list) */
+.bd-marker rect { fill: var(--color-text); }
+.bd-marker text { fill: #FFFFFF; font: 700 11px var(--font-main); text-anchor: middle; }
+.bd-marker.is-ok rect { fill: var(--color-muted); opacity: 0.75; }
+
+/* The map and its floating card */
+.map-stage { position: relative; }
+.district-card {
+  position: absolute;                                /* JS sets left/top to the emptiest corner */
+  width: 132px;
+  padding: 10px;
+  border: 1px solid var(--color-line);
+  border-radius: 10px;
+  background: rgba(255, 252, 247, 0.85);
+  font-size: 0.75rem;
+  color: var(--color-muted);
+  text-align: center;
+  pointer-events: none;                              /* clicks go through to the map */
+}
+.district-card p { margin: 0; }
+.district-card-title { margin-bottom: 6px !important; }
+.district-card-change { display: flex; align-items: flex-end; justify-content: center; gap: 6px; }
+.year-col { display: flex; flex-direction: column; align-items: center; }
+.district-card .count { font-family: var(--font-main); font-size: 1.35rem; font-weight: 900; color: var(--color-text); line-height: 1; }
+.district-card .count-old { color: var(--color-muted); }
+.district-card .arrow { color: var(--color-accent); font-weight: 900; font-size: 1.1rem; }
+.district-card-bds { margin-top: 8px !important; padding-top: 6px; border-top: 1px solid var(--color-line); }
+
+/* The main message on the right */
+.district-key {
+  padding: var(--space-m);
+  margin-bottom: var(--space-l);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  background: var(--color-band);
+}
+.district-key-add { font-family: var(--font-display); font-size: clamp(1.5rem, 4vw, 2rem); font-weight: 900; margin: 0; }
+.key-number { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
+.walk-list { margin: 8px 0 0; padding-left: 1.2em; color: var(--color-muted); }
+.walk-note { margin: 6px 0 0; font-size: 0.75rem; color: var(--color-muted); }
+.now-text { color: var(--color-accent); }
+.after-text { color: var(--color-ok); }
+
+/* Business-district rows with two bars each */
+.bar-key { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-size: 0.8rem; color: var(--color-muted); margin: 0 0 var(--space-s); }
+.bar-key-five { display: inline-flex; align-items: center; gap: 6px; }
+.dash { display: inline-block; height: 12px; border-left: 1.5px dashed var(--color-text); }
+.bd-row { padding: 10px 14px; }
+.bd-row-head { display: flex; align-items: center; gap: var(--space-s); margin-bottom: 6px; }
+.bd-num {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 20px; height: 20px;
+  border-radius: 50%;
+  background: var(--color-text);
+  color: #FFFFFF;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+.bd-num-ok { background: var(--color-muted); }
+.badge.badge-add { background: var(--color-ok); }
+.badge.badge-help { background: transparent; color: var(--color-ok); border: 1px solid var(--color-ok); }
+.bar-row {
+  display: grid;
+  grid-template-columns: 96px 1fr 76px;
+  align-items: center;
+  gap: var(--space-s);
+  font-size: 0.75rem;
+  color: var(--color-muted);
+  margin: 3px 0;
+}
+.bar-track { position: relative; height: 10px; border-radius: 5px; background: rgba(0, 0, 0, 0.05); }
+.bar { display: block; height: 100%; width: 0; border-radius: 5px; animation: bar-grow 0.8s ease-out forwards; }
+.bar-now { background: var(--color-accent); }
+.bar-after { background: var(--color-ok); animation-delay: 0.9s; }   /* green grows after red */
+@keyframes bar-grow { to { width: var(--w); } }
+.bar-five { position: absolute; left: 33.33%; top: -3px; bottom: -3px; border-left: 1.5px dashed var(--color-text); }  /* 5 of 15 min */
+.bar-cut { position: absolute; right: -4px; top: -6px; color: var(--color-accent); font-weight: 900; }
+.bar-value { text-align: right; font-weight: 700; }
+.key-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 0; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 4px 12px; border: 1px solid var(--color-line); border-radius: 999px;
+  background: var(--color-bg); font-size: 0.85rem;
+}
+.chip strong { font-size: 1rem; }
+.reason-icon { width: 16px; height: 16px; flex: none; }
+.reason {
+  display: grid; grid-template-columns: 104px 1fr; gap: var(--space-s); align-items: start;
+  padding: 6px 0; border-top: 1px dashed var(--color-line);
+}
+.reason-label { display: inline-flex; align-items: center; gap: 6px; font-size: 0.85rem; font-weight: 700; padding-top: 2px; }
+.reason-add { color: var(--color-ok); }
+.reason-fine { margin: 2px 0 0; font-size: 0.85rem; font-weight: 700; color: var(--color-ok); }
+.reason-note { margin: 2px 0 0; font-size: 0.75rem; color: var(--color-muted); }
+.bar-full { position: absolute; right: 0; top: -3px; bottom: -3px; border-left: 1.5px dashed var(--color-text); }
+.bar-key .key { margin: 0 2px 0 8px; vertical-align: -1px; }
+.bd-ok { font-size: 0.85rem; color: var(--color-muted); line-height: 2; }
+.bd-ok-title { display: block; font-weight: 700; color: var(--color-ok); }
+.bd-ok-item { display: inline-flex; align-items: center; gap: 5px; }
+.bd-ok-item .bd-num { width: 18px; height: 18px; }
+
+/* Zoomed in: the other districts step back */
+.is-zoomed path:not(.is-active) { fill: var(--color-bg); }
+.is-zoomed path.is-active { fill: var(--color-surface); }
+.is-zoomed .district-labels { display: none; }       /* names would grow huge when zoomed in */
+
+.back-button {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  background: var(--color-bg);
+}
+
+.map-hint { color: var(--color-muted); font-size: 0.9rem; }
+
+.legend {
+  list-style: none;
+  padding: 0;
+  margin: var(--space-m) 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s) var(--space-m);
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}
+.legend li { display: flex; align-items: center; gap: 6px; }
+.legend-dot {
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.legend-dot-bin { background: var(--color-accent); }
+.legend-dot-suggested { background: var(--color-ok); }
+.legend-dot-bd { background: var(--color-text); }
+.legend-dot-bubble { border: 1.5px dashed var(--color-bubble); }
+
+/* ---------- Panels ---------- */
+.panel h2:focus { outline: none; }
+
+.big-number {
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  padding: var(--space-m);
+  margin-bottom: var(--space-m);
+}
+.big-number-value {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 3.5vw, 1.7rem);          /* smaller: background fact, not the headline */
+  font-weight: 900;
+  color: var(--color-red);
+  margin: 0;
+}
+.big-number-label { color: var(--color-muted); margin: 0; }
+
+.district-buttons {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 var(--space-m);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s);
+}
+.district-buttons button {
+  min-height: var(--tap);
+  padding: 6px 14px;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  cursor: pointer;
+}
+.district-buttons button:hover { border-color: var(--color-accent); }
+
+/* details / summary (table, other places) */
+details { margin-bottom: var(--space-m); }
+summary {
+  min-height: var(--tap);
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+th, td { text-align: left; padding: 6px 4px; border-bottom: 1px solid var(--color-line); }
+td:not(:first-child), th:not(:first-child) { text-align: right; }
+
+/* district summary (dl) */
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s);
+  margin: 0 0 var(--space-l);
+}
+.summary div {
+  flex: 1 1 140px;
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  padding: 12px;
+}
+.summary dt { color: var(--color-muted); font-size: 0.85rem; }
+.summary dd { margin: 0; font-size: 1.6rem; font-weight: 900; }
+.summary dd.summary-small { font-size: 1.05rem; }
+
+/* ---------- Business-district rows ---------- */
+.bd-list, .point-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 var(--space-m);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-s);
+}
+.bd-row {
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+}
+.bd-row-header {                           /* the <button> that opens a row */
+  width: 100%;
+  min-height: var(--tap);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-s);
+  padding: 12px 14px;
+  background: none;
+  border: none;
+  color: var(--color-text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.bd-name { font-weight: 700; flex: 1; }
+.bd-arrow { transition: transform 0.25s; }
+.bd-row-header[aria-expanded="true"] .bd-arrow { transform: rotate(90deg); }
+.bd-meta { padding: 0 14px 12px; color: var(--color-muted); font-size: 0.9rem; margin: 0; }
+.bd-points { padding: 0 14px 14px; }
+
+.badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--color-red);
+  color: #FFFFFF;
+  font-size: 0.75rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.point {
+  border-top: 1px solid var(--color-line);
+  padding: 10px 0;
+}
+.point-name { font-weight: 700; margin: 0; }
+.point-bins {                              /* row of solid bins + bubbles */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 6px 0;
+}
+.bin-icon, .bubble-icon {
+  width: 14px; height: 14px;
+  border-radius: 50%;
+}
+.bin-icon { background: var(--color-accent); }
+.bubble-icon {
+  border: 1.5px dashed var(--color-bubble);
+  background: rgba(30, 74, 128, 0.12);
+}
+.point-note { color: var(--color-muted); font-size: 0.85rem; margin: 0; }
+.warning { color: var(--color-alert); }
+.ok { color: var(--color-ok); }
+.badge-ok { background: var(--color-ok); }               /* "Within 5 min" — always with text, never color alone */
+
+/* ---------- "How many bins would fix it?" ---------- */
+.model {
+  margin: var(--space-l) 0;
+  padding: var(--space-m);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  background: var(--color-band);
+}
+.model h3 { margin-top: 0; }
+.model-number {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 5vw, 2.4rem);
+  font-weight: 900;
+  margin: 0;
+}
+.model-number span { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
+.model-summary { margin-top: 4px; }
+.model-method { color: var(--color-muted); font-size: 0.85rem; margin-bottom: 0; }
+
+/* the area estimate shown at the top of an opened business-district row */
+.area-box {
+  background: var(--color-band);
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin: 10px 0;
+}
+.area-box-title { font-weight: 700; margin: 0 0 4px; }
+
+/* ---------- Charts: slides (Swiper) ---------- */
+.chart-carousel { margin: var(--space-l) 0; }
+.chart-swiper {
+  --swiper-theme-color: var(--color-text);          /* arrows and the active dot */
+  --swiper-navigation-size: 18px;
+  --swiper-pagination-bullet-inactive-color: var(--color-line);
+  --swiper-pagination-bullet-inactive-opacity: 1;
+  border-radius: var(--radius);
+  background: var(--color-band);
+  border: 1px solid var(--color-line);
+  padding-bottom: 36px;                             /* room for the dots inside the card */
+}
+.slide {
+  margin: 0;
+  padding: var(--space-m) 48px;                     /* side room so the arrows never cover the chart */
+  box-sizing: border-box;
+}
+.slide figcaption { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; }
+.slide-step { font-family: var(--font-main); font-size: 0.75rem; color: var(--color-muted); margin-right: 6px; }
+.slide-note { font-size: 0.8rem; color: var(--color-muted); margin: 2px 0 var(--space-s); }
+.chart-box { position: relative; height: 300px; }   /* Chart.js fills this box */
+.chart-legend {
+  list-style: none; padding: 0; margin: var(--space-s) 0 0;
+  display: flex; flex-wrap: wrap; gap: 4px 14px;
+  font-size: 0.8rem; color: var(--color-muted);
+}
+.chart-legend li { display: inline-flex; align-items: center; gap: 6px; }
+.key { display: inline-block; width: 10px; height: 10px; border-radius: 50%; }
+.key-red { background: var(--color-accent); }
+.key-green { background: var(--color-ok); }
+.key-dash { width: 0; height: 12px; border-radius: 0; border-left: 1.5px dashed var(--color-text); }
+/* round arrow buttons on the left and right edge of the card */
+.chart-swiper .swiper-button-prev,
+.chart-swiper .swiper-button-next {
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  background: var(--color-bg);
+  border: 1px solid var(--color-line);
+}
+.chart-swiper .swiper-button-prev { left: 6px; }
+.chart-swiper .swiper-button-next { right: 6px; }
+.chart-swiper .swiper-button-disabled { opacity: 0.3; }
+.chart-swiper .swiper-pagination { bottom: 10px; }
+
+/* ---------- Map guidance ---------- */
+.map path.is-hinted {
+  animation: district-glow 4s ease-in-out;            /* slow: in for 2 s, out for 2 s */
+}
+@keyframes district-glow {
+  50% { fill: #DCCFBA; stroke: var(--color-accent); }
+}
+.map-tap-tip {
+  position: absolute; top: 0; right: 0; z-index: 1; margin: 0;
+  padding: 4px 12px; border-radius: 999px;
+  background: var(--color-text); color: #FFFFFF; font-size: 0.8rem; font-weight: 700;
+  pointer-events: none;
+}
+.district-select { display: flex; flex-direction: column; gap: 4px; margin-top: var(--space-s); font-size: 0.85rem; color: var(--color-muted); }
+.district-select select {
+  min-height: var(--tap); padding: 0 12px;
+  border: 1px solid var(--color-line); border-radius: 8px;
+  background: var(--color-band); color: var(--color-text); font: inherit;
+}
+
+/* ---------- Old chart cards (no longer used) ---------- */
+.charts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-m);
+  margin-top: var(--space-l);
+}
+.chart-card {
+  flex: 1 1 300px;                         /* 1 column on phones, 3 on desktop */
+  margin: 0;
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  padding: var(--space-m);
+}
+.chart-card figcaption { font-weight: 700; margin-bottom: var(--space-s); }
+.chart-card canvas { width: 100%; background: var(--color-band); border-radius: 8px; padding: 8px; }
+
+/* ---------- Game ---------- */
+.game-lead { max-width: 640px; color: var(--color-muted); font-size: 1.1rem; }
+
+/* Step 1: choose a place and a character */
+.game-setup { display: flex; flex-direction: column; gap: var(--space-l); max-width: 1040px; }
+/* One block, one screen at a time (game.js sets data-screen) */
+.game-setup[data-screen="character"] .place-steps { display: none; }
+.game-setup:not([data-screen="character"]) .character-screen { display: none; }
+.character-screen { display: flex; flex-direction: column; gap: var(--space-l); }
+.setup-step { animation: screen-in 0.25s ease-out; }    /* runs each time a step appears */
+.setup-step:focus { outline: none; }
+@keyframes screen-in { from { opacity: 0; transform: translateX(16px); } to { opacity: 1; transform: none; } }
+.phone-only { display: none; }
+@media (max-width: 800px) {
+  .phone-only { display: inline-flex; }
+  .game-setup[data-screen="place"] .area-step { display: none; }
+  .game-setup[data-screen="area"] #game-place-step { display: none; }
+}
+.step-back {                                          /* a quiet text button: Back / Change place */
+  align-items: center; min-height: var(--tap); padding: 0; margin-bottom: var(--space-s);
+  background: none; border: none; color: var(--color-accent); font: inherit; font-weight: 700;
+  text-decoration: underline; text-underline-offset: 3px; cursor: pointer;
+}
+.setup-summary { margin: 0 0 var(--space-m); color: var(--color-muted); display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-s); }
+.setup-summary .step-back { margin: 0; }
+#game-summary { font-weight: 700; color: var(--color-text); }
+.step-next { margin-top: var(--space-m); align-self: flex-start; }
+.area-step { display: flex; flex-direction: column; }
+.step-next:disabled { opacity: 0.4; cursor: not-allowed; }
+@media (prefers-reduced-motion: reduce) { .setup-step { animation: none; } }
+.setup-step { border: none; padding: 0; margin: 0; }
+.setup-step legend { font-family: var(--font-display); font-weight: 900; font-size: 1.3rem; margin-bottom: var(--space-s); }
+.step-num {
+  display: inline-grid; place-items: center; width: 28px; height: 28px; margin-right: 6px;
+  border-radius: 50%; background: var(--color-text); color: #FFFFFF; font-family: var(--font-main); font-size: 0.9rem;
+}
+.setup-place { display: flex; flex-wrap: wrap; gap: var(--space-m); }
+.setup-place label { display: flex; flex-direction: column; gap: 4px; flex: 1 1 220px; font-weight: 700; }
+.setup-place select {
+  min-height: var(--tap); padding: 6px 10px; border-radius: 8px;
+  border: 1px solid var(--color-line); background: var(--color-band); color: var(--color-text); font: inherit; font-weight: 400;
+}
+.character-cards { display: flex; flex-wrap: wrap; gap: var(--space-m); }
+.character-card {
+  position: relative; flex: 1 1 220px;
+  display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center;
+  padding: var(--space-m); border: 2px solid var(--color-line); border-radius: var(--radius);
+  background: var(--color-band); cursor: pointer;
+}
+.character-card img { height: 148px; width: auto; transition: transform 0.2s; }
+.character-card:hover img { transform: translateY(-4px); }
+.character-card input { position: absolute; opacity: 0; }          /* the whole card is the radio button */
+.character-card:has(input:checked) { border-color: var(--color-accent); box-shadow: 0 0 0 3px rgba(196, 0, 15, 0.15); }
+.character-card:has(input:focus-visible) { outline: 3px solid var(--color-accent); outline-offset: 3px; }
+.character-name { font-weight: 700; }
+.character-speed { font-size: 0.85rem; color: var(--color-muted); }
+.button-start { align-self: flex-start; min-width: 200px; font-size: 1.1rem; }
+@media (max-width: 800px) {                            /* phones: both characters side by side, Start in view */
+  .character-card { flex: 1 1 140px; padding: var(--space-s); }
+  .character-card img { height: 104px; }
+  .character-speed { font-size: 0.78rem; }
+}
+
+/* Step 1: pick a district on the map */
+.game-pick-map { max-width: 600px; }
+.game-pick-map svg { width: 100%; height: auto; display: block; border-radius: 14px; }
+/* Storybook map: each district has its own watercolour fill and a soft hand-drawn edge */
+.game-pick-map path[data-district] {
+  fill: var(--district-fill, var(--color-surface)); stroke: #FFFFFF; stroke-width: 2.5; stroke-linejoin: round;
+  vector-effect: non-scaling-stroke; cursor: pointer; transition: fill 0.2s;
+  filter: url(#pick-wc);
+}
+.game-pick-map svg,
+.game-pick-map svg *:focus { outline: none; }          /* no browser focus box (the red outline shows focus) */
+.game-pick-map path[data-district]:hover,
+.game-pick-map path[data-district]:focus-visible { fill: color-mix(in srgb, var(--district-fill, #E8DCC8) 82%, #8A6A4C); }
+.game-pick-map path[data-district].is-picked { fill: #F8E39A; }
+.game-pick-map .district-labels { display: none; }    /* the ribbons under the stickers carry the names */
+.game-pick-map .pick-back,
+.game-pick-map .pick-front,
+.game-pick-map .pick-stickers { pointer-events: none; }
+.game-pick-map .pick-borders path { fill: none; stroke: #B98F6E; stroke-width: 1; stroke-dasharray: 3 3; opacity: 0.6; vector-effect: non-scaling-stroke; }
+/* The red outline is a copy of the district drawn above all districts,
+   so neighbours can't cover half of it: the same width all the way round */
+.game-pick-map .pick-outline path {
+  fill: none; stroke: var(--color-accent); stroke-width: 3; stroke-linejoin: round;
+  vector-effect: non-scaling-stroke; pointer-events: none; filter: url(#pick-wc);
+}
+.game-pick-map .pick-outline .is-hover-outline { stroke-width: 2; opacity: 0.7; }
+.game-pick-map .landmark {
+  transform-box: fill-box; transform-origin: center;
+  transition: transform 0.2s ease;
+}
+.game-pick-map .landmark text { font-family: var(--font-main); }
+.game-pick-map .landmark.is-hovered { transform: scale(1.12); }
+.game-pick-map .landmark.is-picked { transform: scale(1.25); }
+@media (prefers-reduced-motion: reduce) { .game-pick-map .landmark { transition: none; } }
+
+/* Steps 1 and 2 side by side (stacked on phones) */
+.place-steps { display: grid; grid-template-columns: minmax(0, 600px) minmax(240px, 1fr); gap: var(--space-l); align-items: start; }
+@media (max-width: 800px) { .place-steps { grid-template-columns: 1fr; } }
+.area-empty { color: var(--color-muted); margin: 0; }
+.area-list { display: flex; flex-direction: column; gap: 6px; }
+.area-option { position: relative; display: block; cursor: pointer; }
+.area-option input { position: absolute; opacity: 0; }
+.area-option span {
+  display: flex; align-items: center; min-height: var(--tap); padding: 0 14px 0 30px;
+  border: 1px solid var(--color-line); border-radius: 8px; background: var(--color-band);
+}
+.area-option:hover span { border-color: var(--color-accent); }
+.area-option input:checked + span { border-color: var(--color-accent); background: rgba(196, 0, 15, 0.08); font-weight: 700; }
+.area-option input:checked + span::before {          /* a game-menu cursor: a small red triangle */
+  content: ""; position: absolute; left: 12px;
+  border: 6px solid transparent; border-left: 8px solid var(--color-accent); border-right: none;
+}
+.area-option input:focus-visible + span { outline: 3px solid var(--color-accent); outline-offset: 2px; }
+
+/* "Selected!" blink, like choosing a stage or a character in a video game */
+.area-option.is-flashing span { animation: select-flash 0.12s steps(1, end) 3;   /* quick blink: 3 × 0.12 s */ }
+.character-card.is-flashing { animation: select-flash-card 0.12s steps(1, end) 3; }
+@keyframes select-flash {
+  0% { background: var(--color-accent); color: #FFFFFF; }
+  50% { background: rgba(196, 0, 15, 0.08); color: var(--color-text); }
+}
+@keyframes select-flash-card {
+  0% { background: rgba(196, 0, 15, 0.22); border-color: var(--color-accent); }
+  50% { background: var(--color-band); }
+}
+.button-start:disabled { opacity: 0.4; cursor: not-allowed; }
+
+/* Step 2: the run */
+.game-stage { position: relative; }
+.game-map {
+  height: 65vh; min-height: 360px;
+  border-radius: var(--radius); border: 1px solid var(--color-line); background: var(--color-surface);
+}
+/* Soften the street map so the characters and bins stand out (and it matches the paper look) */
+.game-map .leaflet-tile-pane { filter: grayscale(0.6) sepia(0.15) brightness(1.08) contrast(0.92); }   /* Esri tiles are warmer: a lighter touch */
+.game-map.tiles-failed::after {                         /* spec E3 */
+  content: "Street map unavailable";
+  position: absolute; left: 12px; bottom: 12px; z-index: 500;
+  padding: 2px 10px; border-radius: 999px; background: var(--color-band); color: var(--color-muted); font-size: 0.8rem;
+}
+.game-hud { position: absolute; top: 12px; left: 12px; z-index: 600; display: flex; flex-direction: column; gap: 6px; pointer-events: none; }
+.hud-place { margin: 0; padding: 2px 10px; border-radius: 999px; background: var(--color-band); font-size: 0.8rem; font-weight: 700; align-self: flex-start; }
+.game-timer {
+  margin: 0; padding: 4px 16px; border-radius: 999px; align-self: flex-start;
+  background: var(--color-text); color: #FFFFFF; font-family: var(--font-display); font-weight: 900; font-size: 1.6rem;
+}
+.game-boost {                                           /* a real button: switch to marathon pace */
+  position: absolute; right: 12px; top: 12px; z-index: 600;
+  display: inline-flex; align-items: center; gap: 8px;
+  min-height: var(--tap); padding: 4px 16px 4px 8px;
+  border: none; border-radius: 999px; cursor: pointer;
+  background: var(--color-red); color: #FFFFFF; font: inherit; font-weight: 700;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+  animation: boost-nudge 2s ease-in-out 3s infinite;     /* after 3 s it gently asks to be pressed */
+}
+.game-boost img { height: 34px; width: auto; }
+.game-boost:hover { background: var(--color-accent); }
+@keyframes boost-nudge { 0%, 80%, 100% { transform: scale(1); } 90% { transform: scale(1.08); } }
+.is-boosted .game-map { animation: boost-flash 0.6s ease-out; }   /* a quick flash when the pace changes */
+@keyframes boost-flash { from { box-shadow: 0 0 0 6px var(--color-red); } to { box-shadow: 0 0 0 0 transparent; } }
+.game-fastforward {                                    /* a status label, not a button: plain text, no fill */
+  margin: 0; align-self: flex-start;
+  padding: 2px 10px; border-radius: 4px;
+  background: rgba(255, 252, 247, 0.9); color: var(--color-text);
+  font-size: 0.8rem; font-weight: 700; letter-spacing: 0.02em;
+}
+.game-fastforward::before { content: "\00BB\00BB  "; }   /* »» fast-forward mark (no emoji) */
+.game-countdown.is-small { font-size: 1.3rem; color: var(--color-text); text-shadow: none; }
+.game-countdown {
+  position: absolute; inset: 0; z-index: 700; margin: 0;
+  display: grid; place-items: center; pointer-events: none;
+  font-family: var(--font-display); font-weight: 900; font-size: clamp(4rem, 14vw, 8rem);
+  color: var(--color-accent); text-shadow: 0 3px 0 #FFFFFF;
+}
+.game-countdown.pop { animation: count-pop 0.7s ease-out; }
+@keyframes count-pop { from { transform: scale(1.6); opacity: 0; } 30% { opacity: 1; } to { transform: scale(1); opacity: 0.9; } }
+
+/* The characters: the runner bounces, the raccoon waddles; both face where they are going */
+.character-marker { background: none; border: none; }
+.character-marker img { width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.3)); }
+.character-marker.is-left img { transform: scaleX(-1); }
+.is-runner img { animation: runner-bounce 0.3s ease-in-out infinite alternate; }
+.is-raccoon img { animation: raccoon-waddle 0.45s ease-in-out infinite alternate; transform-origin: 50% 100%; }
+.is-runner.is-left img { animation-name: runner-bounce-left; }
+@keyframes runner-bounce { from { transform: translateY(0); } to { transform: translateY(-8px); } }
+@keyframes runner-bounce-left { from { transform: scaleX(-1) translateY(0); } to { transform: scaleX(-1) translateY(-8px); } }
+@keyframes raccoon-waddle { from { transform: rotate(-7deg); } to { transform: rotate(7deg); } }
+
+/* Step 3: the result */
+.game-result {                                         /* the result sits on top of the map */
+  position: absolute; inset: 0; z-index: 800;
+  display: grid; place-items: center;
+  padding: var(--space-m);
+  background: rgba(26, 18, 16, 0.35);                  /* dim the map behind */
+}
+.game-result[hidden] { display: none; }
+.result-card {                                         /* one card: title, bars, buttons */
+  width: min(100%, 760px);
+  background: var(--color-band); border: 1px solid var(--color-line); border-radius: var(--radius);
+  padding: var(--space-m) var(--space-l); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+/* Sized so the longest title ("Don't want to run…") fits one line in the 760px card;
+   on narrower screens it wraps into two even lines instead of running past the card */
+.result-title { font-family: var(--font-display); font-size: clamp(1.05rem, 1.6vw, 1.2rem); line-height: 1.3; margin: 0 0 var(--space-m); text-wrap: balance; overflow-wrap: anywhere; }
+.result-card:focus { outline: none; }
+.result-bars { display: grid; gap: var(--space-m); padding: var(--space-m) 0; border-block: 1px solid var(--color-line); }
+.result-row { margin: 0; }
+.result-label { color: var(--color-text); margin: 0; font-size: 0.95rem; font-weight: 700; }
+.result-bar-line { display: flex; align-items: center; gap: var(--space-s); }
+.result-track { flex: 1; height: 18px; }               /* no axis, no ticks: the lengths do the comparing */
+.result-bar {
+  display: block; height: 100%; width: 0; border-radius: 0 4px 4px 0;
+  transition: width 0.8s ease-out;
+}
+.is-now .result-bar { background: var(--color-accent); }
+.is-after .result-bar { background: #2E7A1F; }
+.result-value { font-family: var(--font-display); font-size: 1.6rem; font-weight: 900; min-width: 4.5em; text-align: right; }
+.is-now .result-value { color: var(--color-accent); }
+.is-after .result-value { color: #2E7A1F; }
+.result-note { margin: 0 0 4px; font-size: 0.85rem; color: var(--color-muted); }
+.result-note:empty { display: none; }
+.result-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-s); margin-top: var(--space-m); }
+.result-actions .button { min-width: 180px; }
+@media (prefers-reduced-motion: reduce) { .result-bar { transition: none; } }
+.method-note { color: var(--color-muted); font-size: 0.85rem; margin-top: var(--space-m); max-width: 720px; }
+
+/* ---------- Toast ---------- */
+.toast {
+  position: fixed;
+  left: var(--space-m);
+  right: var(--space-m);
+  bottom: var(--space-m);
+  max-width: 520px;
+  margin: 0 auto;
+  background: var(--color-surface);
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius);
+  padding: var(--space-m);
+  z-index: 1000;
+}
+.toast-title { font-weight: 700; }
+.toast-text { color: var(--color-muted); font-size: 0.9rem; user-select: all; }
+
+/* ---------- About page (methods) ---------- */
+.about section {
+  max-width: 720px;                                   /* one comfortable reading column */
+  margin: 0 auto;
+  padding: var(--space-l) 20px 64px;
+}
+.about h1 { font-size: clamp(2rem, 6vw, 3rem); margin: var(--space-s) 0; }
+.about h2 { margin-top: 48px; scroll-margin-top: 80px; }   /* headings aren't hidden under the sticky header */
+.about p, .about li { line-height: 1.7; }
+.about-lead { font-size: 1.15rem; color: var(--color-muted); }
+.about-back { font-weight: 700; }
+.about-nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s);
+}
+.about-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap);
+  padding: 0 14px;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  background: var(--color-band);
+  color: var(--color-text);
+  text-decoration: none;
+}
+.about-formula {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.2rem;
+  padding: 12px 16px;
+  background: var(--color-band);
+  border-left: 4px solid var(--color-accent);
+}
+
+.back-to-top {
+  position: fixed;                                    /* stays in the corner while the page scrolls */
+  right: 20px;
+  bottom: 20px;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--color-text);
+  color: #FFFFFF;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+.back-to-top:hover { background: var(--color-accent); }
+.back-to-top[hidden] { display: none; }
+
+/* ---------- Report ---------- */
+.report { text-align: center; }
+.report h2 { max-width: 760px; margin: 0 auto var(--space-m); }
+.report-lead { max-width: 560px; margin: 0 auto var(--space-l); color: var(--color-muted); }
+.report .buttons { justify-content: center; }
+.site-footer { background: var(--color-band); }   /* the report section above is paper, so the footer takes the light colour */
+
+/* ---------- Footer: data sources (layout like a reference list) ---------- */
+.site-footer {
+  border-top: 1px solid var(--color-line);
+  padding: var(--space-l) 20px;
+  color: var(--color-text);
+  font-size: 0.9rem;
+}
+.site-footer > * { max-width: 900px; margin-left: auto; margin-right: auto; }
+.footer-title {                                        /* same serif as the other section headings */
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: var(--color-text);
+  margin-bottom: var(--space-m);
+}
+.footer-credit { font-size: 0.85rem; color: var(--color-muted); }
+.source-list { list-style: none; padding: 0; }
+.source-list li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--color-line);  /* thin line between rows */
+  line-height: 1.5;
+}
+.source-list cite { font-style: italic; }
+.source-list a { color: var(--color-text); text-underline-offset: 3px; }
+.source-list a:hover { color: var(--color-accent); }
+.footer-credit { margin-top: var(--space-l); }
+
+/* ---------- Desktop ---------- */
+@media (min-width: 900px) {
+  /* Landing: wider figure, so the year sits in the empty space left of the map */
+  .landing-figure { max-width: 840px; }
+  .landing-label { position: absolute; top: 0; left: 0; }
+  .landing-map { margin-top: 0; }
+
+  .explore-layout { flex-direction: row; align-items: flex-start; }
+  .map-column {
+    flex: 0 0 52%;
+    position: sticky;                          /* map stays while the list scrolls */
+    top: 80px;
+  }
+  .phone-only { display: none; }             /* Call 1999 only on phones */
+}
+
+/* ---------- Reduced motion (spec E6) ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .ping.is-on { display: none; }                     /* no radar rings */
+  .map path.is-hinted { animation: none; }           /* no glowing districts */
+  .character-marker img { animation: none !important; }   /* no bouncing or waddling */
+  .game-countdown.pop { animation: none; }
+  .game-boost { animation: none; }
+  .bar { animation: none; width: var(--w); }         /* bars show at full length */
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
