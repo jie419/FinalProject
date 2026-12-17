@@ -87,8 +87,6 @@ function drawOfficialChart() {
     plugins: [valueLabels((v) => v.toLocaleString("en-US"), "above")],
   });
 
-  document.querySelector("#chart-official-text").textContent =
-    labels.map((l, i) => `${l}: ${values[i].toLocaleString("en-US")} sets`).join("; ") + ".";
 }
 
 // 2. Every district, 2020 → 2026 (a "slope chart": a line chart with two points per district)
@@ -164,8 +162,6 @@ function drawChangeChart(districts, change) {
     plugins: [sideLabels],
   });
 
-  document.querySelector("#chart-change-text").textContent =
-    rows.map((r) => `${r.name}: ${r.y2020} → ${r.y2026}`).join("; ") + ".";
 }
 
 // 3. Longest walk per district
@@ -206,8 +202,6 @@ function drawFarthestChart(districts, points) {
     plugins: [fiveMinuteLine, valueLabels((v) => v.toFixed(1), "end")],
   });
 
-  document.querySelector("#chart-farthest-text").textContent =
-    rows.map((d) => `${d.district_en}: ${d.farthest_walk_min.toFixed(1)} min`).join("; ") + ".";
 }
 
 // 4. Visitors vs. walking time
@@ -276,8 +270,6 @@ function drawVisitorsChart(points) {
     plugins: [fiveMinuteLine, shareNote],
   });
 
-  document.querySelector("#chart-visitors-text").textContent =
-    `${places.length} places have visitor data; ${over} of them are more than 5 minutes from a street bin.`;
 }
 
 // ---------- Chart slides (Swiper) ----------
@@ -289,7 +281,14 @@ function setupCarousel() {
     navigation: { nextEl: ".chart-swiper .swiper-button-next", prevEl: ".chart-swiper .swiper-button-prev" },
     pagination: { el: ".chart-swiper .swiper-pagination", clickable: true },
     keyboard: { enabled: true, onlyInViewport: true },   // ← → keys when the charts are on screen
-    a11y: { enabled: true },               // screen readers hear "slide 2 of 4"
+        a11y: {
+      enabled: true,
+      slideRole: "figure",
+      slideLabelMessage: "Chart {{index}} of {{slidesLength}}",
+      prevSlideMessage: "Previous chart",
+      nextSlideMessage: "Next chart",
+      paginationBulletMessage: "Go to chart {{index}}",
+    },              // screen readers hear "slide 2 of 4"
     on: {
       // Charts measure their box when they are drawn; make them measure again once the slides are laid out
       init: () => Object.values(Chart.instances).forEach((chart) => chart.resize()),
@@ -316,6 +315,9 @@ async function initCharts() {
     drawChangeChart(districts, change);
     drawFarthestChart(districts, points);
     drawVisitorsChart(points);
+        ["official", "change", "farthest", "visitors"].forEach((name) => {
+      document.querySelector(`#chart-${name}`).setAttribute("aria-describedby", `chart-${name}-text`);
+    });
     setupCarousel();
   } catch (error) {
     console.error(error);

@@ -6,15 +6,15 @@
   <title>Trash Bins, Come Back!</title>
   <meta name="description" content="Taipei's street trash bins went from 1,811 to 661 locations. How far do you have to walk with your trash?">
 
-  <!-- Google Fonts: Noto Sans TC (400, 700, 900) -->
+  <!-- Google Fonts: Noto Sans TC -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&family=Noto+Serif+TC:wght@400;700;900&display=swap" rel="stylesheet">
 
-  <!-- Leaflet CSS (only used by the game) -->
+  <!-- Leaflet CSS for game-->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 
-  <!-- Swiper (chart slides): swiperjs.com -->
+  <!-- Swiper for chart slides -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
 
   <link rel="stylesheet" href="css/style.css">
@@ -25,11 +25,10 @@
 
   <header class="site-header">
     <p class="site-title">Trash Bins, Come Back!</p>
-    <button type="button" class="lang-toggle" lang="zh-Hant">中文</button>
   </header>
 
   <main>
-    <!-- ========== Landing ========== -->
+    <!-- Landing -->
     <section id="landing" class="landing">
       <h1>Do you find it hard to find trash bins on the streets of Taipei?</h1>
       <p class="landing-sub">It is probably not just a feeling.</p>
@@ -125,26 +124,26 @@
                   <figcaption>Taipei keeps removing bins</figcaption>
                   <p class="slide-note">Sets of pedestrian bins citywide (official figures)</p>
                   <div class="chart-box"><canvas id="chart-official" role="img" aria-label="Line chart: sets of pedestrian bins in Taipei, 2022 to 2026"></canvas></div>
-                  <p id="chart-official-text" class="sr-only"></p>
+                  <p id="chart-official-text" class="sr-only">This chart shows the trend of Taipei City's trash bin sets by year. From 2022 to 2026, the numbers are 2,000, 1,982, 1,956, 1,682, and 806.</p>
                 </figure>
                 <figure class="swiper-slide slide">
                   <figcaption>Every district lost bins</figcaption>
                   <p class="slide-note">Street bins in the location data, 2020 → 2026</p>
                   <div class="chart-box"><canvas id="chart-change" role="img" aria-label="Line chart: street bins in each district, 2020 and 2026"></canvas></div>
-                  <p id="chart-change-text" class="sr-only"></p>
+                  <p id="chart-change-text" class="sr-only">This chart shows the number of trash bins in each district in 2020 and 2026. Da'an lost the most, from 215 to 45 (170 fewer). Xinyi lost the fewest, from 80 to 60 (20 fewer).</p>
                 </figure>
                 <figure class="swiper-slide slide">
                   <figcaption>So people walk far</figcaption>
                   <p class="slide-note">Walk from the farthest place we checked to a street bin (minutes)</p>
                   <div class="chart-box"><canvas id="chart-farthest" role="img" aria-label="Bar chart: longest walk to a street bin in each district"></canvas></div>
-                  <p id="chart-farthest-text" class="sr-only"></p>
+                  <p id="chart-farthest-text" class="sr-only">The walking time from the farthest place we checked to a trash bin is over 5 minutes in nearly every district. The longest walking time is 56.4 minutes in Beitou. The shortest time is 2.1 minutes in Wanhua.</p>
                   <ul class="chart-legend" aria-hidden="true"><li><span class="key key-red"></span>Over 5 min</li><li><span class="key key-green"></span>Within 5 min</li><li><span class="key key-dash"></span>5-minute line</li></ul>
                 </figure>
                 <figure class="swiper-slide slide">
                   <figcaption>Even where the crowds go</figcaption>
                   <p class="slide-note">Each dot is a place: visitors a month vs. walk to a street bin</p>
                   <div class="chart-box"><canvas id="chart-visitors" role="img" aria-label="Scatter chart: monthly visitors and walking time to the nearest street bin"></canvas></div>
-                  <p id="chart-visitors-text" class="sr-only"></p>
+                  <p id="chart-visitors-text" class="sr-only">This chart shows the number of visitors versus walking time to a trash bin in Taipei's business districts. 38% of these places (18 of 47) are more than a 5-minute walk from a trash bin. Notably, places with a high volume of visitors, such as Zhongshan Linear Park and Dadaocheng Park, are among those taking over 5 minutes to reach a trash bin.</p>
                   <ul class="chart-legend" aria-hidden="true"><li><span class="key key-red"></span>Over 5 min</li><li><span class="key key-green"></span>Within 5 min</li><li><span class="key key-dash"></span>5-minute line</li></ul>
                 </figure>
                 </div>

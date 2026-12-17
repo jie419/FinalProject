@@ -5,7 +5,10 @@
 
 function splitIntoLetters(line) {
   const text = line.textContent.trim();
-  line.setAttribute("aria-label", text);   // screen readers read the whole sentence once
+  const readable = document.createElement("span");
+  readable.className = "sr-only";
+  readable.textContent = text;
+  line.appendChild(readable);
   line.textContent = "";
 
   text.split(" ").forEach((word, i, words) => {

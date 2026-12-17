@@ -19,4 +19,4 @@ function setupBackToTop() {
   update();
 }
 
-setupBackToTop();
+setupBackToTop(); 
